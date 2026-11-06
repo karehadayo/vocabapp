@@ -2925,5 +2925,1465 @@
     "target": {"wordId":"w0159","senseIndex":0,"tokenIndex":5},
     "tokens": [{"t":"The","pos":"art"},{"t":"noise","pos":"n"},{"t":"from","pos":"prep"},{"t":"the","pos":"art"},{"t":"street","pos":"n"},{"t":"annoyed","pos":"v","tense":"past"},{"t":"the","pos":"art"},{"t":"students","pos":"n"},{"t":".","pos":"punct"}],
     "chunks": [{"from":2,"to":4,"type":"Madj","label":"前置詞句、noiseを修飾"}]
+  },
+  {
+    "id": "s0345",
+    "text": "Smoking can endanger your health.",
+    "ja": "喫煙は健康を危険にさらすことがある。",
+    "target": {"wordId":"w0183","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"Smoking","pos":"n","skip":true},{"t":"can","pos":"aux","tense":"present"},{"t":"endanger","pos":"v","form":"base"},{"t":"your","pos":"pron","skip":true},{"t":"health","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0346",
+    "text": "Pollution has endangered many species of fish.",
+    "ja": "汚染は多くの魚の種を絶滅の危機にさらしてきた。",
+    "target": {"wordId":"w0183","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"Pollution","pos":"n"},{"t":"has","pos":"aux","tense":"present"},{"t":"endangered","pos":"v","form":"pp"},{"t":"many","pos":"adj","skip":true},{"t":"species","pos":"n"},{"t":"of","pos":"prep"},{"t":"fish","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":5,"to":6,"type":"Madj","label":"前置詞句、speciesを修飾"}]
+  },
+  {
+    "id": "s0347",
+    "text": "He refused to acknowledge his mistake.",
+    "ja": "彼は自分の誤りを認めようとしなかった。",
+    "target": {"wordId":"w0174","senseIndex":0,"tokenIndex":3},
+    "tokens": [{"t":"He","pos":"pron"},{"t":"refused","pos":"v","tense":"past"},{"t":"to","pos":"to"},{"t":"acknowledge","pos":"v","form":"base"},{"t":"his","pos":"pron","skip":true},{"t":"mistake","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":2,"to":5,"type":"N","label":"to不定詞(名詞的用法)、refusedの目的語"}]
+  },
+  {
+    "id": "s0348",
+    "noOrder": true,
+    "text": "The author acknowledged her editor in the preface.",
+    "ja": "著者は序文で編集者に謝意を述べた。",
+    "target": {"wordId":"w0174","senseIndex":1,"tokenIndex":2},
+    "tokens": [{"t":"The","pos":"art"},{"t":"author","pos":"n"},{"t":"acknowledged","pos":"v","tense":"past"},{"t":"her","pos":"pron","skip":true},{"t":"editor","pos":"n"},{"t":"in","pos":"prep"},{"t":"the","pos":"art"},{"t":"preface","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0349",
+    "text": "I really admire your courage.",
+    "ja": "あなたの勇気に心から感心する。",
+    "target": {"wordId":"w0175","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"I","pos":"pron"},{"t":"really","pos":"adv"},{"t":"admire","pos":"v","tense":"present"},{"t":"your","pos":"pron","skip":true},{"t":"courage","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0350",
+    "noOrder": true,
+    "text": "Many people admire him for his honesty.",
+    "ja": "多くの人が、彼の誠実さを称賛している。",
+    "target": {"wordId":"w0175","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"Many","pos":"adj","skip":true},{"t":"people","pos":"n"},{"t":"admire","pos":"v","tense":"present"},{"t":"him","pos":"pron"},{"t":"for","pos":"prep"},{"t":"his","pos":"pron","skip":true},{"t":"honesty","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0351",
+    "noOrder": true,
+    "text": "Teachers evaluate students on their work every term.",
+    "ja": "教師は学期ごとに、生徒の成果を評価する。",
+    "target": {"wordId":"w0184","senseIndex":0,"tokenIndex":1},
+    "tokens": [{"t":"Teachers","pos":"n"},{"t":"evaluate","pos":"v","tense":"present"},{"t":"students","pos":"n"},{"t":"on","pos":"prep"},{"t":"their","pos":"pron","skip":true},{"t":"work","pos":"n"},{"t":"every","pos":"adj","skip":true},{"t":"term","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0352",
+    "text": "It is hard to evaluate the results of this study.",
+    "ja": "この研究の結果を評価するのは難しい。",
+    "target": {"wordId":"w0184","senseIndex":0,"tokenIndex":4},
+    "tokens": [{"t":"It","pos":"pron"},{"t":"is","pos":"v","tense":"present"},{"t":"hard","pos":"adj"},{"t":"to","pos":"to"},{"t":"evaluate","pos":"v","form":"base"},{"t":"the","pos":"art"},{"t":"results","pos":"n"},{"t":"of","pos":"prep"},{"t":"this","pos":"adj","skip":true},{"t":"study","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":3,"to":9,"type":"N","label":"to不定詞(名詞的用法)、真主語"},{"from":7,"to":9,"type":"Madj","label":"前置詞句、resultsを修飾"}]
+  },
+  {
+    "id": "s0353",
+    "text": "The mayor declared a state of emergency.",
+    "ja": "市長は非常事態を宣言した。",
+    "target": {"wordId":"w0181","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"The","pos":"art"},{"t":"mayor","pos":"n"},{"t":"declared","pos":"v","tense":"past"},{"t":"a","pos":"art"},{"t":"state","pos":"n"},{"t":"of","pos":"prep"},{"t":"emergency","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":5,"to":6,"type":"Madj","label":"前置詞句、stateを修飾"}]
+  },
+  {
+    "id": "s0354",
+    "text": "She declared that she would never give up.",
+    "ja": "彼女は決してあきらめないと断言した。",
+    "target": {"wordId":"w0181","senseIndex":0,"tokenIndex":1},
+    "tokens": [{"t":"She","pos":"pron"},{"t":"declared","pos":"v","tense":"past"},{"t":"that","pos":"conj"},{"t":"she","pos":"pron"},{"t":"would","pos":"aux","tense":"past"},{"t":"never","pos":"adv"},{"t":"give","pos":"v","form":"base"},{"t":"up","pos":"adv"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":2,"to":7,"type":"N","label":"名詞節(that節)、declaredの目的語"}]
+  },
+  {
+    "id": "s0355",
+    "noOrder": true,
+    "text": "The team worked hard to secure a place in the final.",
+    "ja": "チームは決勝進出を確保するために懸命に努力した。",
+    "target": {"wordId":"w0204","senseIndex":0,"tokenIndex":5},
+    "tokens": [{"t":"The","pos":"art"},{"t":"team","pos":"n"},{"t":"worked","pos":"v","tense":"past"},{"t":"hard","pos":"adv"},{"t":"to","pos":"to"},{"t":"secure","pos":"v","form":"base"},{"t":"a","pos":"art"},{"t":"place","pos":"n"},{"t":"in","pos":"prep"},{"t":"the","pos":"art"},{"t":"final","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":4,"to":10,"type":"Madv","label":"to不定詞(副詞的用法・目的)、workedを修飾"}]
+  },
+  {
+    "id": "s0356",
+    "text": "This is a secure place to keep your money.",
+    "ja": "ここはお金を保管するのに安全な場所だ。",
+    "target": {"wordId":"w0204","senseIndex":1,"tokenIndex":3},
+    "tokens": [{"t":"This","pos":"pron","skip":true},{"t":"is","pos":"v","tense":"present"},{"t":"a","pos":"art"},{"t":"secure","pos":"adj"},{"t":"place","pos":"n"},{"t":"to","pos":"to"},{"t":"keep","pos":"v","form":"base"},{"t":"your","pos":"pron","skip":true},{"t":"money","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":5,"to":8,"type":"Madj","label":"to不定詞(形容詞的用法)、placeを修飾"}]
+  },
+  {
+    "id": "s0357",
+    "noOrder": true,
+    "text": "My brother specializes in computer science.",
+    "ja": "兄は計算機科学を専門にしている。",
+    "target": {"wordId":"w0205","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"My","pos":"pron","skip":true},{"t":"brother","pos":"n"},{"t":"specializes","pos":"v","tense":"present"},{"t":"in","pos":"prep"},{"t":"computer","pos":"n"},{"t":"science","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0358",
+    "noOrder": true,
+    "text": "Many doctors specialize in one area of medicine.",
+    "ja": "多くの医師が医学の一分野を専門にしている。",
+    "target": {"wordId":"w0205","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"Many","pos":"adj","skip":true},{"t":"doctors","pos":"n"},{"t":"specialize","pos":"v","tense":"present"},{"t":"in","pos":"prep"},{"t":"one","pos":"adj","skip":true},{"t":"area","pos":"n"},{"t":"of","pos":"prep"},{"t":"medicine","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":6,"to":7,"type":"Madj","label":"前置詞句、areaを修飾"}]
+  },
+  {
+    "id": "s0359",
+    "noOrder": true,
+    "text": "He attributed his success to hard work.",
+    "ja": "彼は成功を努力のおかげだと考えた。",
+    "target": {"wordId":"w0178","senseIndex":0,"tokenIndex":1},
+    "tokens": [{"t":"He","pos":"pron"},{"t":"attributed","pos":"v","tense":"past"},{"t":"his","pos":"pron","skip":true},{"t":"success","pos":"n"},{"t":"to","pos":"prep"},{"t":"hard","pos":"adj"},{"t":"work","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0360",
+    "text": "Honesty is an important attribute of a good leader.",
+    "ja": "誠実さはよい指導者の重要な特性だ。",
+    "target": {"wordId":"w0178","senseIndex":1,"tokenIndex":4},
+    "tokens": [{"t":"Honesty","pos":"n"},{"t":"is","pos":"v","tense":"present"},{"t":"an","pos":"art"},{"t":"important","pos":"adj"},{"t":"attribute","pos":"n"},{"t":"of","pos":"prep"},{"t":"a","pos":"art"},{"t":"good","pos":"adj"},{"t":"leader","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":5,"to":8,"type":"Madj","label":"前置詞句、attributeを修飾"}]
+  },
+  {
+    "id": "s0361",
+    "text": "The children pretended to be asleep.",
+    "ja": "子どもたちは眠っているふりをした。",
+    "target": {"wordId":"w0194","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"The","pos":"art"},{"t":"children","pos":"n"},{"t":"pretended","pos":"v","tense":"past"},{"t":"to","pos":"to"},{"t":"be","pos":"v","form":"base"},{"t":"asleep","pos":"adj"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":3,"to":5,"type":"N","label":"to不定詞(名詞的用法)、pretendedの目的語"}]
+  },
+  {
+    "id": "s0362",
+    "text": "Do not pretend that you know everything.",
+    "ja": "何でも知っているふりをしてはいけない。",
+    "target": {"wordId":"w0194","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"Do","pos":"aux","tense":"present"},{"t":"not","pos":"adv"},{"t":"pretend","pos":"v","form":"base"},{"t":"that","pos":"conj"},{"t":"you","pos":"pron"},{"t":"know","pos":"v","tense":"present"},{"t":"everything","pos":"pron"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":3,"to":6,"type":"N","label":"名詞節(that節)、pretendの目的語"}]
+  },
+  {
+    "id": "s0363",
+    "noOrder": true,
+    "text": "The dog buried a bone in the garden.",
+    "ja": "その犬は庭に骨を埋めた。",
+    "target": {"wordId":"w0179","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"The","pos":"art"},{"t":"dog","pos":"n"},{"t":"buried","pos":"v","tense":"past"},{"t":"a","pos":"art"},{"t":"bone","pos":"n"},{"t":"in","pos":"prep"},{"t":"the","pos":"art"},{"t":"garden","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0364",
+    "noOrder": true,
+    "text": "The village was buried under deep snow.",
+    "ja": "その村は深い雪に埋もれた。",
+    "target": {"wordId":"w0179","senseIndex":0,"tokenIndex":3},
+    "tokens": [{"t":"The","pos":"art"},{"t":"village","pos":"n"},{"t":"was","pos":"aux","tense":"past"},{"t":"buried","pos":"v","form":"pp"},{"t":"under","pos":"prep"},{"t":"deep","pos":"adj"},{"t":"snow","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0365",
+    "text": "The court reversed the earlier decision.",
+    "ja": "裁判所は先の判決を覆した。",
+    "target": {"wordId":"w0202","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"The","pos":"art"},{"t":"court","pos":"n"},{"t":"reversed","pos":"v","tense":"past"},{"t":"the","pos":"art"},{"t":"earlier","pos":"adj"},{"t":"decision","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0366",
+    "noOrder": true,
+    "text": "The names are listed in reverse order.",
+    "ja": "名前は逆の順序で並べられている。",
+    "target": {"wordId":"w0202","senseIndex":1,"tokenIndex":5},
+    "tokens": [{"t":"The","pos":"art"},{"t":"names","pos":"n"},{"t":"are","pos":"aux","tense":"present"},{"t":"listed","pos":"v","form":"pp"},{"t":"in","pos":"prep"},{"t":"reverse","pos":"adj"},{"t":"order","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0367",
+    "text": "It is difficult to resist a tempting offer.",
+    "ja": "魅力的な申し出に抵抗するのは難しい。",
+    "target": {"wordId":"w0200","senseIndex":0,"tokenIndex":4},
+    "tokens": [{"t":"It","pos":"pron"},{"t":"is","pos":"v","tense":"present"},{"t":"difficult","pos":"adj"},{"t":"to","pos":"to"},{"t":"resist","pos":"v","form":"base"},{"t":"a","pos":"art"},{"t":"tempting","pos":"adj","skip":true},{"t":"offer","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":3,"to":7,"type":"N","label":"to不定詞(名詞的用法)、真主語"}]
+  },
+  {
+    "id": "s0368",
+    "text": "The old building resisted the strong wind.",
+    "ja": "その古い建物は強風に耐えた。",
+    "target": {"wordId":"w0200","senseIndex":0,"tokenIndex":3},
+    "tokens": [{"t":"The","pos":"art"},{"t":"old","pos":"adj"},{"t":"building","pos":"n"},{"t":"resisted","pos":"v","tense":"past"},{"t":"the","pos":"art"},{"t":"strong","pos":"adj"},{"t":"wind","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0369",
+    "text": "The loud noise scared the baby.",
+    "ja": "大きな音が赤ちゃんを怖がらせた。",
+    "target": {"wordId":"w0203","senseIndex":0,"tokenIndex":3},
+    "tokens": [{"t":"The","pos":"art"},{"t":"loud","pos":"adj"},{"t":"noise","pos":"n"},{"t":"scared","pos":"v","tense":"past"},{"t":"the","pos":"art"},{"t":"baby","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0370",
+    "text": "The earthquake gave us a big scare.",
+    "ja": "地震で私たちは大いにひやりとした。",
+    "target": {"wordId":"w0203","senseIndex":1,"tokenIndex":6},
+    "tokens": [{"t":"The","pos":"art"},{"t":"earthquake","pos":"n"},{"t":"gave","pos":"v","tense":"past"},{"t":"us","pos":"pron"},{"t":"a","pos":"art"},{"t":"big","pos":"adj"},{"t":"scare","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0371",
+    "noOrder": true,
+    "text": "Children often imitate their parents.",
+    "ja": "子どもはよく親のまねをする。",
+    "target": {"wordId":"w0186","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"Children","pos":"n"},{"t":"often","pos":"adv"},{"t":"imitate","pos":"v","tense":"present"},{"t":"their","pos":"pron","skip":true},{"t":"parents","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0372",
+    "text": "She can imitate the voices of famous singers.",
+    "ja": "彼女は有名な歌手の声をまねることができる。",
+    "target": {"wordId":"w0186","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"She","pos":"pron"},{"t":"can","pos":"aux","tense":"present"},{"t":"imitate","pos":"v","form":"base"},{"t":"the","pos":"art"},{"t":"voices","pos":"n"},{"t":"of","pos":"prep"},{"t":"famous","pos":"adj"},{"t":"singers","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":5,"to":7,"type":"Madj","label":"前置詞句、voicesを修飾"}]
+  },
+  {
+    "id": "s0373",
+    "text": "A guide will assist the visitors.",
+    "ja": "ガイドが訪問客を手伝う。",
+    "target": {"wordId":"w0177","senseIndex":0,"tokenIndex":3},
+    "tokens": [{"t":"A","pos":"art"},{"t":"guide","pos":"n"},{"t":"will","pos":"aux","tense":"present"},{"t":"assist","pos":"v","form":"base"},{"t":"the","pos":"art"},{"t":"visitors","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0374",
+    "noOrder": true,
+    "text": "Volunteers assisted the elderly with their shopping.",
+    "ja": "ボランティアが高齢者の買い物を手伝った。",
+    "target": {"wordId":"w0177","senseIndex":0,"tokenIndex":1},
+    "tokens": [{"t":"Volunteers","pos":"n"},{"t":"assisted","pos":"v","tense":"past"},{"t":"the","pos":"art"},{"t":"elderly","pos":"n"},{"t":"with","pos":"prep"},{"t":"their","pos":"pron","skip":true},{"t":"shopping","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0375",
+    "noOrder": true,
+    "text": "She resembles her mother very much.",
+    "ja": "彼女は母親にとてもよく似ている。",
+    "target": {"wordId":"w0199","senseIndex":0,"tokenIndex":1},
+    "tokens": [{"t":"She","pos":"pron"},{"t":"resembles","pos":"v","tense":"present"},{"t":"her","pos":"pron","skip":true},{"t":"mother","pos":"n"},{"t":"very","pos":"adv"},{"t":"much","pos":"adv","skip":true},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0376",
+    "noOrder": true,
+    "text": "The two brothers resemble each other closely.",
+    "ja": "その二人の兄弟は互いによく似ている。",
+    "target": {"wordId":"w0199","senseIndex":0,"tokenIndex":3},
+    "tokens": [{"t":"The","pos":"art"},{"t":"two","pos":"adj","skip":true},{"t":"brothers","pos":"n"},{"t":"resemble","pos":"v","tense":"present"},{"t":"each","pos":"pron","skip":true},{"t":"other","pos":"pron","skip":true},{"t":"closely","pos":"adv"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0377",
+    "noOrder": true,
+    "text": "My father will retire next year.",
+    "ja": "父は来年、退職する。",
+    "target": {"wordId":"w0201","senseIndex":0,"tokenIndex":3},
+    "tokens": [{"t":"My","pos":"pron","skip":true},{"t":"father","pos":"n"},{"t":"will","pos":"aux","tense":"present"},{"t":"retire","pos":"v","form":"base"},{"t":"next","pos":"adj"},{"t":"year","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0378",
+    "noOrder": true,
+    "text": "She retired from the company last year.",
+    "ja": "彼女は昨年、その会社を退職した。",
+    "target": {"wordId":"w0201","senseIndex":0,"tokenIndex":1},
+    "tokens": [{"t":"She","pos":"pron"},{"t":"retired","pos":"v","tense":"past"},{"t":"from","pos":"prep"},{"t":"the","pos":"art"},{"t":"company","pos":"n"},{"t":"last","pos":"adj"},{"t":"year","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0379",
+    "text": "Do not neglect your health.",
+    "ja": "健康をおろそかにしてはいけない。",
+    "target": {"wordId":"w0192","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"Do","pos":"aux","tense":"present"},{"t":"not","pos":"adv"},{"t":"neglect","pos":"v","form":"base"},{"t":"your","pos":"pron","skip":true},{"t":"health","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0380",
+    "noOrder": true,
+    "text": "The garden died from neglect.",
+    "ja": "その庭は放置されて枯れた。",
+    "target": {"wordId":"w0192","senseIndex":1,"tokenIndex":4},
+    "tokens": [{"t":"The","pos":"art"},{"t":"garden","pos":"n"},{"t":"died","pos":"v","tense":"past"},{"t":"from","pos":"prep"},{"t":"neglect","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0381",
+    "noOrder": true,
+    "text": "The old bridge suddenly collapsed.",
+    "ja": "古い橋が突然崩れ落ちた。",
+    "target": {"wordId":"w0180","senseIndex":0,"tokenIndex":4},
+    "tokens": [{"t":"The","pos":"art"},{"t":"old","pos":"adj"},{"t":"bridge","pos":"n"},{"t":"suddenly","pos":"adv"},{"t":"collapsed","pos":"v","tense":"past"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0382",
+    "text": "The collapse of the company shocked everyone.",
+    "ja": "その会社の崩壊はみんなに衝撃を与えた。",
+    "target": {"wordId":"w0180","senseIndex":1,"tokenIndex":1},
+    "tokens": [{"t":"The","pos":"art"},{"t":"collapse","pos":"n"},{"t":"of","pos":"prep"},{"t":"the","pos":"art"},{"t":"company","pos":"n"},{"t":"shocked","pos":"v","tense":"past"},{"t":"everyone","pos":"pron"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":2,"to":4,"type":"Madj","label":"前置詞句、collapseを修飾"}]
+  },
+  {
+    "id": "s0383",
+    "text": "The new government plans to reform the tax system.",
+    "ja": "新政府は税制を改革する計画だ。",
+    "target": {"wordId":"w0198","senseIndex":0,"tokenIndex":5},
+    "tokens": [{"t":"The","pos":"art"},{"t":"new","pos":"adj"},{"t":"government","pos":"n"},{"t":"plans","pos":"v","tense":"present"},{"t":"to","pos":"to"},{"t":"reform","pos":"v","form":"base"},{"t":"the","pos":"art"},{"t":"tax","pos":"n"},{"t":"system","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":4,"to":8,"type":"N","label":"to不定詞(名詞的用法)、plansの目的語"}]
+  },
+  {
+    "id": "s0384",
+    "noOrder": true,
+    "text": "The school reform was welcomed by many parents.",
+    "ja": "その学校改革は多くの親に歓迎された。",
+    "target": {"wordId":"w0198","senseIndex":1,"tokenIndex":2},
+    "tokens": [{"t":"The","pos":"art"},{"t":"school","pos":"n"},{"t":"reform","pos":"n"},{"t":"was","pos":"aux","tense":"past"},{"t":"welcomed","pos":"v","form":"pp"},{"t":"by","pos":"prep"},{"t":"many","pos":"adj","skip":true},{"t":"parents","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0385",
+    "noOrder": true,
+    "text": "Hundreds of people protested against the new law.",
+    "ja": "何百人もの人々が新しい法律に抗議した。",
+    "target": {"wordId":"w0197","senseIndex":0,"tokenIndex":3},
+    "tokens": [{"t":"Hundreds","pos":"n"},{"t":"of","pos":"prep"},{"t":"people","pos":"n"},{"t":"protested","pos":"v","tense":"past"},{"t":"against","pos":"prep"},{"t":"the","pos":"art"},{"t":"new","pos":"adj"},{"t":"law","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0386",
+    "noOrder": true,
+    "text": "The workers held a protest in front of the factory.",
+    "ja": "労働者たちは工場の前で抗議活動を行った。",
+    "target": {"wordId":"w0197","senseIndex":1,"tokenIndex":4},
+    "tokens": [{"t":"The","pos":"art"},{"t":"workers","pos":"n"},{"t":"held","pos":"v","tense":"past"},{"t":"a","pos":"art"},{"t":"protest","pos":"n"},{"t":"in","pos":"prep"},{"t":"front","pos":"n"},{"t":"of","pos":"prep"},{"t":"the","pos":"art"},{"t":"factory","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0387",
+    "text": "I owe you an apology.",
+    "ja": "私はあなたに謝らなければならない。",
+    "target": {"wordId":"w0193","senseIndex":0,"tokenIndex":1},
+    "tokens": [{"t":"I","pos":"pron"},{"t":"owe","pos":"v","tense":"present"},{"t":"you","pos":"pron"},{"t":"an","pos":"art"},{"t":"apology","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0388",
+    "noOrder": true,
+    "text": "He owes his success to his teacher.",
+    "ja": "彼が成功したのは先生のおかげだ。",
+    "target": {"wordId":"w0193","senseIndex":0,"tokenIndex":1},
+    "tokens": [{"t":"He","pos":"pron"},{"t":"owes","pos":"v","tense":"present"},{"t":"his","pos":"pron","skip":true},{"t":"success","pos":"n"},{"t":"to","pos":"prep"},{"t":"his","pos":"pron","skip":true},{"t":"teacher","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0389",
+    "noOrder": true,
+    "text": "The country cannot sustain rapid growth for long.",
+    "ja": "その国は急速な成長を長くは持続できない。",
+    "target": {"wordId":"w0206","senseIndex":0,"tokenIndex":3},
+    "tokens": [{"t":"The","pos":"art"},{"t":"country","pos":"n"},{"t":"cannot","pos":"aux","tense":"present"},{"t":"sustain","pos":"v","form":"base"},{"t":"rapid","pos":"adj"},{"t":"growth","pos":"n"},{"t":"for","pos":"prep"},{"t":"long","pos":"adv"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0390",
+    "noOrder": true,
+    "text": "Food and water sustain life.",
+    "ja": "食べ物と水は命を支える。",
+    "target": {"wordId":"w0206","senseIndex":0,"tokenIndex":3},
+    "tokens": [{"t":"Food","pos":"n"},{"t":"and","pos":"conj"},{"t":"water","pos":"n"},{"t":"sustain","pos":"v","tense":"present"},{"t":"life","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0391",
+    "noOrder": true,
+    "text": "The teacher assigned a different task to each student.",
+    "ja": "先生は生徒一人ひとりに違う課題を割り当てた。",
+    "target": {"wordId":"w0176","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"The","pos":"art"},{"t":"teacher","pos":"n"},{"t":"assigned","pos":"v","tense":"past"},{"t":"a","pos":"art"},{"t":"different","pos":"adj"},{"t":"task","pos":"n"},{"t":"to","pos":"prep"},{"t":"each","pos":"adj","skip":true},{"t":"student","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0392",
+    "noOrder": true,
+    "text": "I was assigned to the sales department.",
+    "ja": "私は営業部に配属された。",
+    "target": {"wordId":"w0176","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"I","pos":"pron"},{"t":"was","pos":"aux","tense":"past"},{"t":"assigned","pos":"v","form":"pp"},{"t":"to","pos":"prep"},{"t":"the","pos":"art"},{"t":"sales","pos":"n"},{"t":"department","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0393",
+    "text": "She accomplished everything she had planned.",
+    "ja": "彼女は計画していたことをすべて成し遂げた。",
+    "target": {"wordId":"w0173","senseIndex":0,"tokenIndex":1},
+    "tokens": [{"t":"She","pos":"pron"},{"t":"accomplished","pos":"v","tense":"past"},{"t":"everything","pos":"pron"},{"t":"she","pos":"pron"},{"t":"had","pos":"aux","tense":"past"},{"t":"planned","pos":"v","form":"pp"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":3,"to":5,"type":"Madj","label":"関係詞節(目的格の省略)、everythingを修飾"}]
+  },
+  {
+    "id": "s0394",
+    "text": "It took years to accomplish this goal.",
+    "ja": "この目標を達成するのに何年もかかった。",
+    "target": {"wordId":"w0173","senseIndex":0,"tokenIndex":4},
+    "tokens": [{"t":"It","pos":"pron"},{"t":"took","pos":"v","tense":"past"},{"t":"years","pos":"n"},{"t":"to","pos":"to"},{"t":"accomplish","pos":"v","form":"base"},{"t":"this","pos":"adj","skip":true},{"t":"goal","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":3,"to":6,"type":"N","label":"to不定詞(名詞的用法)、真主語"}]
+  },
+  {
+    "id": "s0395",
+    "noOrder": true,
+    "text": "Age often brings wisdom.",
+    "ja": "年を重ねるとしばしば知恵がつく。",
+    "target": {"wordId":"w0207","senseIndex":0,"tokenIndex":3},
+    "tokens": [{"t":"Age","pos":"n"},{"t":"often","pos":"adv"},{"t":"brings","pos":"v","tense":"present"},{"t":"wisdom","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0396",
+    "noOrder": true,
+    "text": "The old man was famous for his wisdom.",
+    "ja": "その老人は知恵で有名だった。",
+    "target": {"wordId":"w0207","senseIndex":0,"tokenIndex":7},
+    "tokens": [{"t":"The","pos":"art"},{"t":"old","pos":"adj"},{"t":"man","pos":"n"},{"t":"was","pos":"v","tense":"past"},{"t":"famous","pos":"adj"},{"t":"for","pos":"prep"},{"t":"his","pos":"pron","skip":true},{"t":"wisdom","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0397",
+    "text": "Literacy is the ability to read and write.",
+    "ja": "リテラシーとは、読み書きする能力のことだ。",
+    "target": {"wordId":"w0189","senseIndex":0,"tokenIndex":0},
+    "tokens": [{"t":"Literacy","pos":"n"},{"t":"is","pos":"v","tense":"present"},{"t":"the","pos":"art"},{"t":"ability","pos":"n"},{"t":"to","pos":"to"},{"t":"read","pos":"v","form":"base"},{"t":"and","pos":"conj"},{"t":"write","pos":"v","form":"base"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":4,"to":7,"type":"Madj","label":"to不定詞(形容詞的用法)、abilityを修飾"}]
+  },
+  {
+    "id": "s0398",
+    "noOrder": true,
+    "text": "Financial literacy should be taught at school.",
+    "ja": "金融に関する知識と能力は、学校で教えられるべきだ。",
+    "target": {"wordId":"w0189","senseIndex":0,"tokenIndex":1},
+    "tokens": [{"t":"Financial","pos":"adj"},{"t":"literacy","pos":"n"},{"t":"should","pos":"aux","tense":"present"},{"t":"be","pos":"aux","form":"base"},{"t":"taught","pos":"v","form":"pp"},{"t":"at","pos":"prep"},{"t":"school","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0399",
+    "text": "This temple is part of our cultural heritage.",
+    "ja": "この寺は私たちの文化遺産の一部だ。",
+    "target": {"wordId":"w0185","senseIndex":0,"tokenIndex":7},
+    "tokens": [{"t":"This","pos":"pron","skip":true},{"t":"temple","pos":"n"},{"t":"is","pos":"v","tense":"present"},{"t":"part","pos":"n"},{"t":"of","pos":"prep"},{"t":"our","pos":"pron","skip":true},{"t":"cultural","pos":"adj"},{"t":"heritage","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":4,"to":7,"type":"Madj","label":"前置詞句、partを修飾"}]
+  },
+  {
+    "id": "s0400",
+    "text": "Many countries protect their national heritage.",
+    "ja": "多くの国が自国の遺産を守っている。",
+    "target": {"wordId":"w0185","senseIndex":0,"tokenIndex":5},
+    "tokens": [{"t":"Many","pos":"adj","skip":true},{"t":"countries","pos":"n"},{"t":"protect","pos":"v","tense":"present"},{"t":"their","pos":"pron","skip":true},{"t":"national","pos":"adj"},{"t":"heritage","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0401",
+    "noOrder": true,
+    "text": "The astronauts completed their mission safely.",
+    "ja": "宇宙飛行士たちは任務を無事に終えた。",
+    "target": {"wordId":"w0190","senseIndex":0,"tokenIndex":4},
+    "tokens": [{"t":"The","pos":"art"},{"t":"astronauts","pos":"n"},{"t":"completed","pos":"v","tense":"past"},{"t":"their","pos":"pron","skip":true},{"t":"mission","pos":"n"},{"t":"safely","pos":"adv"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0402",
+    "text": "Our mission is to protect the environment.",
+    "ja": "私たちの使命は環境を守ることだ。",
+    "target": {"wordId":"w0190","senseIndex":0,"tokenIndex":1},
+    "tokens": [{"t":"Our","pos":"pron","skip":true},{"t":"mission","pos":"n"},{"t":"is","pos":"v","tense":"present"},{"t":"to","pos":"to"},{"t":"protect","pos":"v","form":"base"},{"t":"the","pos":"art"},{"t":"environment","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":3,"to":6,"type":"N","label":"to不定詞(名詞的用法)、補語"}]
+  },
+  {
+    "id": "s0403",
+    "text": "You need a license to drive a car.",
+    "ja": "車を運転するには免許が必要だ。",
+    "target": {"wordId":"w0188","senseIndex":0,"tokenIndex":3},
+    "tokens": [{"t":"You","pos":"pron"},{"t":"need","pos":"v","tense":"present"},{"t":"a","pos":"art"},{"t":"license","pos":"n"},{"t":"to","pos":"to"},{"t":"drive","pos":"v","form":"base"},{"t":"a","pos":"art"},{"t":"car","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":4,"to":7,"type":"Madj","label":"to不定詞(形容詞的用法)、licenseを修飾"}]
+  },
+  {
+    "id": "s0404",
+    "text": "The city licenses all taxi drivers.",
+    "ja": "市はすべてのタクシー運転手に免許を与えている。",
+    "target": {"wordId":"w0188","senseIndex":1,"tokenIndex":2},
+    "tokens": [{"t":"The","pos":"art"},{"t":"city","pos":"n"},{"t":"licenses","pos":"v","tense":"present"},{"t":"all","pos":"adj","skip":true},{"t":"taxi","pos":"n"},{"t":"drivers","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0405",
+    "noOrder": true,
+    "text": "The elite often live apart from ordinary people.",
+    "ja": "エリートはふつうの人々から離れて暮らすことが多い。",
+    "target": {"wordId":"w0182","senseIndex":0,"tokenIndex":1},
+    "tokens": [{"t":"The","pos":"art"},{"t":"elite","pos":"n"},{"t":"often","pos":"adv"},{"t":"live","pos":"v","tense":"present"},{"t":"apart","pos":"adv"},{"t":"from","pos":"prep"},{"t":"ordinary","pos":"adj"},{"t":"people","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0406",
+    "text": "He went to an elite university.",
+    "ja": "彼はエリート大学に通った。",
+    "target": {"wordId":"w0182","senseIndex":1,"tokenIndex":4},
+    "tokens": [{"t":"He","pos":"pron"},{"t":"went","pos":"v","tense":"past"},{"t":"to","pos":"prep"},{"t":"an","pos":"art"},{"t":"elite","pos":"adj"},{"t":"university","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0407",
+    "text": "The cake has three layers.",
+    "ja": "そのケーキは3層になっている。",
+    "target": {"wordId":"w0187","senseIndex":0,"tokenIndex":4},
+    "tokens": [{"t":"The","pos":"art"},{"t":"cake","pos":"n"},{"t":"has","pos":"v","tense":"present"},{"t":"three","pos":"adj","skip":true},{"t":"layers","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0408",
+    "text": "A thin layer of ice covered the lake.",
+    "ja": "薄い氷の層が湖を覆っていた。",
+    "target": {"wordId":"w0187","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"A","pos":"art"},{"t":"thin","pos":"adj"},{"t":"layer","pos":"n"},{"t":"of","pos":"prep"},{"t":"ice","pos":"n"},{"t":"covered","pos":"v","tense":"past"},{"t":"the","pos":"art"},{"t":"lake","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":3,"to":4,"type":"Madj","label":"前置詞句、layerを修飾"}]
+  },
+  {
+    "id": "s0409",
+    "text": "The motor of this machine is very powerful.",
+    "ja": "この機械のモーターはとても強力だ。",
+    "target": {"wordId":"w0191","senseIndex":0,"tokenIndex":1},
+    "tokens": [{"t":"The","pos":"art"},{"t":"motor","pos":"n"},{"t":"of","pos":"prep"},{"t":"this","pos":"adj","skip":true},{"t":"machine","pos":"n"},{"t":"is","pos":"v","tense":"present"},{"t":"very","pos":"adv"},{"t":"powerful","pos":"adj"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":2,"to":4,"type":"Madj","label":"前置詞句、motorを修飾"}]
+  },
+  {
+    "id": "s0410",
+    "text": "The factory makes motor vehicles.",
+    "ja": "その工場は自動車を製造している。",
+    "target": {"wordId":"w0191","senseIndex":1,"tokenIndex":3},
+    "tokens": [{"t":"The","pos":"art"},{"t":"factory","pos":"n"},{"t":"makes","pos":"v","tense":"present"},{"t":"motor","pos":"adj"},{"t":"vehicles","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0411",
+    "noOrder": true,
+    "text": "Meat and fish are rich in protein.",
+    "ja": "肉と魚はたんぱく質が豊富だ。",
+    "target": {"wordId":"w0196","senseIndex":0,"tokenIndex":6},
+    "tokens": [{"t":"Meat","pos":"n"},{"t":"and","pos":"conj"},{"t":"fish","pos":"n"},{"t":"are","pos":"v","tense":"present"},{"t":"rich","pos":"adj"},{"t":"in","pos":"prep"},{"t":"protein","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0412",
+    "noOrder": true,
+    "text": "Your body needs protein to build muscle.",
+    "ja": "体は筋肉をつくるのにたんぱく質を必要とする。",
+    "target": {"wordId":"w0196","senseIndex":0,"tokenIndex":3},
+    "tokens": [{"t":"Your","pos":"pron","skip":true},{"t":"body","pos":"n"},{"t":"needs","pos":"v","tense":"present"},{"t":"protein","pos":"n"},{"t":"to","pos":"to"},{"t":"build","pos":"v","form":"base"},{"t":"muscle","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":4,"to":6,"type":"Madv","label":"to不定詞(副詞的用法・目的)、needsを修飾"}]
+  },
+  {
+    "id": "s0413",
+    "text": "Teaching is a respected profession.",
+    "ja": "教職は尊敬される職業だ。",
+    "target": {"wordId":"w0195","senseIndex":0,"tokenIndex":4},
+    "tokens": [{"t":"Teaching","pos":"n","skip":true},{"t":"is","pos":"v","tense":"present"},{"t":"a","pos":"art"},{"t":"respected","pos":"adj"},{"t":"profession","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0414",
+    "noOrder": true,
+    "text": "She chose medicine as her profession.",
+    "ja": "彼女は職業として医学を選んだ。",
+    "target": {"wordId":"w0195","senseIndex":0,"tokenIndex":5},
+    "tokens": [{"t":"She","pos":"pron"},{"t":"chose","pos":"v","tense":"past"},{"t":"medicine","pos":"n"},{"t":"as","pos":"prep"},{"t":"her","pos":"pron","skip":true},{"t":"profession","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0415",
+    "text": "I did not notice the sign on the wall.",
+    "ja": "壁の標識に気づかなかった。",
+    "target": {"wordId":"w0229","senseIndex":0,"tokenIndex":3},
+    "tokens": [{"t":"I","pos":"pron"},{"t":"did","pos":"aux","tense":"past"},{"t":"not","pos":"adv"},{"t":"notice","pos":"v","form":"base"},{"t":"the","pos":"art"},{"t":"sign","pos":"n"},{"t":"on","pos":"prep"},{"t":"the","pos":"art"},{"t":"wall","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":6,"to":8,"type":"Madj","label":"前置詞句、signを修飾"}]
+  },
+  {
+    "id": "s0416",
+    "noOrder": true,
+    "text": "The school put up a notice about the festival.",
+    "ja": "学校は文化祭についての掲示を出した。",
+    "target": {"wordId":"w0229","senseIndex":1,"tokenIndex":5},
+    "tokens": [{"t":"The","pos":"art"},{"t":"school","pos":"n"},{"t":"put","pos":"v","tense":"past"},{"t":"up","pos":"adv"},{"t":"a","pos":"art"},{"t":"notice","pos":"n"},{"t":"about","pos":"prep"},{"t":"the","pos":"art"},{"t":"festival","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0417",
+    "noOrder": true,
+    "text": "The article refers to a famous study.",
+    "ja": "その記事は有名な研究に言及している。",
+    "target": {"wordId":"w0240","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"The","pos":"art"},{"t":"article","pos":"n"},{"t":"refers","pos":"v","tense":"present"},{"t":"to","pos":"prep"},{"t":"a","pos":"art"},{"t":"famous","pos":"adj"},{"t":"study","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0418",
+    "noOrder": true,
+    "text": "People often refer to him as a genius.",
+    "ja": "人々は彼をよく天才と呼ぶ。",
+    "target": {"wordId":"w0240","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"People","pos":"n"},{"t":"often","pos":"adv"},{"t":"refer","pos":"v","tense":"present"},{"t":"to","pos":"prep"},{"t":"him","pos":"pron"},{"t":"as","pos":"prep"},{"t":"a","pos":"art"},{"t":"genius","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0419",
+    "text": "The train is approaching the station.",
+    "ja": "電車が駅に近づいている。",
+    "target": {"wordId":"w0212","senseIndex":0,"tokenIndex":3},
+    "tokens": [{"t":"The","pos":"art"},{"t":"train","pos":"n"},{"t":"is","pos":"aux","tense":"present"},{"t":"approaching","pos":"v","form":"ing"},{"t":"the","pos":"art"},{"t":"station","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0420",
+    "text": "We need a new approach to this problem.",
+    "ja": "この問題には新しい取り組み方が必要だ。",
+    "target": {"wordId":"w0212","senseIndex":1,"tokenIndex":4},
+    "tokens": [{"t":"We","pos":"pron"},{"t":"need","pos":"v","tense":"present"},{"t":"a","pos":"art"},{"t":"new","pos":"adj"},{"t":"approach","pos":"n"},{"t":"to","pos":"prep"},{"t":"this","pos":"adj","skip":true},{"t":"problem","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":5,"to":7,"type":"Madj","label":"前置詞句、approachを修飾"}]
+  },
+  {
+    "id": "s0421",
+    "text": "I wonder if he will come.",
+    "ja": "彼は来るのかなと思う。",
+    "target": {"wordId":"w0251","senseIndex":0,"tokenIndex":1},
+    "tokens": [{"t":"I","pos":"pron"},{"t":"wonder","pos":"v","tense":"present"},{"t":"if","pos":"conj"},{"t":"he","pos":"pron"},{"t":"will","pos":"aux","tense":"present"},{"t":"come","pos":"v","form":"base"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":2,"to":5,"type":"N","label":"名詞節(if節)、wonderの目的語"}]
+  },
+  {
+    "id": "s0422",
+    "noOrder": true,
+    "text": "We wondered at the beauty of the lake.",
+    "ja": "私たちはその湖の美しさに驚いた。",
+    "target": {"wordId":"w0251","senseIndex":0,"tokenIndex":1},
+    "tokens": [{"t":"We","pos":"pron"},{"t":"wondered","pos":"v","tense":"past"},{"t":"at","pos":"prep"},{"t":"the","pos":"art"},{"t":"beauty","pos":"n"},{"t":"of","pos":"prep"},{"t":"the","pos":"art"},{"t":"lake","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0423",
+    "text": "Can you imagine life without phones?",
+    "ja": "携帯電話のない生活を想像できますか。",
+    "target": {"wordId":"w0224","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"Can","pos":"aux","tense":"present"},{"t":"you","pos":"pron"},{"t":"imagine","pos":"v","form":"base"},{"t":"life","pos":"n"},{"t":"without","pos":"prep"},{"t":"phones","pos":"n"},{"t":"?","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0424",
+    "text": "I imagine that he is tired.",
+    "ja": "彼は疲れているのだろうと思う。",
+    "target": {"wordId":"w0224","senseIndex":0,"tokenIndex":1},
+    "tokens": [{"t":"I","pos":"pron"},{"t":"imagine","pos":"v","tense":"present"},{"t":"that","pos":"conj"},{"t":"he","pos":"pron"},{"t":"is","pos":"v","tense":"present"},{"t":"tired","pos":"adj"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":2,"to":5,"type":"N","label":"名詞節(that節)、imagineの目的語"}]
+  },
+  {
+    "id": "s0425",
+    "noOrder": true,
+    "text": "I did not recognize him at first.",
+    "ja": "私は最初、彼だとわからなかった。",
+    "target": {"wordId":"w0239","senseIndex":0,"tokenIndex":3},
+    "tokens": [{"t":"I","pos":"pron"},{"t":"did","pos":"aux","tense":"past"},{"t":"not","pos":"adv"},{"t":"recognize","pos":"v","form":"base"},{"t":"him","pos":"pron"},{"t":"at","pos":"prep"},{"t":"first","pos":"adv"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0426",
+    "text": "The government recognized the new country.",
+    "ja": "政府はその新しい国を承認した。",
+    "target": {"wordId":"w0239","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"The","pos":"art"},{"t":"government","pos":"n"},{"t":"recognized","pos":"v","tense":"past"},{"t":"the","pos":"art"},{"t":"new","pos":"adj"},{"t":"country","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0427",
+    "noOrder": true,
+    "text": "She can solve any problem quickly.",
+    "ja": "彼女はどんな問題もすばやく解くことができる。",
+    "target": {"wordId":"w0241","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"She","pos":"pron"},{"t":"can","pos":"aux","tense":"present"},{"t":"solve","pos":"v","form":"base"},{"t":"any","pos":"adj","skip":true},{"t":"problem","pos":"n"},{"t":"quickly","pos":"adv"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0428",
+    "noOrder": true,
+    "text": "We must solve this problem before it gets worse.",
+    "ja": "悪化する前に、この問題を解決しなければならない。",
+    "target": {"wordId":"w0241","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"We","pos":"pron"},{"t":"must","pos":"aux","tense":"present"},{"t":"solve","pos":"v","form":"base"},{"t":"this","pos":"adj","skip":true},{"t":"problem","pos":"n"},{"t":"before","pos":"conj"},{"t":"it","pos":"pron"},{"t":"gets","pos":"v","tense":"present"},{"t":"worse","pos":"adj"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":5,"to":8,"type":"Madv","label":"副詞節(時)、solveを修飾"}]
+  },
+  {
+    "id": "s0429",
+    "noOrder": true,
+    "text": "Accidents often occur at night.",
+    "ja": "事故は夜によく起こる。",
+    "target": {"wordId":"w0230","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"Accidents","pos":"n"},{"t":"often","pos":"adv"},{"t":"occur","pos":"v","tense":"present"},{"t":"at","pos":"prep"},{"t":"night","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0430",
+    "text": "It occurred to me that I forgot his name.",
+    "ja": "彼の名前を忘れたことに思い当たった。",
+    "target": {"wordId":"w0230","senseIndex":0,"tokenIndex":1},
+    "tokens": [{"t":"It","pos":"pron"},{"t":"occurred","pos":"v","tense":"past"},{"t":"to","pos":"prep"},{"t":"me","pos":"pron"},{"t":"that","pos":"conj"},{"t":"I","pos":"pron"},{"t":"forgot","pos":"v","tense":"past"},{"t":"his","pos":"pron","skip":true},{"t":"name","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":4,"to":8,"type":"N","label":"名詞節(that節)、真主語"}]
+  },
+  {
+    "id": "s0431",
+    "text": "He argued that the plan was too risky.",
+    "ja": "彼は、その計画は危険すぎると主張した。",
+    "target": {"wordId":"w0213","senseIndex":0,"tokenIndex":1},
+    "tokens": [{"t":"He","pos":"pron"},{"t":"argued","pos":"v","tense":"past"},{"t":"that","pos":"conj"},{"t":"the","pos":"art"},{"t":"plan","pos":"n"},{"t":"was","pos":"v","tense":"past"},{"t":"too","pos":"adv"},{"t":"risky","pos":"adj"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":2,"to":7,"type":"N","label":"名詞節(that節)、arguedの目的語"}]
+  },
+  {
+    "id": "s0432",
+    "noOrder": true,
+    "text": "They argued about money all night.",
+    "ja": "彼らは一晩中お金のことで言い争った。",
+    "target": {"wordId":"w0213","senseIndex":0,"tokenIndex":1},
+    "tokens": [{"t":"They","pos":"pron"},{"t":"argued","pos":"v","tense":"past"},{"t":"about","pos":"prep"},{"t":"money","pos":"n"},{"t":"all","pos":"adj","skip":true},{"t":"night","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0433",
+    "text": "She claimed that she had never met him.",
+    "ja": "彼女は彼に会ったことがないと主張した。",
+    "target": {"wordId":"w0215","senseIndex":0,"tokenIndex":1},
+    "tokens": [{"t":"She","pos":"pron"},{"t":"claimed","pos":"v","tense":"past"},{"t":"that","pos":"conj"},{"t":"she","pos":"pron"},{"t":"had","pos":"aux","tense":"past"},{"t":"never","pos":"adv"},{"t":"met","pos":"v","form":"pp"},{"t":"him","pos":"pron"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":2,"to":7,"type":"N","label":"名詞節(that節)、claimedの目的語"}]
+  },
+  {
+    "id": "s0434",
+    "noOrder": true,
+    "text": "Scientists rejected his claim as false.",
+    "ja": "科学者たちは彼の主張を誤りだとして退けた。",
+    "target": {"wordId":"w0215","senseIndex":1,"tokenIndex":3},
+    "tokens": [{"t":"Scientists","pos":"n"},{"t":"rejected","pos":"v","tense":"past"},{"t":"his","pos":"pron","skip":true},{"t":"claim","pos":"n"},{"t":"as","pos":"prep"},{"t":"false","pos":"adj"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0435",
+    "noOrder": true,
+    "text": "She could not express her feelings in words.",
+    "ja": "彼女は気持ちを言葉で表せなかった。",
+    "target": {"wordId":"w0221","senseIndex":0,"tokenIndex":3},
+    "tokens": [{"t":"She","pos":"pron"},{"t":"could","pos":"aux","tense":"past"},{"t":"not","pos":"adv"},{"t":"express","pos":"v","form":"base"},{"t":"her","pos":"pron","skip":true},{"t":"feelings","pos":"n"},{"t":"in","pos":"prep"},{"t":"words","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0436",
+    "noOrder": true,
+    "text": "I sent the letter by express mail.",
+    "ja": "私はその手紙を速達で送った。",
+    "target": {"wordId":"w0221","senseIndex":1,"tokenIndex":5},
+    "tokens": [{"t":"I","pos":"pron"},{"t":"sent","pos":"v","tense":"past"},{"t":"the","pos":"art"},{"t":"letter","pos":"n"},{"t":"by","pos":"prep"},{"t":"express","pos":"adj"},{"t":"mail","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0437",
+    "text": "The artist drew a picture of a horse.",
+    "ja": "画家は馬の絵を描いた。",
+    "target": {"wordId":"w0218","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"The","pos":"art"},{"t":"artist","pos":"n"},{"t":"drew","pos":"v","tense":"past"},{"t":"a","pos":"art"},{"t":"picture","pos":"n"},{"t":"of","pos":"prep"},{"t":"a","pos":"art"},{"t":"horse","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":5,"to":7,"type":"Madj","label":"前置詞句、pictureを修飾"}]
+  },
+  {
+    "id": "s0438",
+    "text": "The festival draws thousands of visitors.",
+    "ja": "その祭りは何千人もの訪問客を引きつける。",
+    "target": {"wordId":"w0218","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"The","pos":"art"},{"t":"festival","pos":"n"},{"t":"draws","pos":"v","tense":"present"},{"t":"thousands","pos":"n"},{"t":"of","pos":"prep"},{"t":"visitors","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":4,"to":5,"type":"Madj","label":"前置詞句、thousandsを修飾"}]
+  },
+  {
+    "id": "s0439",
+    "noOrder": true,
+    "text": "Do not waste your time on this.",
+    "ja": "こんなことに時間を無駄にしてはいけない。",
+    "target": {"wordId":"w0250","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"Do","pos":"aux","tense":"present"},{"t":"not","pos":"adv"},{"t":"waste","pos":"v","form":"base"},{"t":"your","pos":"pron","skip":true},{"t":"time","pos":"n"},{"t":"on","pos":"prep"},{"t":"this","pos":"pron","skip":true},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0440",
+    "text": "Factories produce a lot of waste.",
+    "ja": "工場は大量の廃棄物を出す。",
+    "target": {"wordId":"w0250","senseIndex":1,"tokenIndex":5},
+    "tokens": [{"t":"Factories","pos":"n"},{"t":"produce","pos":"v","tense":"present"},{"t":"a","pos":"art"},{"t":"lot","pos":"n","skip":true},{"t":"of","pos":"prep"},{"t":"waste","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":4,"to":5,"type":"Madj","label":"前置詞句、lotを修飾"}]
+  },
+  {
+    "id": "s0441",
+    "noOrder": true,
+    "text": "Technology continues to advance rapidly.",
+    "ja": "科学技術は急速に進歩し続けている。",
+    "target": {"wordId":"w0210","senseIndex":0,"tokenIndex":3},
+    "tokens": [{"t":"Technology","pos":"n"},{"t":"continues","pos":"v","tense":"present"},{"t":"to","pos":"to"},{"t":"advance","pos":"v","form":"base"},{"t":"rapidly","pos":"adv"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":2,"to":4,"type":"N","label":"to不定詞(名詞的用法)、continuesの目的語"}]
+  },
+  {
+    "id": "s0442",
+    "noOrder": true,
+    "text": "There has been great advance in medicine.",
+    "ja": "医学は大きく進歩した。",
+    "target": {"wordId":"w0210","senseIndex":1,"tokenIndex":4},
+    "tokens": [{"t":"There","pos":"adv","skip":true},{"t":"has","pos":"aux","tense":"present"},{"t":"been","pos":"v","form":"pp"},{"t":"great","pos":"adj"},{"t":"advance","pos":"n"},{"t":"in","pos":"prep"},{"t":"medicine","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0443",
+    "noOrder": true,
+    "text": "The fire spread quickly through the forest.",
+    "ja": "火は森の中を急速に燃え広がった。",
+    "target": {"wordId":"w0242","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"The","pos":"art"},{"t":"fire","pos":"n"},{"t":"spread","pos":"v","tense":"past"},{"t":"quickly","pos":"adv"},{"t":"through","pos":"prep"},{"t":"the","pos":"art"},{"t":"forest","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0444",
+    "noOrder": true,
+    "text": "Experts warn about the spread of the disease.",
+    "ja": "専門家は病気の蔓延について警告している。",
+    "target": {"wordId":"w0242","senseIndex":1,"tokenIndex":4},
+    "tokens": [{"t":"Experts","pos":"n"},{"t":"warn","pos":"v","tense":"present"},{"t":"about","pos":"prep"},{"t":"the","pos":"art"},{"t":"spread","pos":"n"},{"t":"of","pos":"prep"},{"t":"the","pos":"art"},{"t":"disease","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":5,"to":7,"type":"Madj","label":"前置詞句、spreadを修飾"}]
+  },
+  {
+    "id": "s0445",
+    "noOrder": true,
+    "text": "She prepared dinner for her guests.",
+    "ja": "彼女は客のために夕食を用意した。",
+    "target": {"wordId":"w0235","senseIndex":0,"tokenIndex":1},
+    "tokens": [{"t":"She","pos":"pron"},{"t":"prepared","pos":"v","tense":"past"},{"t":"dinner","pos":"n"},{"t":"for","pos":"prep"},{"t":"her","pos":"pron","skip":true},{"t":"guests","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0446",
+    "noOrder": true,
+    "text": "We must prepare for the exam.",
+    "ja": "私たちは試験に備えなければならない。",
+    "target": {"wordId":"w0235","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"We","pos":"pron"},{"t":"must","pos":"aux","tense":"present"},{"t":"prepare","pos":"v","form":"base"},{"t":"for","pos":"prep"},{"t":"the","pos":"art"},{"t":"exam","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0447",
+    "noOrder": true,
+    "text": "He gained a lot of experience abroad.",
+    "ja": "彼は海外で多くの経験を積んだ。",
+    "target": {"wordId":"w0223","senseIndex":0,"tokenIndex":1},
+    "tokens": [{"t":"He","pos":"pron"},{"t":"gained","pos":"v","tense":"past"},{"t":"a","pos":"art"},{"t":"lot","pos":"n","skip":true},{"t":"of","pos":"prep"},{"t":"experience","pos":"n"},{"t":"abroad","pos":"adv"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0448",
+    "text": "The company reported a big gain in profit.",
+    "ja": "その会社は利益が大きく増えたと報告した。",
+    "target": {"wordId":"w0223","senseIndex":1,"tokenIndex":5},
+    "tokens": [{"t":"The","pos":"art"},{"t":"company","pos":"n"},{"t":"reported","pos":"v","tense":"past"},{"t":"a","pos":"art"},{"t":"big","pos":"adj"},{"t":"gain","pos":"n"},{"t":"in","pos":"prep"},{"t":"profit","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":6,"to":7,"type":"Madj","label":"前置詞句、gainを修飾"}]
+  },
+  {
+    "id": "s0449",
+    "noOrder": true,
+    "text": "You can achieve your goals by working hard.",
+    "ja": "懸命に努力すれば、目標を達成できる。",
+    "target": {"wordId":"w0209","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"You","pos":"pron"},{"t":"can","pos":"aux","tense":"present"},{"t":"achieve","pos":"v","form":"base"},{"t":"your","pos":"pron","skip":true},{"t":"goals","pos":"n"},{"t":"by","pos":"prep"},{"t":"working","pos":"v","form":"ing"},{"t":"hard","pos":"adv"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":5,"to":7,"type":"Madv","label":"前置詞句(手段)、achieveを修飾"}]
+  },
+  {
+    "id": "s0450",
+    "noOrder": true,
+    "text": "She achieved great success as a singer.",
+    "ja": "彼女は歌手として大きな成功を収めた。",
+    "target": {"wordId":"w0209","senseIndex":0,"tokenIndex":1},
+    "tokens": [{"t":"She","pos":"pron"},{"t":"achieved","pos":"v","tense":"past"},{"t":"great","pos":"adj"},{"t":"success","pos":"n"},{"t":"as","pos":"prep"},{"t":"a","pos":"art"},{"t":"singer","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0451",
+    "noOrder": true,
+    "text": "They established a new school in the town.",
+    "ja": "彼らはその町に新しい学校を設立した。",
+    "target": {"wordId":"w0220","senseIndex":0,"tokenIndex":1},
+    "tokens": [{"t":"They","pos":"pron"},{"t":"established","pos":"v","tense":"past"},{"t":"a","pos":"art"},{"t":"new","pos":"adj"},{"t":"school","pos":"n"},{"t":"in","pos":"prep"},{"t":"the","pos":"art"},{"t":"town","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0452",
+    "text": "It takes time to establish trust.",
+    "ja": "信頼を築くには時間がかかる。",
+    "target": {"wordId":"w0220","senseIndex":0,"tokenIndex":4},
+    "tokens": [{"t":"It","pos":"pron"},{"t":"takes","pos":"v","tense":"present"},{"t":"time","pos":"n"},{"t":"to","pos":"to"},{"t":"establish","pos":"v","form":"base"},{"t":"trust","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":3,"to":5,"type":"N","label":"to不定詞(名詞的用法)、真主語"}]
+  },
+  {
+    "id": "s0453",
+    "noOrder": true,
+    "text": "The farm supplies milk to local shops.",
+    "ja": "その農場は地元の店に牛乳を供給している。",
+    "target": {"wordId":"w0244","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"The","pos":"art"},{"t":"farm","pos":"n"},{"t":"supplies","pos":"v","tense":"present"},{"t":"milk","pos":"n"},{"t":"to","pos":"prep"},{"t":"local","pos":"adj"},{"t":"shops","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0454",
+    "text": "The supply of water was cut off.",
+    "ja": "水の供給が止められた。",
+    "target": {"wordId":"w0244","senseIndex":1,"tokenIndex":1},
+    "tokens": [{"t":"The","pos":"art"},{"t":"supply","pos":"n"},{"t":"of","pos":"prep"},{"t":"water","pos":"n"},{"t":"was","pos":"aux","tense":"past"},{"t":"cut","pos":"v","form":"pp"},{"t":"off","pos":"adv"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":2,"to":3,"type":"Madj","label":"前置詞句、supplyを修飾"}]
+  },
+  {
+    "id": "s0455",
+    "text": "I suppose that you are right.",
+    "ja": "あなたの言うとおりだと思う。",
+    "target": {"wordId":"w0245","senseIndex":0,"tokenIndex":1},
+    "tokens": [{"t":"I","pos":"pron"},{"t":"suppose","pos":"v","tense":"present"},{"t":"that","pos":"conj"},{"t":"you","pos":"pron"},{"t":"are","pos":"v","tense":"present"},{"t":"right","pos":"adj"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":2,"to":5,"type":"N","label":"名詞節(that節)、supposeの目的語"}]
+  },
+  {
+    "id": "s0456",
+    "text": "Suppose that you won a million dollars.",
+    "ja": "100万ドル当たったと仮定してみよう。",
+    "target": {"wordId":"w0245","senseIndex":0,"tokenIndex":0},
+    "tokens": [{"t":"Suppose","pos":"v","form":"base"},{"t":"that","pos":"conj"},{"t":"you","pos":"pron"},{"t":"won","pos":"v","tense":"past"},{"t":"a","pos":"art"},{"t":"million","pos":"adj","skip":true},{"t":"dollars","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":1,"to":6,"type":"N","label":"名詞節(that節)、Supposeの目的語"}]
+  },
+  {
+    "id": "s0457",
+    "noOrder": true,
+    "text": "The doctor performed the operation successfully.",
+    "ja": "医師は手術を成功させた。",
+    "target": {"wordId":"w0232","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"The","pos":"art"},{"t":"doctor","pos":"n"},{"t":"performed","pos":"v","tense":"past"},{"t":"the","pos":"art"},{"t":"operation","pos":"n"},{"t":"successfully","pos":"adv"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0458",
+    "noOrder": true,
+    "text": "The band will perform at the festival.",
+    "ja": "そのバンドは祭りで演奏する。",
+    "target": {"wordId":"w0232","senseIndex":0,"tokenIndex":3},
+    "tokens": [{"t":"The","pos":"art"},{"t":"band","pos":"n"},{"t":"will","pos":"aux","tense":"present"},{"t":"perform","pos":"v","form":"base"},{"t":"at","pos":"prep"},{"t":"the","pos":"art"},{"t":"festival","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0459",
+    "text": "I prefer tea to coffee.",
+    "ja": "私はコーヒーより紅茶が好きだ。",
+    "target": {"wordId":"w0234","senseIndex":0,"tokenIndex":1},
+    "tokens": [{"t":"I","pos":"pron"},{"t":"prefer","pos":"v","tense":"present"},{"t":"tea","pos":"n"},{"t":"to","pos":"prep"},{"t":"coffee","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0460",
+    "text": "Many students prefer to study at night.",
+    "ja": "多くの学生は夜に勉強するほうを好む。",
+    "target": {"wordId":"w0234","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"Many","pos":"adj","skip":true},{"t":"students","pos":"n"},{"t":"prefer","pos":"v","tense":"present"},{"t":"to","pos":"to"},{"t":"study","pos":"v","form":"base"},{"t":"at","pos":"prep"},{"t":"night","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":3,"to":6,"type":"N","label":"to不定詞(名詞的用法)、preferの目的語"}]
+  },
+  {
+    "id": "s0461",
+    "text": "Several factors determine the price.",
+    "ja": "いくつかの要因が価格を決める。",
+    "target": {"wordId":"w0217","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"Several","pos":"adj","skip":true},{"t":"factors","pos":"n"},{"t":"determine","pos":"v","tense":"present"},{"t":"the","pos":"art"},{"t":"price","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0462",
+    "text": "The test will determine whether he passes.",
+    "ja": "そのテストで、彼が合格するかどうかが決まる。",
+    "target": {"wordId":"w0217","senseIndex":0,"tokenIndex":3},
+    "tokens": [{"t":"The","pos":"art"},{"t":"test","pos":"n"},{"t":"will","pos":"aux","tense":"present"},{"t":"determine","pos":"v","form":"base"},{"t":"whether","pos":"conj"},{"t":"he","pos":"pron"},{"t":"passes","pos":"v","tense":"present"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":4,"to":6,"type":"N","label":"名詞節(whether節)、determineの目的語"}]
+  },
+  {
+    "id": "s0463",
+    "noOrder": true,
+    "text": "Doctors treat patients with care.",
+    "ja": "医師は患者を丁寧に扱う。",
+    "target": {"wordId":"w0249","senseIndex":0,"tokenIndex":1},
+    "tokens": [{"t":"Doctors","pos":"n"},{"t":"treat","pos":"v","tense":"present"},{"t":"patients","pos":"n"},{"t":"with","pos":"prep"},{"t":"care","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0464",
+    "noOrder": true,
+    "text": "The ice cream was a special treat for the children.",
+    "ja": "アイスクリームは子どもたちにとって特別なごちそうだった。",
+    "target": {"wordId":"w0249","senseIndex":1,"tokenIndex":6},
+    "tokens": [{"t":"The","pos":"art"},{"t":"ice","pos":"n"},{"t":"cream","pos":"n"},{"t":"was","pos":"v","tense":"past"},{"t":"a","pos":"art"},{"t":"special","pos":"adj"},{"t":"treat","pos":"n"},{"t":"for","pos":"prep"},{"t":"the","pos":"art"},{"t":"children","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0465",
+    "text": "The experiment proved that the theory was correct.",
+    "ja": "実験は理論が正しいことを証明した。",
+    "target": {"wordId":"w0237","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"The","pos":"art"},{"t":"experiment","pos":"n"},{"t":"proved","pos":"v","tense":"past"},{"t":"that","pos":"conj"},{"t":"the","pos":"art"},{"t":"theory","pos":"n"},{"t":"was","pos":"v","tense":"past"},{"t":"correct","pos":"adj"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":3,"to":7,"type":"N","label":"名詞節(that節)、provedの目的語"}]
+  },
+  {
+    "id": "s0466",
+    "text": "The rumor proved to be false.",
+    "ja": "そのうわさは偽りだと判明した。",
+    "target": {"wordId":"w0237","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"The","pos":"art"},{"t":"rumor","pos":"n"},{"t":"proved","pos":"v","tense":"past"},{"t":"to","pos":"to"},{"t":"be","pos":"v","form":"base"},{"t":"false","pos":"adj"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0467",
+    "noOrder": true,
+    "text": "You can apply this rule to every case.",
+    "ja": "この規則はあらゆる場合に適用できる。",
+    "target": {"wordId":"w0211","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"You","pos":"pron"},{"t":"can","pos":"aux","tense":"present"},{"t":"apply","pos":"v","form":"base"},{"t":"this","pos":"adj","skip":true},{"t":"rule","pos":"n"},{"t":"to","pos":"prep"},{"t":"every","pos":"adj","skip":true},{"t":"case","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0468",
+    "noOrder": true,
+    "text": "She applied for a job at the bank.",
+    "ja": "彼女は銀行の仕事に応募した。",
+    "target": {"wordId":"w0211","senseIndex":0,"tokenIndex":1},
+    "tokens": [{"t":"She","pos":"pron"},{"t":"applied","pos":"v","tense":"past"},{"t":"for","pos":"prep"},{"t":"a","pos":"art"},{"t":"job","pos":"n"},{"t":"at","pos":"prep"},{"t":"the","pos":"art"},{"t":"bank","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0469",
+    "noOrder": true,
+    "text": "He did not mention the problem to anyone.",
+    "ja": "彼はその問題をだれにも話さなかった。",
+    "target": {"wordId":"w0227","senseIndex":0,"tokenIndex":3},
+    "tokens": [{"t":"He","pos":"pron"},{"t":"did","pos":"aux","tense":"past"},{"t":"not","pos":"adv"},{"t":"mention","pos":"v","form":"base"},{"t":"the","pos":"art"},{"t":"problem","pos":"n"},{"t":"to","pos":"prep"},{"t":"anyone","pos":"pron"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0470",
+    "text": "The report made no mention of the accident.",
+    "ja": "報告書はその事故に触れていなかった。",
+    "target": {"wordId":"w0227","senseIndex":1,"tokenIndex":4},
+    "tokens": [{"t":"The","pos":"art"},{"t":"report","pos":"n"},{"t":"made","pos":"v","tense":"past"},{"t":"no","pos":"adj","skip":true},{"t":"mention","pos":"n"},{"t":"of","pos":"prep"},{"t":"the","pos":"art"},{"t":"accident","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":5,"to":7,"type":"Madj","label":"前置詞句、mentionを修飾"}]
+  },
+  {
+    "id": "s0471",
+    "noOrder": true,
+    "text": "The number of students has declined steadily.",
+    "ja": "学生の数は着実に減少している。",
+    "target": {"wordId":"w0216","senseIndex":0,"tokenIndex":5},
+    "tokens": [{"t":"The","pos":"art"},{"t":"number","pos":"n"},{"t":"of","pos":"prep"},{"t":"students","pos":"n"},{"t":"has","pos":"aux","tense":"present"},{"t":"declined","pos":"v","form":"pp"},{"t":"steadily","pos":"adv"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":2,"to":3,"type":"Madj","label":"前置詞句、numberを修飾"}]
+  },
+  {
+    "id": "s0472",
+    "text": "The country is in decline.",
+    "ja": "その国は衰退している。",
+    "target": {"wordId":"w0216","senseIndex":1,"tokenIndex":4},
+    "tokens": [{"t":"The","pos":"art"},{"t":"country","pos":"n"},{"t":"is","pos":"v","tense":"present"},{"t":"in","pos":"prep"},{"t":"decline","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0473",
+    "text": "Strict laws may prevent people from committing crimes.",
+    "ja": "厳しい法律は、人々が罪を犯すのを防ぐかもしれない。",
+    "target": {"wordId":"w0236","senseIndex":0,"tokenIndex":3},
+    "tokens": [{"t":"Strict","pos":"adj"},{"t":"laws","pos":"n"},{"t":"may","pos":"aux","tense":"present"},{"t":"prevent","pos":"v","form":"base"},{"t":"people","pos":"n"},{"t":"from","pos":"prep"},{"t":"committing","pos":"v","form":"ing"},{"t":"crimes","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0474",
+    "text": "Washing hands can prevent the spread of disease.",
+    "ja": "手洗いは病気の広がりを防ぐことができる。",
+    "target": {"wordId":"w0236","senseIndex":0,"tokenIndex":3},
+    "tokens": [{"t":"Washing","pos":"v","form":"ing"},{"t":"hands","pos":"n"},{"t":"can","pos":"aux","tense":"present"},{"t":"prevent","pos":"v","form":"base"},{"t":"the","pos":"art"},{"t":"spread","pos":"n"},{"t":"of","pos":"prep"},{"t":"disease","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":0,"to":1,"type":"N","label":"動名詞句、主語"},{"from":6,"to":7,"type":"Madj","label":"前置詞句、spreadを修飾"}]
+  },
+  {
+    "id": "s0475",
+    "noOrder": true,
+    "text": "Many people suffer from headaches.",
+    "ja": "多くの人が頭痛に悩まされている。",
+    "target": {"wordId":"w0243","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"Many","pos":"adj","skip":true},{"t":"people","pos":"n"},{"t":"suffer","pos":"v","tense":"present"},{"t":"from","pos":"prep"},{"t":"headaches","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0476",
+    "noOrder": true,
+    "text": "The town suffered great damage in the storm.",
+    "ja": "その町は嵐で大きな被害を受けた。",
+    "target": {"wordId":"w0243","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"The","pos":"art"},{"t":"town","pos":"n"},{"t":"suffered","pos":"v","tense":"past"},{"t":"great","pos":"adj"},{"t":"damage","pos":"n"},{"t":"in","pos":"prep"},{"t":"the","pos":"art"},{"t":"storm","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0477",
+    "text": "Only one person survived the crash.",
+    "ja": "その墜落事故で生き残ったのは一人だけだった。",
+    "target": {"wordId":"w0246","senseIndex":0,"tokenIndex":3},
+    "tokens": [{"t":"Only","pos":"adj","skip":true},{"t":"one","pos":"adj","skip":true},{"t":"person","pos":"n"},{"t":"survived","pos":"v","tense":"past"},{"t":"the","pos":"art"},{"t":"crash","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0478",
+    "noOrder": true,
+    "text": "These plants can survive without much water.",
+    "ja": "この植物は、あまり水がなくても生き延びられる。",
+    "target": {"wordId":"w0246","senseIndex":0,"tokenIndex":3},
+    "tokens": [{"t":"These","pos":"adj","skip":true},{"t":"plants","pos":"n"},{"t":"can","pos":"aux","tense":"present"},{"t":"survive","pos":"v","form":"base"},{"t":"without","pos":"prep"},{"t":"much","pos":"adj","skip":true},{"t":"water","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0479",
+    "text": "The company published a new dictionary.",
+    "ja": "その会社は新しい辞書を出版した。",
+    "target": {"wordId":"w0238","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"The","pos":"art"},{"t":"company","pos":"n"},{"t":"published","pos":"v","tense":"past"},{"t":"a","pos":"art"},{"t":"new","pos":"adj"},{"t":"dictionary","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0480",
+    "noOrder": true,
+    "text": "The newspaper will publish the results tomorrow.",
+    "ja": "新聞は明日、結果を公表する。",
+    "target": {"wordId":"w0238","senseIndex":0,"tokenIndex":3},
+    "tokens": [{"t":"The","pos":"art"},{"t":"newspaper","pos":"n"},{"t":"will","pos":"aux","tense":"present"},{"t":"publish","pos":"v","form":"base"},{"t":"the","pos":"art"},{"t":"results","pos":"n"},{"t":"tomorrow","pos":"adv"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0481",
+    "text": "I had no opportunity to speak with her.",
+    "ja": "彼女と話す機会がなかった。",
+    "target": {"wordId":"w0231","senseIndex":0,"tokenIndex":3},
+    "tokens": [{"t":"I","pos":"pron"},{"t":"had","pos":"v","tense":"past"},{"t":"no","pos":"adj","skip":true},{"t":"opportunity","pos":"n"},{"t":"to","pos":"to"},{"t":"speak","pos":"v","form":"base"},{"t":"with","pos":"prep"},{"t":"her","pos":"pron","skip":true},{"t":".","pos":"punct"}],
+    "chunks": [{"from":4,"to":7,"type":"Madj","label":"to不定詞(形容詞的用法)、opportunityを修飾"}]
+  },
+  {
+    "id": "s0482",
+    "noOrder": true,
+    "text": "This is a great opportunity for young people.",
+    "ja": "これは若者にとってすばらしい機会だ。",
+    "target": {"wordId":"w0231","senseIndex":0,"tokenIndex":4},
+    "tokens": [{"t":"This","pos":"pron","skip":true},{"t":"is","pos":"v","tense":"present"},{"t":"a","pos":"art"},{"t":"great","pos":"adj"},{"t":"opportunity","pos":"n"},{"t":"for","pos":"prep"},{"t":"young","pos":"adj"},{"t":"people","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0483",
+    "noOrder": true,
+    "text": "The team finished the task ahead of schedule.",
+    "ja": "チームは予定より早く仕事を終えた。",
+    "target": {"wordId":"w0247","senseIndex":0,"tokenIndex":4},
+    "tokens": [{"t":"The","pos":"art"},{"t":"team","pos":"n"},{"t":"finished","pos":"v","tense":"past"},{"t":"the","pos":"art"},{"t":"task","pos":"n"},{"t":"ahead","pos":"adv"},{"t":"of","pos":"prep"},{"t":"schedule","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0484",
+    "text": "Cleaning the room was a difficult task.",
+    "ja": "部屋を掃除するのは大変な作業だった。",
+    "target": {"wordId":"w0247","senseIndex":0,"tokenIndex":6},
+    "tokens": [{"t":"Cleaning","pos":"v","form":"ing"},{"t":"the","pos":"art"},{"t":"room","pos":"n"},{"t":"was","pos":"v","tense":"past"},{"t":"a","pos":"art"},{"t":"difficult","pos":"adj"},{"t":"task","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":0,"to":2,"type":"N","label":"動名詞句、主語"}]
+  },
+  {
+    "id": "s0485",
+    "text": "The car industry employs many workers.",
+    "ja": "自動車産業は多くの労働者を雇っている。",
+    "target": {"wordId":"w0225","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"The","pos":"art"},{"t":"car","pos":"n"},{"t":"industry","pos":"n"},{"t":"employs","pos":"v","tense":"present"},{"t":"many","pos":"adj","skip":true},{"t":"workers","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0486",
+    "text": "Japan has a strong tourism industry.",
+    "ja": "日本には強い観光産業がある。",
+    "target": {"wordId":"w0225","senseIndex":0,"tokenIndex":5},
+    "tokens": [{"t":"Japan","pos":"n"},{"t":"has","pos":"v","tense":"present"},{"t":"a","pos":"art"},{"t":"strong","pos":"adj"},{"t":"tourism","pos":"n"},{"t":"industry","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0487",
+    "text": "Television is a powerful medium.",
+    "ja": "テレビは強力な情報媒体だ。",
+    "target": {"wordId":"w0226","senseIndex":0,"tokenIndex":4},
+    "tokens": [{"t":"Television","pos":"n"},{"t":"is","pos":"v","tense":"present"},{"t":"a","pos":"art"},{"t":"powerful","pos":"adj"},{"t":"medium","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0488",
+    "text": "I like my steak cooked medium.",
+    "ja": "ステーキはミディアムに焼いたものが好きだ。",
+    "target": {"wordId":"w0226","senseIndex":1,"tokenIndex":5},
+    "tokens": [{"t":"I","pos":"pron"},{"t":"like","pos":"v","tense":"present"},{"t":"my","pos":"pron","skip":true},{"t":"steak","pos":"n"},{"t":"cooked","pos":"v","form":"pp"},{"t":"medium","pos":"adj"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0489",
+    "noOrder": true,
+    "text": "The economy grew faster this year.",
+    "ja": "今年は経済がより速く成長した。",
+    "target": {"wordId":"w0219","senseIndex":0,"tokenIndex":1},
+    "tokens": [{"t":"The","pos":"art"},{"t":"economy","pos":"n"},{"t":"grew","pos":"v","tense":"past"},{"t":"faster","pos":"adv"},{"t":"this","pos":"adj","skip":true},{"t":"year","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0490",
+    "noOrder": true,
+    "text": "The world economy depends on trade.",
+    "ja": "世界経済は貿易に依存している。",
+    "target": {"wordId":"w0219","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"The","pos":"art"},{"t":"world","pos":"n"},{"t":"economy","pos":"n"},{"t":"depends","pos":"v","tense":"present"},{"t":"on","pos":"prep"},{"t":"trade","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0491",
+    "noOrder": true,
+    "text": "The new policy will start in April.",
+    "ja": "新しい方針は4月に始まる。",
+    "target": {"wordId":"w0233","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"The","pos":"art"},{"t":"new","pos":"adj"},{"t":"policy","pos":"n"},{"t":"will","pos":"aux","tense":"present"},{"t":"start","pos":"v","form":"base"},{"t":"in","pos":"prep"},{"t":"April","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0492",
+    "text": "Honesty is the best policy.",
+    "ja": "正直は最善の策だ。",
+    "target": {"wordId":"w0233","senseIndex":0,"tokenIndex":4},
+    "tokens": [{"t":"Honesty","pos":"n"},{"t":"is","pos":"v","tense":"present"},{"t":"the","pos":"art"},{"t":"best","pos":"adj"},{"t":"policy","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0493",
+    "text": "She gave a clear account of the accident.",
+    "ja": "彼女は事故についてはっきりと説明した。",
+    "target": {"wordId":"w0208","senseIndex":0,"tokenIndex":4},
+    "tokens": [{"t":"She","pos":"pron"},{"t":"gave","pos":"v","tense":"past"},{"t":"a","pos":"art"},{"t":"clear","pos":"adj"},{"t":"account","pos":"n"},{"t":"of","pos":"prep"},{"t":"the","pos":"art"},{"t":"accident","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":5,"to":7,"type":"Madj","label":"前置詞句、accountを修飾"}]
+  },
+  {
+    "id": "s0494",
+    "text": "Rice accounts for half of the harvest.",
+    "ja": "米は収穫の半分を占める。",
+    "target": {"wordId":"w0208","senseIndex":1,"tokenIndex":1},
+    "tokens": [{"t":"Rice","pos":"n"},{"t":"accounts","pos":"v","tense":"present"},{"t":"for","pos":"prep"},{"t":"half","pos":"n"},{"t":"of","pos":"prep"},{"t":"the","pos":"art"},{"t":"harvest","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0495",
+    "text": "Trade between the two countries is growing.",
+    "ja": "その二国間の貿易は拡大している。",
+    "target": {"wordId":"w0248","senseIndex":0,"tokenIndex":0},
+    "tokens": [{"t":"Trade","pos":"n"},{"t":"between","pos":"prep"},{"t":"the","pos":"art"},{"t":"two","pos":"adj","skip":true},{"t":"countries","pos":"n"},{"t":"is","pos":"aux","tense":"present"},{"t":"growing","pos":"v","form":"ing"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":1,"to":4,"type":"Madj","label":"前置詞句、Tradeを修飾"}]
+  },
+  {
+    "id": "s0496",
+    "noOrder": true,
+    "text": "The two shops trade goods with each other.",
+    "ja": "その二つの店は互いに商品を取引している。",
+    "target": {"wordId":"w0248","senseIndex":1,"tokenIndex":3},
+    "tokens": [{"t":"The","pos":"art"},{"t":"two","pos":"adj","skip":true},{"t":"shops","pos":"n"},{"t":"trade","pos":"v","tense":"present"},{"t":"goods","pos":"n"},{"t":"with","pos":"prep"},{"t":"each","pos":"pron","skip":true},{"t":"other","pos":"pron","skip":true},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0497",
+    "noOrder": true,
+    "text": "She is a model for young artists.",
+    "ja": "彼女は若い芸術家の模範だ。",
+    "target": {"wordId":"w0228","senseIndex":0,"tokenIndex":3},
+    "tokens": [{"t":"She","pos":"pron"},{"t":"is","pos":"v","tense":"present"},{"t":"a","pos":"art"},{"t":"model","pos":"n"},{"t":"for","pos":"prep"},{"t":"young","pos":"adj"},{"t":"artists","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0498",
+    "text": "The students built a model of the bridge.",
+    "ja": "生徒たちは橋の模型を作った。",
+    "target": {"wordId":"w0228","senseIndex":1,"tokenIndex":4},
+    "tokens": [{"t":"The","pos":"art"},{"t":"students","pos":"n"},{"t":"built","pos":"v","tense":"past"},{"t":"a","pos":"art"},{"t":"model","pos":"n"},{"t":"of","pos":"prep"},{"t":"the","pos":"art"},{"t":"bridge","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":5,"to":7,"type":"Madj","label":"前置詞句、modelを修飾"}]
+  },
+  {
+    "id": "s0499",
+    "text": "The sales figures were better than expected.",
+    "ja": "売上の数字は予想よりよかった。",
+    "target": {"wordId":"w0222","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"The","pos":"art"},{"t":"sales","pos":"n"},{"t":"figures","pos":"n"},{"t":"were","pos":"v","tense":"past"},{"t":"better","pos":"adj"},{"t":"than","pos":"conj"},{"t":"expected","pos":"v","form":"pp"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0500",
+    "text": "I figure that he will come.",
+    "ja": "彼は来るだろうと思う。",
+    "target": {"wordId":"w0222","senseIndex":1,"tokenIndex":1},
+    "tokens": [{"t":"I","pos":"pron"},{"t":"figure","pos":"v","tense":"present"},{"t":"that","pos":"conj"},{"t":"he","pos":"pron"},{"t":"will","pos":"aux","tense":"present"},{"t":"come","pos":"v","form":"base"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":2,"to":5,"type":"N","label":"名詞節(that節)、figureの目的語"}]
+  },
+  {
+    "id": "s0501",
+    "noOrder": true,
+    "text": "The body is made of billions of cells.",
+    "ja": "体は何十億もの細胞でできている。",
+    "target": {"wordId":"w0214","senseIndex":0,"tokenIndex":7},
+    "tokens": [{"t":"The","pos":"art"},{"t":"body","pos":"n"},{"t":"is","pos":"aux","tense":"present"},{"t":"made","pos":"v","form":"pp"},{"t":"of","pos":"prep"},{"t":"billions","pos":"n"},{"t":"of","pos":"prep"},{"t":"cells","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0502",
+    "noOrder": true,
+    "text": "The prisoner was kept in a small cell.",
+    "ja": "囚人は小さな独房に入れられていた。",
+    "target": {"wordId":"w0214","senseIndex":1,"tokenIndex":7},
+    "tokens": [{"t":"The","pos":"art"},{"t":"prisoner","pos":"n"},{"t":"was","pos":"aux","tense":"past"},{"t":"kept","pos":"v","form":"pp"},{"t":"in","pos":"prep"},{"t":"a","pos":"art"},{"t":"small","pos":"adj"},{"t":"cell","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0503",
+    "noOrder": true,
+    "text": "Animals communicate with each other by sound.",
+    "ja": "動物は音で互いに意思を伝え合う。",
+    "target": {"wordId":"w0252","senseIndex":0,"tokenIndex":1},
+    "tokens": [{"t":"Animals","pos":"n"},{"t":"communicate","pos":"v","tense":"present"},{"t":"with","pos":"prep"},{"t":"each","pos":"pron","skip":true},{"t":"other","pos":"pron","skip":true},{"t":"by","pos":"prep"},{"t":"sound","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0504",
+    "text": "It is hard to communicate in a foreign language.",
+    "ja": "外国語で意思を伝えるのは難しい。",
+    "target": {"wordId":"w0252","senseIndex":0,"tokenIndex":4},
+    "tokens": [{"t":"It","pos":"pron"},{"t":"is","pos":"v","tense":"present"},{"t":"hard","pos":"adj"},{"t":"to","pos":"to"},{"t":"communicate","pos":"v","form":"base"},{"t":"in","pos":"prep"},{"t":"a","pos":"art"},{"t":"foreign","pos":"adj"},{"t":"language","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":3,"to":8,"type":"N","label":"to不定詞(名詞的用法)、真主語"}]
+  },
+  {
+    "id": "s0505",
+    "text": "This box contains many old photos.",
+    "ja": "この箱には古い写真がたくさん入っている。",
+    "target": {"wordId":"w0255","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"This","pos":"pron","skip":true},{"t":"box","pos":"n"},{"t":"contains","pos":"v","tense":"present"},{"t":"many","pos":"adj","skip":true},{"t":"old","pos":"adj"},{"t":"photos","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0506",
+    "text": "She could not contain her anger.",
+    "ja": "彼女は怒りを抑えられなかった。",
+    "target": {"wordId":"w0255","senseIndex":1,"tokenIndex":3},
+    "tokens": [{"t":"She","pos":"pron"},{"t":"could","pos":"aux","tense":"past"},{"t":"not","pos":"adv"},{"t":"contain","pos":"v","form":"base"},{"t":"her","pos":"pron","skip":true},{"t":"anger","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0507",
+    "text": "I have lost contact with my old friends.",
+    "ja": "昔の友人たちとは連絡が途絶えている。",
+    "target": {"wordId":"w0254","senseIndex":0,"tokenIndex":3},
+    "tokens": [{"t":"I","pos":"pron"},{"t":"have","pos":"aux","tense":"present"},{"t":"lost","pos":"v","form":"pp"},{"t":"contact","pos":"n"},{"t":"with","pos":"prep"},{"t":"my","pos":"pron","skip":true},{"t":"old","pos":"adj"},{"t":"friends","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":4,"to":7,"type":"Madj","label":"前置詞句、contactを修飾"}]
+  },
+  {
+    "id": "s0508",
+    "noOrder": true,
+    "text": "You can contact the office by phone.",
+    "ja": "事務所には電話で連絡できる。",
+    "target": {"wordId":"w0254","senseIndex":1,"tokenIndex":2},
+    "tokens": [{"t":"You","pos":"pron"},{"t":"can","pos":"aux","tense":"present"},{"t":"contact","pos":"v","form":"base"},{"t":"the","pos":"art"},{"t":"office","pos":"n"},{"t":"by","pos":"prep"},{"t":"phone","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0509",
+    "noOrder": true,
+    "text": "Many people regard him as a hero.",
+    "ja": "多くの人は彼を英雄とみなしている。",
+    "target": {"wordId":"w0256","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"Many","pos":"adj","skip":true},{"t":"people","pos":"n"},{"t":"regard","pos":"v","tense":"present"},{"t":"him","pos":"pron"},{"t":"as","pos":"prep"},{"t":"a","pos":"art"},{"t":"hero","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0510",
+    "noOrder": true,
+    "text": "She has great regard for her teacher.",
+    "ja": "彼女は先生を深く敬っている。",
+    "target": {"wordId":"w0256","senseIndex":1,"tokenIndex":3},
+    "tokens": [{"t":"She","pos":"pron"},{"t":"has","pos":"v","tense":"present"},{"t":"great","pos":"adj"},{"t":"regard","pos":"n"},{"t":"for","pos":"prep"},{"t":"her","pos":"pron","skip":true},{"t":"teacher","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0511",
+    "text": "Children should respect their elders.",
+    "ja": "子どもは年長者を敬うべきだ。",
+    "target": {"wordId":"w0257","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"Children","pos":"n"},{"t":"should","pos":"aux","tense":"present"},{"t":"respect","pos":"v","form":"base"},{"t":"their","pos":"pron","skip":true},{"t":"elders","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0512",
+    "text": "He earned the respect of his classmates.",
+    "ja": "彼は同級生の尊敬を得た。",
+    "target": {"wordId":"w0257","senseIndex":1,"tokenIndex":3},
+    "tokens": [{"t":"He","pos":"pron"},{"t":"earned","pos":"v","tense":"past"},{"t":"the","pos":"art"},{"t":"respect","pos":"n"},{"t":"of","pos":"prep"},{"t":"his","pos":"pron","skip":true},{"t":"classmates","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":4,"to":6,"type":"Madj","label":"前置詞句、respectを修飾"}]
+  },
+  {
+    "id": "s0513",
+    "noOrder": true,
+    "text": "They are searching for the lost child.",
+    "ja": "彼らは行方不明の子どもを捜している。",
+    "target": {"wordId":"w0258","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"They","pos":"pron"},{"t":"are","pos":"aux","tense":"present"},{"t":"searching","pos":"v","form":"ing"},{"t":"for","pos":"prep"},{"t":"the","pos":"art"},{"t":"lost","pos":"adj"},{"t":"child","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0514",
+    "text": "The search for the missing boat continued.",
+    "ja": "行方不明の船の捜索は続いた。",
+    "target": {"wordId":"w0258","senseIndex":1,"tokenIndex":1},
+    "tokens": [{"t":"The","pos":"art"},{"t":"search","pos":"n"},{"t":"for","pos":"prep"},{"t":"the","pos":"art"},{"t":"missing","pos":"adj","skip":true},{"t":"boat","pos":"n"},{"t":"continued","pos":"v","tense":"past"},{"t":".","pos":"punct"}],
+    "chunks": [{"from":2,"to":5,"type":"Madj","label":"前置詞句、searchを修飾"}]
+  },
+  {
+    "id": "s0515",
+    "text": "This cable connects the computer to the printer.",
+    "ja": "このケーブルはコンピューターをプリンターにつなぐ。",
+    "target": {"wordId":"w0253","senseIndex":0,"tokenIndex":2},
+    "tokens": [{"t":"This","pos":"pron","skip":true},{"t":"cable","pos":"n"},{"t":"connects","pos":"v","tense":"present"},{"t":"the","pos":"art"},{"t":"computer","pos":"n"},{"t":"to","pos":"prep"},{"t":"the","pos":"art"},{"t":"printer","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
+  },
+  {
+    "id": "s0516",
+    "text": "The new bridge connects the island with the mainland.",
+    "ja": "新しい橋は島と本土を結んでいる。",
+    "target": {"wordId":"w0253","senseIndex":0,"tokenIndex":3},
+    "tokens": [{"t":"The","pos":"art"},{"t":"new","pos":"adj"},{"t":"bridge","pos":"n"},{"t":"connects","pos":"v","tense":"present"},{"t":"the","pos":"art"},{"t":"island","pos":"n"},{"t":"with","pos":"prep"},{"t":"the","pos":"art"},{"t":"mainland","pos":"n"},{"t":".","pos":"punct"}],
+    "chunks": []
   }
 ]

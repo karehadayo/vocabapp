@@ -42,6 +42,19 @@
     "ety": "ac(〜に)+company(仲間) → 仲間として付き添う"
   },
   {
+    "id": "w0173",
+    "word": "accomplish",
+    "no": 740,
+    "ipa": "/əˈkɑːmplɪʃ/",
+    "section": "sec09",
+    "forms": {"3sg":"accomplishes","past":"accomplished","pp":"accomplished","ing":"accomplishing"},
+    "senses": [
+      {"pos":"v","meaning":["〜を成し遂げる、達成する"],"collocations":["accomplish a goal"],"sentences":["s0393","s0394"]}
+    ],
+    "synonyms": ["achieve"],
+    "confusable": ["accompany","accomplice"]
+  },
+  {
     "id": "w0040",
     "word": "accord",
     "no": 42,
@@ -54,6 +67,80 @@
     ],
     "synonyms": ["agreement"],
     "confusable": ["afford","record"]
+  },
+  {
+    "id": "w0208",
+    "word": "account",
+    "no": 147,
+    "ipa": "/əˈkaʊnt/",
+    "section": "sec12",
+    "forms": {"3sg":"accounts","past":"accounted","pp":"accounted","ing":"accounting","plural":"accounts"},
+    "senses": [
+      {"pos":"n","meaning":["説明","勘定","口座"],"collocations":["take A into account"],"sentences":["s0493"]},
+      {"pos":"v","meaning":["(account for)を説明する","(割合)を占める"],"collocations":["account for ~"],"sentences":["s0494"]}
+    ],
+    "synonyms": ["report"],
+    "confusable": ["accountant","amount"],
+    "der": [["accountable","adj","説明責任がある"]],
+    "plnote": "「勘定・口座」は可算(accounts)"
+  },
+  {
+    "id": "w0209",
+    "word": "achieve",
+    "no": 118,
+    "ipa": "/əˈtʃiːv/",
+    "section": "sec11",
+    "forms": {"3sg":"achieves","past":"achieved","pp":"achieved","ing":"achieving"},
+    "senses": [
+      {"pos":"v","meaning":["〜を達成する","〜を成し遂げる"],"collocations":["achieve a goal"],"sentences":["s0449","s0450"]}
+    ],
+    "synonyms": ["accomplish"],
+    "confusable": ["believe","receive"],
+    "der": [["achievement","n","達成、成功"]],
+    "ant": ["fail"]
+  },
+  {
+    "id": "w0174",
+    "word": "acknowledge",
+    "no": 717,
+    "ipa": "/əkˈnɑːlɪdʒ/",
+    "section": "sec09",
+    "forms": {"3sg":"acknowledges","past":"acknowledged","pp":"acknowledged","ing":"acknowledging"},
+    "senses": [
+      {"pos":"v","meaning":["〜を(事実として)認める"],"collocations":["acknowledge that ..."],"sentences":["s0347"]},
+      {"pos":"v","meaning":["〜に謝意を表す"],"collocations":["acknowledge help"],"sentences":["s0348"]}
+    ],
+    "synonyms": ["admit"],
+    "confusable": ["knowledge","acquaint"]
+  },
+  {
+    "id": "w0175",
+    "word": "admire",
+    "no": 718,
+    "ipa": "/ədˈmaɪɚ/",
+    "section": "sec09",
+    "forms": {"3sg":"admires","past":"admired","pp":"admired","ing":"admiring"},
+    "senses": [
+      {"pos":"v","meaning":["〜に感心する","〜を称賛する"],"collocations":["admire A for B"],"sentences":["s0349","s0350"]}
+    ],
+    "synonyms": ["respect"],
+    "confusable": ["admit","adore"]
+  },
+  {
+    "id": "w0210",
+    "word": "advance",
+    "no": 114,
+    "ipa": "/ədˈvæns/",
+    "section": "sec11",
+    "forms": {"3sg":"advances","past":"advanced","pp":"advanced","ing":"advancing","plural":"advances"},
+    "senses": [
+      {"pos":"v","meaning":["〜を進歩させる","〜を進める","進む"],"collocations":["advance science"],"sentences":["s0441"]},
+      {"pos":"n","meaning":["進歩","前進"],"collocations":["in advance"],"sentences":["s0442"]}
+    ],
+    "synonyms": ["progress"],
+    "confusable": ["advantage","advise"],
+    "der": [["advanced","adj","進歩した、高度の"]],
+    "ant": ["retreat"]
   },
   {
     "id": "w0011",
@@ -112,6 +199,34 @@
     "der": [["annoyance","n","いらだち"]]
   },
   {
+    "id": "w0211",
+    "word": "apply",
+    "no": 127,
+    "ipa": "/əˈplaɪ/",
+    "section": "sec11",
+    "forms": {"3sg":"applies","past":"applied","pp":"applied","ing":"applying"},
+    "senses": [
+      {"pos":"v","meaning":["〜を適用する、応用する","申し込む","(〜に)適用される"],"collocations":["apply A to B","apply for ~"],"sentences":["s0467","s0468"]}
+    ],
+    "synonyms": ["use"],
+    "confusable": ["supply","reply"],
+    "der": [["application","n","申し込み"],["applicant","n","応募者"],["appliance","n","電気器具"]]
+  },
+  {
+    "id": "w0212",
+    "word": "approach",
+    "no": 103,
+    "ipa": "/əˈproʊtʃ/",
+    "section": "sec11",
+    "forms": {"3sg":"approaches","past":"approached","pp":"approached","ing":"approaching","plural":"approaches"},
+    "senses": [
+      {"pos":"v","meaning":["〜に近づく","〜に取り組む"],"note":"approach to ~ とはしない(他動詞)","collocations":["approach A for B"],"sentences":["s0419"]},
+      {"pos":"n","meaning":["取り組み方","接近"],"collocations":["a new approach to ~"],"sentences":["s0420"]}
+    ],
+    "synonyms": ["near"],
+    "confusable": ["appraise","broach"]
+  },
+  {
     "id": "w0088",
     "word": "appropriate",
     "no": 79,
@@ -127,6 +242,20 @@
     "ant": ["inappropriate"]
   },
   {
+    "id": "w0213",
+    "word": "argue",
+    "no": 109,
+    "ipa": "/ˈɑːrɡjuː/",
+    "section": "sec11",
+    "forms": {"3sg":"argues","past":"argued","pp":"argued","ing":"arguing"},
+    "senses": [
+      {"pos":"v","meaning":["〜と主張する","論じる"],"collocations":["argue that ...","argue for / against ~"],"sentences":["s0431","s0432"]}
+    ],
+    "synonyms": ["claim"],
+    "confusable": ["argument","arouse"],
+    "der": [["argument","n","論争"],["論拠"]]
+  },
+  {
     "id": "w0063",
     "word": "article",
     "no": 65,
@@ -139,6 +268,46 @@
     ],
     "synonyms": ["report"],
     "confusable": ["particle","arctic"]
+  },
+  {
+    "id": "w0176",
+    "word": "assign",
+    "no": 739,
+    "ipa": "/əˈsaɪn/",
+    "section": "sec09",
+    "forms": {"3sg":"assigns","past":"assigned","pp":"assigned","ing":"assigning"},
+    "senses": [
+      {"pos":"v","meaning":["〜を割り当てる","〜を任命する"],"collocations":["assign A to B"],"sentences":["s0391","s0392"]}
+    ],
+    "synonyms": ["allocate"],
+    "confusable": ["design","resign"]
+  },
+  {
+    "id": "w0177",
+    "word": "assist",
+    "no": 730,
+    "ipa": "/əˈsɪst/",
+    "section": "sec09",
+    "forms": {"3sg":"assists","past":"assisted","pp":"assisted","ing":"assisting"},
+    "senses": [
+      {"pos":"v","meaning":["〜を手伝う、援助する"],"collocations":["assist A with B"],"sentences":["s0373","s0374"]}
+    ],
+    "synonyms": ["help"],
+    "confusable": ["assess","resist"]
+  },
+  {
+    "id": "w0178",
+    "word": "attribute",
+    "no": 723,
+    "ipa": "/əˈtrɪbjuːt/",
+    "section": "sec09",
+    "forms": {"3sg":"attributes","past":"attributed","pp":"attributed","ing":"attributing","plural":"attributes"},
+    "senses": [
+      {"pos":"v","meaning":["(attribute A to B)AをBのおかげ・せいだと考える"],"collocations":["attribute A to B"],"sentences":["s0359"]},
+      {"pos":"n","meaning":["特性、属性"],"note":"名詞は /ˈætrɪbjuːt/ と最初に強勢が置かれる","collocations":["an important attribute"],"sentences":["s0360"]}
+    ],
+    "synonyms": ["ascribe"],
+    "confusable": ["contribute","distribute"]
   },
   {
     "id": "w0089",
@@ -283,6 +452,19 @@
     "confusable": ["bureau"]
   },
   {
+    "id": "w0179",
+    "word": "bury",
+    "no": 725,
+    "ipa": "/ˈberi/",
+    "section": "sec09",
+    "forms": {"3sg":"buries","past":"buried","pp":"buried","ing":"burying"},
+    "senses": [
+      {"pos":"v","meaning":["〜を埋める","〜を埋葬する"],"collocations":["be buried in ~"],"sentences":["s0363","s0364"]}
+    ],
+    "synonyms": ["hide"],
+    "confusable": ["berry","busy"]
+  },
+  {
     "id": "w0041",
     "word": "cause",
     "no": 46,
@@ -297,6 +479,21 @@
     "confusable": ["clause","pause"],
     "der": [["causal","adj","原因の"]],
     "ant": ["effect"]
+  },
+  {
+    "id": "w0214",
+    "word": "cell",
+    "no": 151,
+    "ipa": "/sel/",
+    "section": "sec12",
+    "forms": {"plural":"cells"},
+    "senses": [
+      {"pos":"n","meaning":["細胞","電池"],"collocations":["a cell phone"],"sentences":["s0501"]},
+      {"pos":"n","meaning":["独房"],"collocations":["a prison cell"],"sentences":["s0502"]}
+    ],
+    "synonyms": ["unit"],
+    "confusable": ["sell","shell"],
+    "der": [["cellular","adj","細胞の"]]
   },
   {
     "id": "w0091",
@@ -328,6 +525,20 @@
     "confusable": ["change","chance"]
   },
   {
+    "id": "w0215",
+    "word": "claim",
+    "no": 110,
+    "ipa": "/kleɪm/",
+    "section": "sec11",
+    "forms": {"3sg":"claims","past":"claimed","pp":"claimed","ing":"claiming","plural":"claims"},
+    "senses": [
+      {"pos":"v","meaning":["〜と主張する","〜を(当然の権利として)要求する"],"collocations":["claim that ..."],"sentences":["s0433"]},
+      {"pos":"n","meaning":["主張","権利","要求"],"collocations":["make a claim"],"sentences":["s0434"]}
+    ],
+    "synonyms": ["assert"],
+    "confusable": ["clam","claim"]
+  },
+  {
     "id": "w0114",
     "word": "clue",
     "no": 655,
@@ -342,6 +553,20 @@
     "der": [["clueless","adj","何も知らない"]]
   },
   {
+    "id": "w0180",
+    "word": "collapse",
+    "no": 734,
+    "ipa": "/kəˈlæps/",
+    "section": "sec09",
+    "forms": {"3sg":"collapses","past":"collapsed","pp":"collapsed","ing":"collapsing","plural":"collapses"},
+    "senses": [
+      {"pos":"v","meaning":["崩壊する、倒れる"],"collocations":["collapse suddenly"],"sentences":["s0381"]},
+      {"pos":"n","meaning":["崩壊、倒壊"],"collocations":["the collapse of ~"],"sentences":["s0382"]}
+    ],
+    "synonyms": ["fall"],
+    "confusable": ["collage","elapse"]
+  },
+  {
     "id": "w0092",
     "word": "common",
     "no": 84,
@@ -353,6 +578,20 @@
     ],
     "synonyms": ["shared"],
     "confusable": ["comment","commune"]
+  },
+  {
+    "id": "w0252",
+    "word": "communicate",
+    "no": 129,
+    "ipa": "/kəˈmjuːnɪkeɪt/",
+    "section": "sec11",
+    "forms": {"3sg":"communicates","past":"communicated","pp":"communicated","ing":"communicating"},
+    "senses": [
+      {"pos":"v","meaning":["意思を伝え合う","連絡する","〜を伝える"],"collocations":["communicate with ~"],"sentences":["s0503","s0504"]}
+    ],
+    "synonyms": ["convey"],
+    "confusable": ["community","commute"],
+    "der": [["communication","n","意思疎通、通信"]]
   },
   {
     "id": "w0086",
@@ -442,6 +681,21 @@
     "der": [["concerning","prep","〜に関して"]]
   },
   {
+    "id": "w0253",
+    "word": "connect",
+    "no": 135,
+    "ipa": "/kəˈnekt/",
+    "section": "sec11",
+    "forms": {"3sg":"connects","past":"connected","pp":"connected","ing":"connecting"},
+    "senses": [
+      {"pos":"v","meaning":["〜をつなぐ","〜を結びつける"],"collocations":["connect A to B","connect A with B"],"sentences":["s0515","s0516"]}
+    ],
+    "synonyms": ["link"],
+    "confusable": ["collect","correct"],
+    "der": [["connection","n","接続、関係"]],
+    "ant": ["disconnect"]
+  },
+  {
     "id": "w0116",
     "word": "conservation",
     "no": 666,
@@ -471,6 +725,35 @@
     "synonyms": ["regard"],
     "confusable": ["considerate","consist"],
     "der": [["consideration","n","考慮"],["considerable","adj","かなりの"],["considerate","adj","思いやりのある"]]
+  },
+  {
+    "id": "w0254",
+    "word": "contact",
+    "no": 131,
+    "ipa": "/ˈkɑːntækt/",
+    "section": "sec11",
+    "forms": {"3sg":"contacts","past":"contacted","pp":"contacted","ing":"contacting","plural":"contacts"},
+    "senses": [
+      {"pos":"n","meaning":["接触","連絡"],"collocations":["keep in contact with ~"],"sentences":["s0507"]},
+      {"pos":"v","meaning":["〜に連絡をとる"],"note":"動詞は /kənˈtækt/ と発音されることもある","collocations":["contact A by email"],"sentences":["s0508"]}
+    ],
+    "synonyms": ["touch"],
+    "confusable": ["contract","contrast"]
+  },
+  {
+    "id": "w0255",
+    "word": "contain",
+    "no": 130,
+    "ipa": "/kənˈteɪn/",
+    "section": "sec11",
+    "forms": {"3sg":"contains","past":"contained","pp":"contained","ing":"containing"},
+    "senses": [
+      {"pos":"v","meaning":["〜を含む"],"collocations":["contain vitamin C"],"sentences":["s0505"]},
+      {"pos":"v","meaning":["〜を抑える"],"collocations":["contain one's anger"],"sentences":["s0506"]}
+    ],
+    "synonyms": ["include"],
+    "confusable": ["obtain","maintain"],
+    "der": [["container","n","容器"],["content","n","中身"]]
   },
   {
     "id": "w0117",
@@ -564,6 +847,34 @@
     "der": [["decision","n","決定"],["decisive","adj","決定的な"]]
   },
   {
+    "id": "w0181",
+    "word": "declare",
+    "no": 720,
+    "ipa": "/dɪˈkler/",
+    "section": "sec09",
+    "forms": {"3sg":"declares","past":"declared","pp":"declared","ing":"declaring"},
+    "senses": [
+      {"pos":"v","meaning":["〜を宣言する","〜を断言する"],"collocations":["declare war","declare that ..."],"sentences":["s0353","s0354"]}
+    ],
+    "synonyms": ["announce"],
+    "confusable": ["decline","prepare"]
+  },
+  {
+    "id": "w0216",
+    "word": "decline",
+    "no": 136,
+    "ipa": "/dɪˈklaɪn/",
+    "section": "sec11",
+    "forms": {"3sg":"declines","past":"declined","pp":"declined","ing":"declining","plural":"declines"},
+    "senses": [
+      {"pos":"v","meaning":["減少する、衰退する","〜を断る"],"collocations":["decline an offer"],"sentences":["s0471"]},
+      {"pos":"n","meaning":["衰退","下落"],"collocations":["in decline"],"sentences":["s0472"]}
+    ],
+    "synonyms": ["refuse"],
+    "confusable": ["incline","deline"],
+    "ant": ["increase"]
+  },
+  {
     "id": "w0044",
     "word": "demand",
     "no": 38,
@@ -650,6 +961,20 @@
     "confusable": ["defect","deflect"],
     "der": [["detection","n","発見"],["detective","n","刑事"],["detectable","adj","探知できる"]],
     "ety": "de(取り除く)+tect(覆う) → 覆いを取る→見つける"
+  },
+  {
+    "id": "w0217",
+    "word": "determine",
+    "no": 124,
+    "ipa": "/dɪˈtɝːmɪn/",
+    "section": "sec11",
+    "forms": {"3sg":"determines","past":"determined","pp":"determined","ing":"determining"},
+    "senses": [
+      {"pos":"v","meaning":["〜を決定する","〜を正確に知る"],"collocations":["determine whether ..."],"sentences":["s0461","s0462"]}
+    ],
+    "synonyms": ["decide"],
+    "confusable": ["determined","examine"],
+    "der": [["determined","adj","決意した"],["determination","n","決意"],["決定"]]
   },
   {
     "id": "w0161",
@@ -742,6 +1067,20 @@
     "ety": "domin(主人)+ate(〜する) → 主人として支配する"
   },
   {
+    "id": "w0218",
+    "word": "draw",
+    "no": 112,
+    "ipa": "/drɔː/",
+    "section": "sec11",
+    "forms": {"3sg":"draws","past":"drew","pp":"drawn","ing":"drawing"},
+    "senses": [
+      {"pos":"v","meaning":["〜を引き出す","〜を引く","〜を描く"],"note":"活用: draw - drew - drawn","collocations":["draw a conclusion","draw attention to ~"],"sentences":["s0437","s0438"]}
+    ],
+    "synonyms": ["pull"],
+    "confusable": ["drown","draft"],
+    "der": [["drawing","n","素描"],["絵を描くこと"]]
+  },
+  {
     "id": "w0096",
     "word": "due",
     "no": 96,
@@ -753,6 +1092,20 @@
     ],
     "synonyms": ["expected"],
     "confusable": ["dew","duo"]
+  },
+  {
+    "id": "w0219",
+    "word": "economy",
+    "no": 145,
+    "ipa": "/ɪˈkɑːnəmi/",
+    "section": "sec12",
+    "forms": {"plural":"economies"},
+    "senses": [
+      {"pos":"n","meaning":["経済(状態)","経済圏","節約"],"collocations":["the world economy"],"sentences":["s0489","s0490"]}
+    ],
+    "synonyms": ["finance"],
+    "confusable": ["economic","ecology"],
+    "der": [["economic","adj","経済(上)の"],["economical","adj","経済的な"],["economics","n","経済学"]]
   },
   {
     "id": "w0045",
@@ -768,6 +1121,21 @@
     "confusable": ["affect","efficient"],
     "der": [["effective","adj","効果的な"]],
     "ant": ["cause"]
+  },
+  {
+    "id": "w0182",
+    "word": "elite",
+    "no": 746,
+    "ipa": "/eɪˈliːt/",
+    "section": "sec10",
+    "forms": {"plural":"elites"},
+    "senses": [
+      {"pos":"n","meaning":["エリート","(the ~)選ばれた人々"],"collocations":["the political elite"],"sentences":["s0405"]},
+      {"pos":"adj","meaning":["エリートの"],"collocations":["an elite school"],"sentences":["s0406"]}
+    ],
+    "synonyms": ["select"],
+    "confusable": ["elect","elated"],
+    "plnote": "集合名詞(the elite は複数扱いにもなる)"
   },
   {
     "id": "w0164",
@@ -800,6 +1168,19 @@
     "ety": "en(〜にする)+courage(勇気) → 勇気づける"
   },
   {
+    "id": "w0183",
+    "word": "endanger",
+    "no": 716,
+    "ipa": "/ɪnˈdeɪndʒɚ/",
+    "section": "sec09",
+    "forms": {"3sg":"endangers","past":"endangered","pp":"endangered","ing":"endangering"},
+    "senses": [
+      {"pos":"v","meaning":["〜を危険にさらす、危うくする"],"collocations":["endanger one's life","an endangered species"],"sentences":["s0345","s0346"]}
+    ],
+    "synonyms": ["threaten"],
+    "confusable": ["danger","endeavor"]
+  },
+  {
     "id": "w0046",
     "word": "environment",
     "no": 51,
@@ -827,6 +1208,33 @@
     "synonyms": ["equal"],
     "confusable": ["equipment","excellent"],
     "ety": "equi(等しい)+val(価値)+ent → 等しい価値の"
+  },
+  {
+    "id": "w0220",
+    "word": "establish",
+    "no": 119,
+    "ipa": "/ɪˈstæblɪʃ/",
+    "section": "sec11",
+    "forms": {"3sg":"establishes","past":"established","pp":"established","ing":"establishing"},
+    "senses": [
+      {"pos":"v","meaning":["〜を確立する","〜を設立する"],"collocations":["establish a relationship"],"sentences":["s0451","s0452"]}
+    ],
+    "synonyms": ["found"],
+    "confusable": ["stable","publish"],
+    "der": [["established","adj","確立した"],["establishment","n","確立・設立"]]
+  },
+  {
+    "id": "w0184",
+    "word": "evaluate",
+    "no": 719,
+    "ipa": "/ɪˈvæljueɪt/",
+    "section": "sec09",
+    "forms": {"3sg":"evaluates","past":"evaluated","pp":"evaluated","ing":"evaluating"},
+    "senses": [
+      {"pos":"v","meaning":["〜を評価する"],"collocations":["evaluate the results"],"sentences":["s0351","s0352"]}
+    ],
+    "synonyms": ["assess"],
+    "confusable": ["evolve","valuable"]
   },
   {
     "id": "w0065",
@@ -919,6 +1327,21 @@
     "der": [["experimental","adj","実験の"]]
   },
   {
+    "id": "w0221",
+    "word": "express",
+    "no": 111,
+    "ipa": "/ɪkˈspres/",
+    "section": "sec11",
+    "forms": {"3sg":"expresses","past":"expressed","pp":"expressed","ing":"expressing","plural":"expresses"},
+    "senses": [
+      {"pos":"v","meaning":["〜を表す","〜を述べる"],"collocations":["express oneself"],"sentences":["s0435"]},
+      {"pos":"adj","meaning":["急行の","速達の"],"collocations":["an express train"],"sentences":["s0436"]}
+    ],
+    "synonyms": ["state"],
+    "confusable": ["expert","expense"],
+    "der": [["expression","n","表現"],["expressive","adj","表情に富む"]]
+  },
+  {
     "id": "w0123",
     "word": "extinct",
     "no": 694,
@@ -947,6 +1370,20 @@
     ],
     "synonyms": ["blame","defect"],
     "confusable": ["false","vault"]
+  },
+  {
+    "id": "w0222",
+    "word": "figure",
+    "no": 150,
+    "ipa": "/ˈfɪɡjɚ/",
+    "section": "sec12",
+    "forms": {"3sg":"figures","past":"figured","pp":"figured","ing":"figuring","plural":"figures"},
+    "senses": [
+      {"pos":"n","meaning":["数字","姿","人物","図表"],"collocations":["sales figures"],"sentences":["s0499"]},
+      {"pos":"v","meaning":["〜と判断する","現れる"],"collocations":["figure out ~"],"sentences":["s0500"]}
+    ],
+    "synonyms": ["number"],
+    "confusable": ["finger","fixture"]
   },
   {
     "id": "w0067",
@@ -1036,6 +1473,21 @@
     "ant": ["rare"]
   },
   {
+    "id": "w0223",
+    "word": "gain",
+    "no": 117,
+    "ipa": "/ɡeɪn/",
+    "section": "sec11",
+    "forms": {"3sg":"gains","past":"gained","pp":"gained","ing":"gaining","plural":"gains"},
+    "senses": [
+      {"pos":"v","meaning":["〜を獲得する","(〜を)増す"],"collocations":["gain access to ~"],"sentences":["s0447"]},
+      {"pos":"n","meaning":["増加","利益"],"collocations":["gain and loss"],"sentences":["s0448"]}
+    ],
+    "synonyms": ["obtain"],
+    "confusable": ["again","grain"],
+    "ant": ["lose"]
+  },
+  {
     "id": "w0166",
     "word": "guarantee",
     "no": 703,
@@ -1078,6 +1530,20 @@
     "confusable": ["harbor","hurry"]
   },
   {
+    "id": "w0185",
+    "word": "heritage",
+    "no": 743,
+    "ipa": "/ˈherɪtɪdʒ/",
+    "section": "sec10",
+    "forms": {"plural":"heritages"},
+    "senses": [
+      {"pos":"n","meaning":["(文化的な)遺産","受け継いだもの"],"collocations":["cultural heritage"],"sentences":["s0399","s0400"]}
+    ],
+    "synonyms": ["legacy"],
+    "confusable": ["hermit","herbage"],
+    "plnote": "通例、単数形で使う"
+  },
+  {
     "id": "w0007",
     "word": "honor",
     "no": 649,
@@ -1105,6 +1571,33 @@
     ],
     "synonyms": ["thought"],
     "confusable": ["ideal","idle"]
+  },
+  {
+    "id": "w0224",
+    "word": "imagine",
+    "no": 105,
+    "ipa": "/ɪˈmædʒɪn/",
+    "section": "sec11",
+    "forms": {"3sg":"imagines","past":"imagined","pp":"imagined","ing":"imagining"},
+    "senses": [
+      {"pos":"v","meaning":["〜を想像する","〜を推測する"],"collocations":["imagine that ..."],"sentences":["s0423","s0424"]}
+    ],
+    "synonyms": ["picture"],
+    "confusable": ["imitate","imaginary"],
+    "der": [["imagination","n","想像力"],["imaginary","adj","想像上の"]]
+  },
+  {
+    "id": "w0186",
+    "word": "imitate",
+    "no": 729,
+    "ipa": "/ˈɪmɪteɪt/",
+    "section": "sec09",
+    "forms": {"3sg":"imitates","past":"imitated","pp":"imitated","ing":"imitating"},
+    "senses": [
+      {"pos":"v","meaning":["〜をまねる、模倣する"],"collocations":["imitate one's parents"],"sentences":["s0371","s0372"]}
+    ],
+    "synonyms": ["copy"],
+    "confusable": ["intimate","initiate"]
   },
   {
     "id": "w0023",
@@ -1170,6 +1663,20 @@
     "der": [["individuality","n","個性"]],
     "ant": ["collective"],
     "ety": "in(否定)+divid(分ける)+ual → 分けられない→個人の"
+  },
+  {
+    "id": "w0225",
+    "word": "industry",
+    "no": 143,
+    "ipa": "/ˈɪndəstri/",
+    "section": "sec12",
+    "forms": {"plural":"industries"},
+    "senses": [
+      {"pos":"n","meaning":["産業","勤勉"],"collocations":["the car industry"],"sentences":["s0485","s0486"]}
+    ],
+    "synonyms": ["business"],
+    "confusable": ["industrial","entry"],
+    "der": [["industrial","adj","産業の"],["industrious","adj","勤勉な"],["industrialize","v","産業化する"]]
   },
   {
     "id": "w0049",
@@ -1309,6 +1816,19 @@
     "plnote": "不可算名詞(複数形にしない)"
   },
   {
+    "id": "w0187",
+    "word": "layer",
+    "no": 747,
+    "ipa": "/ˈleɪɚ/",
+    "section": "sec10",
+    "forms": {"plural":"layers"},
+    "senses": [
+      {"pos":"n","meaning":["層","重なり"],"collocations":["a thin layer of ~"],"sentences":["s0407","s0408"]}
+    ],
+    "synonyms": ["stratum"],
+    "confusable": ["lawyer","player"]
+  },
+  {
     "id": "w0168",
     "word": "lend",
     "no": 710,
@@ -1321,6 +1841,22 @@
     "synonyms": ["loan"],
     "confusable": ["land","lens"],
     "ant": ["borrow"]
+  },
+  {
+    "id": "w0188",
+    "word": "license",
+    "no": 745,
+    "alt": ["licence"],
+    "ipa": "/ˈlaɪsns/",
+    "section": "sec10",
+    "forms": {"3sg":"licenses","past":"licensed","pp":"licensed","ing":"licensing","plural":"licenses"},
+    "senses": [
+      {"pos":"n","meaning":["免許(証)","許可(証)"],"collocations":["a driver's license"],"sentences":["s0403"]},
+      {"pos":"v","meaning":["〜に免許・許可を与える"],"collocations":["be licensed to do"],"sentences":["s0404"]}
+    ],
+    "synonyms": ["permit"],
+    "confusable": ["licence","lessen"],
+    "plnote": "英綴りは licence(名詞)"
   },
   {
     "id": "w0098",
@@ -1351,6 +1887,20 @@
     "synonyms": ["restrict"],
     "confusable": ["limp","lime"],
     "der": [["limitation","n","制限"]]
+  },
+  {
+    "id": "w0189",
+    "word": "literacy",
+    "no": 742,
+    "ipa": "/ˈlɪtərəsi/",
+    "section": "sec10",
+    "forms": {"plural":"literacy"},
+    "senses": [
+      {"pos":"n","meaning":["読み書きの能力","(特定分野の)知識・能力"],"collocations":["financial literacy"],"sentences":["s0397","s0398"]}
+    ],
+    "synonyms": ["education"],
+    "confusable": ["literature","literal"],
+    "plnote": "不可算名詞(複数形にしない)"
   },
   {
     "id": "w0132",
@@ -1471,6 +2021,21 @@
     "confusable": ["treasure","pleasure"]
   },
   {
+    "id": "w0226",
+    "word": "medium",
+    "no": 144,
+    "ipa": "/ˈmiːdiəm/",
+    "section": "sec12",
+    "forms": {"plural":"media"},
+    "senses": [
+      {"pos":"n","meaning":["(情報伝達の)媒体","手段"],"collocations":["the media"],"sentences":["s0487"]},
+      {"pos":"adj","meaning":["中間の","平均の"],"collocations":["medium size"],"sentences":["s0488"]}
+    ],
+    "synonyms": ["means"],
+    "confusable": ["median","mediate"],
+    "plnote": "複数形は media(情報媒体)、mediums(中間のもの)"
+  },
+  {
     "id": "w0169",
     "word": "melt",
     "no": 704,
@@ -1499,6 +2064,20 @@
     "confusable": ["memorize","mammary"],
     "der": [["memorize","v","〜を暗記する"]],
     "plnote": "「記憶(力)」は不可算、「思い出」は可算(memories)"
+  },
+  {
+    "id": "w0227",
+    "word": "mention",
+    "no": 128,
+    "ipa": "/ˈmenʃn/",
+    "section": "sec11",
+    "forms": {"3sg":"mentions","past":"mentioned","pp":"mentioned","ing":"mentioning","plural":"mentions"},
+    "senses": [
+      {"pos":"v","meaning":["〜に言及する","〜と言う"],"collocations":["mention that ...","Don't mention it."],"sentences":["s0469"]},
+      {"pos":"n","meaning":["(〜についての)言及","記載"],"collocations":["not to mention ~"],"sentences":["s0470"]}
+    ],
+    "synonyms": ["refer to"],
+    "confusable": ["motion","notion"]
   },
   {
     "id": "w0134",
@@ -1531,6 +2110,47 @@
     "ant": ["maximum"]
   },
   {
+    "id": "w0190",
+    "word": "mission",
+    "no": 744,
+    "ipa": "/ˈmɪʃn/",
+    "section": "sec10",
+    "forms": {"plural":"missions"},
+    "senses": [
+      {"pos":"n","meaning":["使命、任務","使節団"],"collocations":["complete a mission"],"sentences":["s0401","s0402"]}
+    ],
+    "synonyms": ["task"],
+    "confusable": ["mansion","vision"]
+  },
+  {
+    "id": "w0228",
+    "word": "model",
+    "no": 149,
+    "ipa": "/ˈmɑːdl/",
+    "section": "sec12",
+    "forms": {"plural":"models"},
+    "senses": [
+      {"pos":"n","meaning":["模範","モデル"],"collocations":["a role model"],"sentences":["s0497"]},
+      {"pos":"n","meaning":["模型","型"],"collocations":["a model of ~"],"sentences":["s0498"]}
+    ],
+    "synonyms": ["example"],
+    "confusable": ["mode","moral"]
+  },
+  {
+    "id": "w0191",
+    "word": "motor",
+    "no": 748,
+    "ipa": "/ˈmoʊtɚ/",
+    "section": "sec10",
+    "forms": {"plural":"motors"},
+    "senses": [
+      {"pos":"n","meaning":["モーター","発動機"],"collocations":["an electric motor"],"sentences":["s0409"]},
+      {"pos":"adj","meaning":["自動車の","運動の"],"collocations":["motor vehicles"],"sentences":["s0410"]}
+    ],
+    "synonyms": ["engine"],
+    "confusable": ["mother","meter"]
+  },
+  {
     "id": "w0100",
     "word": "native",
     "no": 94,
@@ -1544,6 +2164,36 @@
     "synonyms": ["indigenous"],
     "confusable": ["naive","negative"],
     "ant": ["foreign"]
+  },
+  {
+    "id": "w0192",
+    "word": "neglect",
+    "no": 733,
+    "ipa": "/nɪˈɡlekt/",
+    "section": "sec09",
+    "forms": {"3sg":"neglects","past":"neglected","pp":"neglected","ing":"neglecting","plural":"neglect"},
+    "senses": [
+      {"pos":"v","meaning":["〜をおろそかにする","〜を無視する"],"collocations":["neglect one's duty"],"sentences":["s0379"]},
+      {"pos":"n","meaning":["怠慢、放置"],"collocations":["from neglect"],"sentences":["s0380"]}
+    ],
+    "synonyms": ["ignore"],
+    "confusable": ["negative","select"],
+    "plnote": "名詞は不可算(複数形にしない)"
+  },
+  {
+    "id": "w0229",
+    "word": "notice",
+    "no": 101,
+    "ipa": "/ˈnoʊtɪs/",
+    "section": "sec11",
+    "forms": {"3sg":"notices","past":"noticed","pp":"noticed","ing":"noticing","plural":"notices"},
+    "senses": [
+      {"pos":"v","meaning":["〜に気づく"],"collocations":["notice A do / doing"],"sentences":["s0415"]},
+      {"pos":"n","meaning":["通知、掲示","注目"],"collocations":["at short notice"],"sentences":["s0416"]}
+    ],
+    "synonyms": ["realize"],
+    "confusable": ["nation","notion"],
+    "der": [["noticeable","adj","顕著な"]]
   },
   {
     "id": "w0051",
@@ -1562,6 +2212,20 @@
     "ety": "ob(〜に向かって)+ject(投げる) → 向かって投げかける→反対する"
   },
   {
+    "id": "w0230",
+    "word": "occur",
+    "no": 108,
+    "ipa": "/əˈkɝː/",
+    "section": "sec11",
+    "forms": {"3sg":"occurs","past":"occurred","pp":"occurred","ing":"occurring"},
+    "senses": [
+      {"pos":"v","meaning":["起こる","(心に)浮かぶ"],"collocations":["It occurred to A that ..."],"sentences":["s0429","s0430"]}
+    ],
+    "synonyms": ["happen"],
+    "confusable": ["occupy","recur"],
+    "der": [["occurrence","n","発生"],["出来事"]]
+  },
+  {
     "id": "w0029",
     "word": "offer",
     "no": 12,
@@ -1575,6 +2239,32 @@
     "synonyms": ["provide"],
     "confusable": ["offset","suffer"],
     "der": [["offering","n","提供"]]
+  },
+  {
+    "id": "w0231",
+    "word": "opportunity",
+    "no": 141,
+    "ipa": "/ˌɑːpɚˈtuːnəti/",
+    "section": "sec12",
+    "forms": {"plural":"opportunities"},
+    "senses": [
+      {"pos":"n","meaning":["機会"],"collocations":["an opportunity to do"],"sentences":["s0481","s0482"]}
+    ],
+    "synonyms": ["chance"],
+    "confusable": ["opposite","community"]
+  },
+  {
+    "id": "w0193",
+    "word": "owe",
+    "no": 737,
+    "ipa": "/oʊ/",
+    "section": "sec09",
+    "forms": {"3sg":"owes","past":"owed","pp":"owed","ing":"owing"},
+    "senses": [
+      {"pos":"v","meaning":["〜に借りがある","〜のおかげである(owe A to B)"],"collocations":["owe A B","owe A to B"],"sentences":["s0387","s0388"]}
+    ],
+    "synonyms": ["be indebted"],
+    "confusable": ["own","awe"]
   },
   {
     "id": "w0030",
@@ -1635,6 +2325,20 @@
     "ant": ["impatient"]
   },
   {
+    "id": "w0232",
+    "word": "perform",
+    "no": 122,
+    "ipa": "/pɚˈfɔːrm/",
+    "section": "sec11",
+    "forms": {"3sg":"performs","past":"performed","pp":"performed","ing":"performing"},
+    "senses": [
+      {"pos":"v","meaning":["〜を行う","〜を演じる","〜を演奏する"],"collocations":["perform well"],"sentences":["s0457","s0458"]}
+    ],
+    "synonyms": ["carry out"],
+    "confusable": ["inform","reform"],
+    "der": [["performance","n","公演"],["実行"]]
+  },
+  {
     "id": "w0137",
     "word": "permanent",
     "no": 690,
@@ -1664,6 +2368,20 @@
     "confusable": ["physician","physics"],
     "der": [["physics","n","物理学"]],
     "ant": ["mental"]
+  },
+  {
+    "id": "w0233",
+    "word": "policy",
+    "no": 146,
+    "ipa": "/ˈpɑːləsi/",
+    "section": "sec12",
+    "forms": {"plural":"policies"},
+    "senses": [
+      {"pos":"n","meaning":["政策、方針","(個人の)主義"],"collocations":["foreign policy"],"sentences":["s0491","s0492"]}
+    ],
+    "synonyms": ["plan"],
+    "confusable": ["police","politics"],
+    "der": [["policymaker","n","政策立案者"]]
   },
   {
     "id": "w0104",
@@ -1740,6 +2458,61 @@
     "der": [["predatory","adj","捕食性の"]]
   },
   {
+    "id": "w0234",
+    "word": "prefer",
+    "no": 123,
+    "ipa": "/prɪˈfɝː/",
+    "section": "sec11",
+    "forms": {"3sg":"prefers","past":"preferred","pp":"preferred","ing":"preferring"},
+    "senses": [
+      {"pos":"v","meaning":["〜のほうを好む"],"collocations":["prefer A to B","prefer to do"],"sentences":["s0459","s0460"]}
+    ],
+    "synonyms": ["favor"],
+    "confusable": ["refer","defer"],
+    "der": [["preference","n","好み"],["preferable","adj","望ましい"]]
+  },
+  {
+    "id": "w0235",
+    "word": "prepare",
+    "no": 116,
+    "ipa": "/prɪˈper/",
+    "section": "sec11",
+    "forms": {"3sg":"prepares","past":"prepared","pp":"prepared","ing":"preparing"},
+    "senses": [
+      {"pos":"v","meaning":["〜を準備する","〜を調理する"],"collocations":["prepare A for B"],"sentences":["s0445","s0446"]}
+    ],
+    "synonyms": ["arrange"],
+    "confusable": ["repair","prepay"],
+    "der": [["preparation","n","準備"],["prepared","adj","心構えができた"]]
+  },
+  {
+    "id": "w0194",
+    "word": "pretend",
+    "no": 724,
+    "ipa": "/prɪˈtend/",
+    "section": "sec09",
+    "forms": {"3sg":"pretends","past":"pretended","pp":"pretended","ing":"pretending"},
+    "senses": [
+      {"pos":"v","meaning":["〜のふりをする"],"collocations":["pretend to do","pretend that ..."],"sentences":["s0361","s0362"]}
+    ],
+    "synonyms": ["feign"],
+    "confusable": ["pretty","intend"]
+  },
+  {
+    "id": "w0236",
+    "word": "prevent",
+    "no": 137,
+    "ipa": "/prɪˈvent/",
+    "section": "sec11",
+    "forms": {"3sg":"prevents","past":"prevented","pp":"prevented","ing":"preventing"},
+    "senses": [
+      {"pos":"v","meaning":["〜を妨げる","〜を防ぐ"],"collocations":["prevent A from doing"],"sentences":["s0473","s0474"]}
+    ],
+    "synonyms": ["stop"],
+    "confusable": ["present","invent"],
+    "der": [["prevention","n","阻止"],["preventive","adj","予防の"]]
+  },
+  {
     "id": "w0139",
     "word": "principal",
     "no": 683,
@@ -1787,6 +2560,19 @@
     "ety": "pro(前に)+duce(導く) → 前へ導き出す→生産する"
   },
   {
+    "id": "w0195",
+    "word": "profession",
+    "no": 750,
+    "ipa": "/prəˈfeʃn/",
+    "section": "sec10",
+    "forms": {"plural":"professions"},
+    "senses": [
+      {"pos":"n","meaning":["(専門的な)職業","専門職"],"collocations":["choose a profession"],"sentences":["s0413","s0414"]}
+    ],
+    "synonyms": ["occupation"],
+    "confusable": ["profess","progression"]
+  },
+  {
     "id": "w0074",
     "word": "project",
     "no": 68,
@@ -1799,6 +2585,49 @@
     "synonyms": ["plan"],
     "confusable": ["object","subject"],
     "ety": "pro(前に)+ject(投げる) → 前に投げ出された計画"
+  },
+  {
+    "id": "w0196",
+    "word": "protein",
+    "no": 749,
+    "ipa": "/ˈproʊtiːn/",
+    "section": "sec10",
+    "forms": {"plural":"proteins"},
+    "senses": [
+      {"pos":"n","meaning":["たんぱく質"],"collocations":["rich in protein"],"sentences":["s0411","s0412"]}
+    ],
+    "synonyms": ["nutrient"],
+    "confusable": ["protect","protest"],
+    "plnote": "可算・不可算の両方"
+  },
+  {
+    "id": "w0197",
+    "word": "protest",
+    "no": 736,
+    "ipa": "/prəˈtest/",
+    "section": "sec09",
+    "forms": {"3sg":"protests","past":"protested","pp":"protested","ing":"protesting","plural":"protests"},
+    "senses": [
+      {"pos":"v","meaning":["抗議する"],"collocations":["protest against ~"],"sentences":["s0385"]},
+      {"pos":"n","meaning":["抗議"],"note":"名詞は /ˈproʊtest/ と最初に強勢が置かれる","collocations":["hold a protest"],"sentences":["s0386"]}
+    ],
+    "synonyms": ["object"],
+    "confusable": ["protect","contest"]
+  },
+  {
+    "id": "w0237",
+    "word": "prove",
+    "no": 126,
+    "ipa": "/pruːv/",
+    "section": "sec11",
+    "forms": {"3sg":"proves","past":"proved","pp":"proved","ing":"proving","pp2":"proven"},
+    "senses": [
+      {"pos":"v","meaning":["〜を証明する","判明する"],"note":"活用: prove - proved - proved / proven","collocations":["prove A (to be) B"],"sentences":["s0465","s0466"]}
+    ],
+    "synonyms": ["demonstrate"],
+    "confusable": ["approve","improve"],
+    "der": [["proof","n","証拠"],["proven","adj","証明された"]],
+    "ant": ["disprove"]
   },
   {
     "id": "w0106",
@@ -1816,6 +2645,20 @@
     "der": [["publicity","n","周知"]],
     "ant": ["private"],
     "plnote": "集合名詞(the public は単数扱いにも複数扱いにもなる)"
+  },
+  {
+    "id": "w0238",
+    "word": "publish",
+    "no": 140,
+    "ipa": "/ˈpʌblɪʃ/",
+    "section": "sec11",
+    "forms": {"3sg":"publishes","past":"published","pp":"published","ing":"publishing"},
+    "senses": [
+      {"pos":"v","meaning":["〜を出版する","〜を公表する"],"note":"語源は public(公の)にすること","collocations":["publish a novel"],"sentences":["s0479","s0480"]}
+    ],
+    "synonyms": ["release"],
+    "confusable": ["punish","establish"],
+    "der": [["publication","n","出版(物)"]]
   },
   {
     "id": "w0075",
@@ -1921,6 +2764,20 @@
     "der": [["recently","adv","最近"]]
   },
   {
+    "id": "w0239",
+    "word": "recognize",
+    "no": 106,
+    "ipa": "/ˈrekəɡnaɪz/",
+    "section": "sec11",
+    "forms": {"3sg":"recognizes","past":"recognized","pp":"recognized","ing":"recognizing"},
+    "senses": [
+      {"pos":"v","meaning":["〜を識別できる","〜を認める"],"collocations":["recognize A as B"],"sentences":["s0425","s0426"]}
+    ],
+    "synonyms": ["identify"],
+    "confusable": ["reorganize","cognize"],
+    "der": [["recognition","n","識別"],["認識"]]
+  },
+  {
     "id": "w0033",
     "word": "reduce",
     "no": 20,
@@ -1935,6 +2792,49 @@
     "der": [["reduction","n","減少"]],
     "ant": ["increase"],
     "ety": "re(後ろに)+duce(導く) → 引き戻す→減らす"
+  },
+  {
+    "id": "w0240",
+    "word": "refer",
+    "no": 102,
+    "ipa": "/rɪˈfɝː/",
+    "section": "sec11",
+    "forms": {"3sg":"refers","past":"referred","pp":"referred","ing":"referring"},
+    "senses": [
+      {"pos":"v","meaning":["言及する(to ~)","参照する","(refer to A as B)AをBと呼ぶ"],"collocations":["refer to ~"],"sentences":["s0417","s0418"]}
+    ],
+    "synonyms": ["mention"],
+    "confusable": ["prefer","defer"],
+    "der": [["reference","n","言及"],["参照"]]
+  },
+  {
+    "id": "w0198",
+    "word": "reform",
+    "no": 735,
+    "ipa": "/rɪˈfɔːrm/",
+    "section": "sec09",
+    "forms": {"3sg":"reforms","past":"reformed","pp":"reformed","ing":"reforming","plural":"reforms"},
+    "senses": [
+      {"pos":"v","meaning":["〜を改革する"],"collocations":["reform the system"],"sentences":["s0383"]},
+      {"pos":"n","meaning":["改革"],"collocations":["tax reform"],"sentences":["s0384"]}
+    ],
+    "synonyms": ["improve"],
+    "confusable": ["inform","perform"]
+  },
+  {
+    "id": "w0256",
+    "word": "regard",
+    "no": 132,
+    "ipa": "/rɪˈɡɑːrd/",
+    "section": "sec11",
+    "forms": {"3sg":"regards","past":"regarded","pp":"regarded","ing":"regarding","plural":"regards"},
+    "senses": [
+      {"pos":"v","meaning":["〜を(…と)みなす"],"collocations":["regard A as B"],"sentences":["s0509"]},
+      {"pos":"n","meaning":["敬意","関心","(~s)よろしくという挨拶"],"collocations":["have regard for ~"],"sentences":["s0510"]}
+    ],
+    "synonyms": ["consider"],
+    "confusable": ["regret","reward"],
+    "der": [["regarding","prep","〜に関して"]]
   },
   {
     "id": "w0034",
@@ -2028,6 +2928,47 @@
     "plnote": "通例、不可算名詞(複数形にしない)"
   },
   {
+    "id": "w0199",
+    "word": "resemble",
+    "no": 731,
+    "ipa": "/rɪˈzembl/",
+    "section": "sec09",
+    "forms": {"3sg":"resembles","past":"resembled","pp":"resembled","ing":"resembling"},
+    "senses": [
+      {"pos":"v","meaning":["〜に似ている"],"note":"他動詞なので、後ろに前置詞は不要","collocations":["resemble each other"],"sentences":["s0375","s0376"]}
+    ],
+    "synonyms": ["look like"],
+    "confusable": ["assemble","reassemble"]
+  },
+  {
+    "id": "w0200",
+    "word": "resist",
+    "no": 727,
+    "ipa": "/rɪˈzɪst/",
+    "section": "sec09",
+    "forms": {"3sg":"resists","past":"resisted","pp":"resisted","ing":"resisting"},
+    "senses": [
+      {"pos":"v","meaning":["〜に抵抗する","〜に耐える"],"collocations":["resist temptation"],"sentences":["s0367","s0368"]}
+    ],
+    "synonyms": ["oppose"],
+    "confusable": ["persist","assist"]
+  },
+  {
+    "id": "w0257",
+    "word": "respect",
+    "no": 133,
+    "ipa": "/rɪˈspekt/",
+    "section": "sec11",
+    "forms": {"3sg":"respects","past":"respected","pp":"respected","ing":"respecting","plural":"respects"},
+    "senses": [
+      {"pos":"v","meaning":["〜を尊敬する","〜を尊重する"],"collocations":["respect A for B"],"sentences":["s0511"]},
+      {"pos":"n","meaning":["尊敬、敬意","(点)"],"collocations":["in this respect"],"sentences":["s0512"]}
+    ],
+    "synonyms": ["admire"],
+    "confusable": ["aspect","suspect"],
+    "der": [["respectable","adj","立派な"],["respectful","adj","敬意を表する"],["respective","adj","それぞれの"]]
+  },
+  {
     "id": "w0171",
     "word": "restrict",
     "no": 711,
@@ -2041,6 +2982,33 @@
     "confusable": ["restrain","restore"],
     "der": [["restriction","n","制限"],["restrictive","adj","制限する"]],
     "ety": "re(後ろに)+strict(締める) → 締めつける→制限する"
+  },
+  {
+    "id": "w0201",
+    "word": "retire",
+    "no": 732,
+    "ipa": "/rɪˈtaɪɚ/",
+    "section": "sec09",
+    "forms": {"3sg":"retires","past":"retired","pp":"retired","ing":"retiring"},
+    "senses": [
+      {"pos":"v","meaning":["引退する、退職する"],"collocations":["retire from ~"],"sentences":["s0377","s0378"]}
+    ],
+    "synonyms": ["withdraw"],
+    "confusable": ["tire","require"]
+  },
+  {
+    "id": "w0202",
+    "word": "reverse",
+    "no": 726,
+    "ipa": "/rɪˈvɝːs/",
+    "section": "sec09",
+    "forms": {"3sg":"reverses","past":"reversed","pp":"reversed","ing":"reversing"},
+    "senses": [
+      {"pos":"v","meaning":["〜を逆にする","〜を覆す"],"collocations":["reverse a decision"],"sentences":["s0365"]},
+      {"pos":"adj","meaning":["逆の、反対の"],"collocations":["in reverse order"],"sentences":["s0366"]}
+    ],
+    "synonyms": ["invert"],
+    "confusable": ["reserve","revise"]
   },
   {
     "id": "w0076",
@@ -2069,6 +3037,48 @@
     "synonyms": ["impolite"],
     "confusable": ["rule","road"],
     "ant": ["polite"]
+  },
+  {
+    "id": "w0203",
+    "word": "scare",
+    "no": 728,
+    "ipa": "/sker/",
+    "section": "sec09",
+    "forms": {"3sg":"scares","past":"scared","pp":"scared","ing":"scaring","plural":"scares"},
+    "senses": [
+      {"pos":"v","meaning":["〜を怖がらせる"],"collocations":["be scared of ~"],"sentences":["s0369"]},
+      {"pos":"n","meaning":["恐怖、驚き"],"collocations":["give A a scare"],"sentences":["s0370"]}
+    ],
+    "synonyms": ["frighten"],
+    "confusable": ["scarce","score"]
+  },
+  {
+    "id": "w0258",
+    "word": "search",
+    "no": 134,
+    "ipa": "/sɝːtʃ/",
+    "section": "sec11",
+    "forms": {"3sg":"searches","past":"searched","pp":"searched","ing":"searching","plural":"searches"},
+    "senses": [
+      {"pos":"v","meaning":["〜を捜す","〜を検索する","(search for ~)〜を捜し求める"],"collocations":["search for ~"],"sentences":["s0513"]},
+      {"pos":"n","meaning":["捜索","検索"],"collocations":["a search for ~"],"sentences":["s0514"]}
+    ],
+    "synonyms": ["look for"],
+    "confusable": ["research","reach"]
+  },
+  {
+    "id": "w0204",
+    "word": "secure",
+    "no": 721,
+    "ipa": "/sɪˈkjʊr/",
+    "section": "sec09",
+    "forms": {"3sg":"secures","past":"secured","pp":"secured","ing":"securing"},
+    "senses": [
+      {"pos":"v","meaning":["〜を確保する","〜を安全にする"],"collocations":["secure a seat"],"sentences":["s0355"]},
+      {"pos":"adj","meaning":["安全な","確実な"],"collocations":["a secure job"],"sentences":["s0356"]}
+    ],
+    "synonyms": ["obtain"],
+    "confusable": ["sure","security"]
   },
   {
     "id": "w0036",
@@ -2159,6 +3169,21 @@
     "ant": ["liquid"]
   },
   {
+    "id": "w0241",
+    "word": "solve",
+    "no": 107,
+    "ipa": "/sɑːlv/",
+    "section": "sec11",
+    "forms": {"3sg":"solves","past":"solved","pp":"solved","ing":"solving"},
+    "senses": [
+      {"pos":"v","meaning":["〜を解く","〜を解決する"],"note":"answer a question とは言うが、solve a question とは言わない","collocations":["solve a problem"],"sentences":["s0427","s0428"]}
+    ],
+    "synonyms": ["settle"],
+    "confusable": ["salve","absolve"],
+    "der": [["solution","n","解決法"],["溶液"]],
+    "ant": ["create"]
+  },
+  {
     "id": "w0149",
     "word": "sophisticated",
     "no": 684,
@@ -2186,6 +3211,19 @@
     "confusable": ["sauce","course"]
   },
   {
+    "id": "w0205",
+    "word": "specialize",
+    "no": 722,
+    "ipa": "/ˈspeʃəlaɪz/",
+    "section": "sec09",
+    "forms": {"3sg":"specializes","past":"specialized","pp":"specialized","ing":"specializing"},
+    "senses": [
+      {"pos":"v","meaning":["専門にする、専攻する(in ~)"],"collocations":["specialize in ~"],"sentences":["s0357","s0358"]}
+    ],
+    "synonyms": ["major"],
+    "confusable": ["special","specific"]
+  },
+  {
     "id": "w0078",
     "word": "species",
     "no": 56,
@@ -2198,6 +3236,20 @@
     "synonyms": ["kind"],
     "confusable": ["special","specific"],
     "plnote": "単数と複数が同じ形"
+  },
+  {
+    "id": "w0242",
+    "word": "spread",
+    "no": 115,
+    "ipa": "/spred/",
+    "section": "sec11",
+    "forms": {"3sg":"spreads","past":"spread","pp":"spread","ing":"spreading","plural":"spreads"},
+    "senses": [
+      {"pos":"v","meaning":["〜を広める","広がる"],"note":"活用: spread - spread - spread","collocations":["spread rumors"],"sentences":["s0443"]},
+      {"pos":"n","meaning":["広まり","蔓延","分布"],"collocations":["the spread of ~"],"sentences":["s0444"]}
+    ],
+    "synonyms": ["scatter"],
+    "confusable": ["speed","spend"]
   },
   {
     "id": "w0079",
@@ -2244,6 +3296,20 @@
     "ety": "sub(下に)+ject(投げる) → 下に置かれたもの→主題・科目"
   },
   {
+    "id": "w0243",
+    "word": "suffer",
+    "no": 138,
+    "ipa": "/ˈsʌfɚ/",
+    "section": "sec11",
+    "forms": {"3sg":"suffers","past":"suffered","pp":"suffered","ing":"suffering"},
+    "senses": [
+      {"pos":"v","meaning":["苦しむ、患う(from ~)","(苦痛など)を経験する"],"collocations":["suffer from ~"],"sentences":["s0475","s0476"]}
+    ],
+    "synonyms": ["endure"],
+    "confusable": ["offer","differ"],
+    "der": [["suffering","n","苦しみ"]]
+  },
+  {
     "id": "w0038",
     "word": "suggest",
     "no": 9,
@@ -2275,6 +3341,37 @@
     "der": [["summary","n","要約"],["summarize","v","〜を要約する"]]
   },
   {
+    "id": "w0244",
+    "word": "supply",
+    "no": 120,
+    "ipa": "/səˈplaɪ/",
+    "section": "sec11",
+    "forms": {"3sg":"supplies","past":"supplied","pp":"supplied","ing":"supplying","plural":"supplies"},
+    "senses": [
+      {"pos":"v","meaning":["〜を供給する"],"collocations":["supply A to B","supply B with A"],"sentences":["s0453"]},
+      {"pos":"n","meaning":["供給","(~plies)生活必需品"],"collocations":["in short supply"],"sentences":["s0454"]}
+    ],
+    "synonyms": ["provide"],
+    "confusable": ["apply","reply"],
+    "der": [["supplier","n","供給者"]],
+    "ant": ["demand"],
+    "plnote": "「供給」は不可算、「生活必需品」は複数形 supplies"
+  },
+  {
+    "id": "w0245",
+    "word": "suppose",
+    "no": 121,
+    "ipa": "/səˈpoʊz/",
+    "section": "sec11",
+    "forms": {"3sg":"supposes","past":"supposed","pp":"supposed","ing":"supposing"},
+    "senses": [
+      {"pos":"v","meaning":["〜と思う","〜と仮定する"],"collocations":["Suppose that ...","be supposed to do"],"sentences":["s0455","s0456"]}
+    ],
+    "synonyms": ["assume"],
+    "confusable": ["propose","oppose"],
+    "der": [["supposedly","adv","たぶん"],["supposition","n","推測"]]
+  },
+  {
     "id": "w0009",
     "word": "surgery",
     "no": 658,
@@ -2288,6 +3385,46 @@
     "confusable": ["surgeon","urgency"],
     "der": [["surgical","adj","外科の"],["surgeon","n","外科医"]],
     "plnote": "「手術」は可算(surgeries)、「外科(学)」は不可算"
+  },
+  {
+    "id": "w0246",
+    "word": "survive",
+    "no": 139,
+    "ipa": "/sɚˈvaɪv/",
+    "section": "sec11",
+    "forms": {"3sg":"survives","past":"survived","pp":"survived","ing":"surviving"},
+    "senses": [
+      {"pos":"v","meaning":["〜を切り抜けて生き残る","〜より長生きする"],"collocations":["survive a crash"],"sentences":["s0477","s0478"]}
+    ],
+    "synonyms": ["outlive"],
+    "confusable": ["arrive","revive"],
+    "der": [["survival","n","生存"]]
+  },
+  {
+    "id": "w0206",
+    "word": "sustain",
+    "no": 738,
+    "ipa": "/səˈsteɪn/",
+    "section": "sec09",
+    "forms": {"3sg":"sustains","past":"sustained","pp":"sustained","ing":"sustaining"},
+    "senses": [
+      {"pos":"v","meaning":["〜を持続させる","〜を支える"],"collocations":["sustain life"],"sentences":["s0389","s0390"]}
+    ],
+    "synonyms": ["maintain"],
+    "confusable": ["obtain","contain"]
+  },
+  {
+    "id": "w0247",
+    "word": "task",
+    "no": 142,
+    "ipa": "/tæsk/",
+    "section": "sec12",
+    "forms": {"plural":"tasks"},
+    "senses": [
+      {"pos":"n","meaning":["(課せられた)仕事、作業","課題"],"collocations":["a task force"],"sentences":["s0483","s0484"]}
+    ],
+    "synonyms": ["job"],
+    "confusable": ["tusk","mask"]
   },
   {
     "id": "w0109",
@@ -2392,6 +3529,22 @@
     "der": [["monotone","n","(話し方・文体の)単調さ"]]
   },
   {
+    "id": "w0248",
+    "word": "trade",
+    "no": 148,
+    "ipa": "/treɪd/",
+    "section": "sec12",
+    "forms": {"3sg":"trades","past":"traded","pp":"traded","ing":"trading","plural":"trades"},
+    "senses": [
+      {"pos":"n","meaning":["貿易","商売、取引"],"collocations":["conduct trade"],"sentences":["s0495"]},
+      {"pos":"v","meaning":["取引をする","〜を交換する"],"collocations":["trade A for B"],"sentences":["s0496"]}
+    ],
+    "synonyms": ["commerce"],
+    "confusable": ["tread","trace"],
+    "der": [["trader","n","貿易業者"]],
+    "plnote": "不可算名詞が基本(「取引」は可算にもなる)"
+  },
+  {
     "id": "w0152",
     "word": "trap",
     "no": 669,
@@ -2404,6 +3557,21 @@
     ],
     "synonyms": ["snare"],
     "confusable": ["trip","tramp"]
+  },
+  {
+    "id": "w0249",
+    "word": "treat",
+    "no": 125,
+    "ipa": "/triːt/",
+    "section": "sec11",
+    "forms": {"3sg":"treats","past":"treated","pp":"treated","ing":"treating","plural":"treats"},
+    "senses": [
+      {"pos":"v","meaning":["〜を扱う","〜を治療する"],"collocations":["treat A with respect"],"sentences":["s0463"]},
+      {"pos":"n","meaning":["もてなし","楽しみ","お祝い"],"collocations":["a special treat"],"sentences":["s0464"]}
+    ],
+    "synonyms": ["handle"],
+    "confusable": ["tread","trait"],
+    "der": [["treatment","n","処遇"],["治療"]]
   },
   {
     "id": "w0153",
@@ -2521,6 +3689,37 @@
     "der": [["viral","adj","ウイルスの"]]
   },
   {
+    "id": "w0250",
+    "word": "waste",
+    "no": 113,
+    "ipa": "/weɪst/",
+    "section": "sec11",
+    "forms": {"3sg":"wastes","past":"wasted","pp":"wasted","ing":"wasting","plural":"wastes"},
+    "senses": [
+      {"pos":"v","meaning":["〜を浪費する","〜を無駄にする"],"collocations":["waste A on B"],"sentences":["s0439"]},
+      {"pos":"n","meaning":["無駄、浪費","廃棄物"],"collocations":["a waste of time"],"sentences":["s0440"]}
+    ],
+    "synonyms": ["squander"],
+    "confusable": ["west","wait"],
+    "der": [["wasteful","adj","無駄の多い"]],
+    "ant": ["save"],
+    "plnote": "不可算名詞が基本(「廃棄物」は可算にもなる)"
+  },
+  {
+    "id": "w0207",
+    "word": "wisdom",
+    "no": 741,
+    "ipa": "/ˈwɪzdəm/",
+    "section": "sec10",
+    "forms": {"plural":"wisdom"},
+    "senses": [
+      {"pos":"n","meaning":["知恵、賢明さ"],"collocations":["conventional wisdom"],"sentences":["s0395","s0396"]}
+    ],
+    "synonyms": ["sense"],
+    "confusable": ["wise","kingdom"],
+    "plnote": "不可算名詞(複数形にしない)"
+  },
+  {
     "id": "w0157",
     "word": "witness",
     "no": 645,
@@ -2533,5 +3732,18 @@
     ],
     "synonyms": ["observer"],
     "confusable": ["witch","fitness"]
+  },
+  {
+    "id": "w0251",
+    "word": "wonder",
+    "no": 104,
+    "ipa": "/ˈwʌndɚ/",
+    "section": "sec11",
+    "forms": {"3sg":"wonders","past":"wondered","pp":"wondered","ing":"wondering"},
+    "senses": [
+      {"pos":"v","meaning":["〜かなと思う","(〜に)驚く(at)"],"note":"wander(歩き回る)と区別する","collocations":["wonder if / whether ..."],"sentences":["s0421","s0422"]}
+    ],
+    "synonyms": ["ponder"],
+    "confusable": ["wander","wonderful"]
   }
 ]

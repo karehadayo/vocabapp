@@ -26,6 +26,7 @@ button.w{padding:8px 12px;margin:4px;font-size:1.05rem}
 .pr{display:flex;align-items:center;justify-content:space-between;gap:8px}.pr label{margin:6px 0}
 .pgr{display:flex;align-items:center;justify-content:space-between;gap:6px;margin:10px 0}
 .dt{border-left:3px solid var(--ac);padding:2px 10px;margin:6px 0}.dt div{margin:4px 0}.cd .big{cursor:pointer}
+table{border-collapse:collapse;font-size:.85rem}td,th{border:1px solid var(--bd);padding:2px 5px}
 </style></head><body><button id="qx" hidden>✕ 中断</button><main id="app">読み込み中…</main>
 <script>
 const $=s=>document.querySelector(s),app=$('#app'),KEY='vocab-progress-v1',DAYS=[0,1,3,7,14,30];
@@ -54,9 +55,9 @@ document.querySelectorAll('.cd .big').forEach(h=>h.onclick=e=>{if(e.target.close
 $('#q').oninput=()=>{pg=0;draw()};$('#so').onclick=()=>{toggleSort();pg=0;draw()};$('#hm').onclick=home;draw()}
 
 function home(){bar(0);const n=dueList().length;
-app.innerHTML=`<h1>英単語</h1><p class=c>今日の出題対象: ${n} / ${pool().length} 件</p><button class=p data-m=choice>意味テスト(選択式)</button><button class=p data-m=spell>スペルテスト</button><button class=p data-m=clc>例文穴埋め(選択式)</button><button class=p data-m=cls>例文穴埋め(スペル入力)</button><button class=p id=gm>文法テスト</button><button class=p id=od>語順並べ替え</button><button id=ls>単語・例文一覧</button><button id=pw>🎯 出題する単語を選ぶ${SEL.size?`(${SEL.size}語)`:''}</button><button id=et>📚 語源</button><button id=st>⚙ 設定</button><button id=rs>学習記録をリセット</button>`;
+app.innerHTML=`<h1>英単語</h1><p class=c>今日の出題対象: ${n} / ${pool().length} 件</p><button class=p data-m=choice>意味テスト(選択式)</button><button class=p data-m=spell>スペルテスト</button><button class=p data-m=clc>例文穴埋め(選択式)</button><button class=p data-m=cls>例文穴埋め(スペル入力)</button><button class=p id=gm>文法テスト</button><button class=p id=od>語順並べ替え</button><button id=ls>単語・例文一覧</button><button id=pw>🎯 出題する単語を選ぶ${SEL.size?`(${SEL.size}語)`:''}</button><button id=gr>📖 文法一覧</button><button id=et>📚 語源</button><button id=st>⚙ 設定</button><button id=rs>学習記録をリセット</button>`;
 app.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>start(b.dataset.m));
-$('#ls').onclick=list;$('#gm').onclick=gstart;$('#od').onclick=ostart;$('#st').onclick=settings;$('#et').onclick=etyScr;$('#pw').onclick=picker;
+$('#ls').onclick=list;$('#gm').onclick=gstart;$('#od').onclick=ostart;$('#st').onclick=settings;$('#et').onclick=etyScr;$('#gr').onclick=gramScr;$('#pw').onclick=picker;
 $('#rs').onclick=()=>{if(confirm('学習記録を消しますか?')){P={};save();home()}}}
 
 function start(mode){const has=t=>!mode.startsWith('cl')||t.sn.sentences.length;let q=shuffle(dueList().filter(has));if(!q.length)q=shuffle(pool().filter(has));Q={mode,q:q.slice(0,10),i:0,ok:0};next()}
@@ -88,7 +89,7 @@ try{FAV=new Set(JSON.parse(localStorage.getItem('vocab-fav')||'[]'))}catch(e){}
 const saveSel=()=>{try{localStorage.setItem('vocab-sel',JSON.stringify([...SEL]))}catch(e){}};
 const favT=id=>{FAV.has(id)?FAV.delete(id):FAV.add(id);try{localStorage.setItem('vocab-fav',JSON.stringify([...FAV]))}catch(e){}};
 let DIR='mix';try{DIR=localStorage.getItem('vocab-dir')||'mix'}catch(e){}
-let pg=0,E;const PER=100;
+let pg=0,E,GR=[];const PER=100;
 let SORT='no';try{SORT=localStorage.getItem('vocab-sort')||'no'}catch(e){}
 const toggleSort=()=>{SORT=SORT=='no'?'abc':'no';try{localStorage.setItem('vocab-sort',SORT)}catch(e){}},sortLabel=()=>SORT=='no'?'並び: 番号順':'並び: ABC順',ordered=()=>[...WL].sort((a,b)=>(SORT=='no'?(a.no||1e9)-(b.no||1e9):0)||a.word.localeCompare(b.word));
 const pool=()=>SEL.size?items.filter(t=>SEL.has(t.w.id)):items,sp=()=>Object.values(S).filter(x=>!SEL.size||SEL.has(x.target.wordId));
@@ -122,6 +123,12 @@ function etyScr(){bar(0);app.innerHTML=`<button id=hm>← ホーム</button><h1>
 const reg=new Set(WL.map(w=>w.word));
 const draw=()=>{const k=$('#q').value.trim().toLowerCase(),rs=E.roots.filter(r=>!k||JSON.stringify(r).toLowerCase().includes(k)),ws=WL.filter(w=>w.ety&&(!k||(w.word+w.ety).toLowerCase().includes(k)));
 $('#ls').innerHTML=`<h3>接頭辞・語根・接尾辞(${rs.length})</h3>`+rs.map(r=>`<div class=cd><div class=big>${esc(r.f)} <small class=c>${esc(r.t)}</small></div><div>${esc(r.m)} <small class=c>${esc(r.l)}</small></div><div>${r.x.map(([w,g])=>`<span class="${reg.has(w)?'ok':''}">${esc(w)}</span> <small class=c>${esc(g||'')}</small>`).join('<br>')}</div></div>`).join('')+`<h3>登録語の語源の分解(${ws.length})</h3>`+ws.map(w=>`<div class=cd><b>${esc(w.word)}</b><br><small>${esc(w.ety)}</small></div>`).join('')};
+$('#q').oninput=draw;$('#hm').onclick=home;draw()}
+const gtb=t=>`<div style="overflow-x:auto">${t.c?`<p class=c>${esc(t.c)}</p>`:''}<table><tr>${t.h.map(h=>`<th>${esc(h)}</th>`).join('')}</tr>${t.r.map(r=>`<tr>${r.map(c=>`<td style="white-space:normal">${esc(c)}</td>`).join('')}</tr>`).join('')}</table></div>`;
+function gramScr(){bar(0);app.innerHTML=`<button id=hm>← ホーム</button><h1>📖 文法一覧</h1><p class=c>見出しをタップすると開きます。検索すると、該当する項目が開いた状態で出ます。</p><input id=q placeholder="検索(例: 関係詞、係り結び、べし)"><div id=ls></div>`;
+const draw=()=>{const k=$('#q').value.trim().toLowerCase();
+$('#ls').innerHTML=GR.filter(s=>!k||JSON.stringify(s).toLowerCase().includes(k)).map(s=>`<div class=cd><div class=big style="font-size:1.15rem">${esc(s.h)}</div><div class=dt${k?'':' hidden'}>${(s.l||[]).map(t=>`<div>${esc(t)}</div>`).join('')}${(s.tb||[]).map(gtb).join('')}</div></div>`).join('')||'<p class=c>該当する項目がありません</p>';
+app.querySelectorAll('.cd .big').forEach(h=>h.onclick=()=>{const d=h.parentNode.querySelector('.dt');d.hidden=!d.hidden})};
 $('#q').oninput=draw;$('#hm').onclick=home;draw()}
 const bar=on=>{$('#qx').hidden=!on};
 $('#qx').onclick=()=>{if(confirm('テストを中断してホームに戻りますか?')){try{speechSynthesis.cancel()}catch(e){}home()}};
@@ -180,6 +187,6 @@ $('#go').onclick=go;f.onkeydown=e=>{if(e.key=='Enter')go()};f.focus()}}
 
 function done(){bar(0);app.innerHTML=`<h1>おつかれさま</h1><p class=big>${Q.ok} / ${Q.q.length} 問正解</p><button class=p id=again>もう一度</button><button id=hm>ホームへ</button>`;$('#again').onclick=()=>Q.mode=='gram'?gstart():Q.mode=='ord'?ostart():start(Q.mode);$('#hm').onclick=home}
 
-Promise.all(['meta','words','sentences','etymology'].map(n=>fetch(`data/${n}.json`).then(r=>r.json()))).then(([m,w,s,e])=>{E=e;M=m;WL=w;s.forEach(x=>S[x.id]=x);w.forEach(wd=>wd.senses.forEach((sn,i)=>items.push({key:wd.id+':'+i,w:wd,sn,i})));home()}).catch(()=>app.textContent='データを読み込めません。ローカルで開く場合は簡易サーバー経由で開いてください。');
+Promise.all(['meta','words','sentences','etymology','grammar'].map(n=>fetch(`data/${n}.json`).then(r=>r.json()))).then(([m,w,s,e,g])=>{GR=g.sections;E=e;M=m;WL=w;s.forEach(x=>S[x.id]=x);w.forEach(wd=>wd.senses.forEach((sn,i)=>items.push({key:wd.id+':'+i,w:wd,sn,i})));home()}).catch(()=>app.textContent='データを読み込めません。ローカルで開く場合は簡易サーバー経由で開いてください。');
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 </script></body></html>

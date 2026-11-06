@@ -1,0 +1,291 @@
+{
+ "sections": [
+  {
+   "h": "品詞(10種類)",
+   "l": [
+    "名詞: 人・物・事を表す(book, Japan, happiness)",
+    "代名詞: 名詞の代わり(he, it, this, who)",
+    "動詞: 動作・状態を表す(run, be, have)。be動詞・一般動詞・助動詞",
+    "形容詞: 名詞を修飾する、補語になる(big, happy)",
+    "副詞: 動詞・形容詞・副詞・文全体を修飾する(quickly, very, often)",
+    "前置詞: 名詞の前に置く(in, on, with, of)",
+    "接続詞: 語・句・節をつなぐ(and, but, because, that)",
+    "冠詞: a / an / the",
+    "助動詞: 動詞に意味を添える(can, will, must)",
+    "間投詞: 感嘆(oh, wow)"
+   ]
+  },
+  {
+   "h": "文型(5文型)",
+   "l": [
+    "S=主語、V=動詞、O=目的語、C=補語",
+    "O は名詞(句・節)、C は名詞または形容詞"
+   ],
+   "tb": [
+    {
+     "c": "",
+     "h": [
+      "文型",
+      "例",
+      "動詞の例"
+     ],
+     "r": [
+      [
+       "SV",
+       "Birds fly.",
+       "go, come, run, live"
+      ],
+      [
+       "SVC",
+       "He is a teacher.",
+       "be, become, look, seem, feel"
+      ],
+      [
+       "SVO",
+       "I like music.",
+       "like, have, make, know"
+      ],
+      [
+       "SVOO",
+       "She gave me a book.",
+       "give, tell, show, send, buy"
+      ],
+      [
+       "SVOC",
+       "We call him Ken.",
+       "call, name, make, keep, find"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": "時制",
+   "l": [
+    "現在形: 習慣・事実・不変の真理(I get up at six.)",
+    "過去形: 過去の動作・状態(I went there.)",
+    "未来: will / be going to + 原形",
+    "現在進行形: be + -ing(今している・近い未来)",
+    "現在完了: have + 過去分詞(完了・結果・経験・継続)",
+    "過去完了: had + 過去分詞(過去のある時点より前)",
+    "未来完了: will have + 過去分詞",
+    "時・条件を表す副詞節では、未来のことも現在形(If it rains, ...)"
+   ]
+  },
+  {
+   "h": "助動詞",
+   "l": [
+    "助動詞 + 動詞の原形",
+    "否定: must not は「禁止」、don't have to は「不必要」",
+    "have to ≒ must(過去は had to)"
+   ],
+   "tb": [
+    {
+     "c": "",
+     "h": [
+      "助動詞",
+      "意味"
+     ],
+     "r": [
+      [
+       "can",
+       "能力・可能・許可"
+      ],
+      [
+       "may",
+       "許可・推量(〜かもしれない)"
+      ],
+      [
+       "must",
+       "義務・強い推量(〜に違いない)"
+      ],
+      [
+       "should",
+       "当然・助言"
+      ],
+      [
+       "will",
+       "未来・意志"
+      ],
+      [
+       "would",
+       "will の過去・丁寧"
+      ],
+      [
+       "shall",
+       "申し出・提案(Shall I ~?)"
+      ],
+      [
+       "used to",
+       "以前は〜だった(過去の習慣・状態)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": "受動態",
+   "l": [
+    "be + 過去分詞(+ by 動作主)",
+    "能動態の目的語が主語になる",
+    "SVOO・SVOC も受動態になる(He was given a book.)",
+    "助動詞: will be + 過去分詞 / 完了: have been + 過去分詞",
+    "by 以外の前置詞: be surprised at, be interested in, be known to / for / as"
+   ]
+  },
+  {
+   "h": "不定詞",
+   "l": [
+    "形: to + 動詞の原形",
+    "名詞的用法: 〜すること(S・O・C になる)",
+    "形容詞的用法: 名詞を修飾する(something to eat)",
+    "副詞的用法: 目的・感情の原因・結果・判断の根拠",
+    "原形不定詞: 使役(make・let・have)・知覚(see・hear・feel)+ O + 原形",
+    "want / ask / tell + O + to ~",
+    "too ~ to ... / ~ enough to ...",
+    "疑問詞 + to ~(how to do)"
+   ]
+  },
+  {
+   "h": "動名詞",
+   "l": [
+    "形: 動詞の -ing形(〜すること)で、名詞の働き(S・O・C・前置詞の目的語)",
+    "動名詞だけを目的語にとる: enjoy, finish, stop, avoid, mind, give up, practice, consider, admit, deny, escape",
+    "不定詞だけを目的語にとる: want, hope, decide, plan, promise, refuse, agree, afford, manage",
+    "意味が変わる: remember / forget / try / stop + to ~ か -ing か",
+    "前置詞の後ろは動名詞(look forward to -ing, be used to -ing)"
+   ]
+  },
+  {
+   "h": "分詞",
+   "l": [
+    "現在分詞(-ing): 〜している(能動・進行)",
+    "過去分詞: 〜された・〜した(受身・完了)",
+    "名詞を修飾する(a sleeping baby / a broken window)",
+    "補語になる: SVC・SVOC(I saw him running.)",
+    "分詞構文: 接続詞と主語を省いて文を簡潔にする(Walking along the street, I met him.)",
+    "感情を表す動詞: surprising(驚かせる)/ surprised(驚いた)"
+   ]
+  },
+  {
+   "h": "関係詞",
+   "l": [
+    "関係代名詞: 名詞を修飾する節(形容詞節)をつくる",
+    "目的格の関係代名詞は省略できる",
+    "関係副詞: where(場所)・when(時)・why(理由)・how(方法)",
+    "制限用法と非制限用法(コンマ + which)",
+    "what: the thing(s) which(名詞節をつくる)",
+    "前置詞 + 関係代名詞(in which = where)"
+   ],
+   "tb": [
+    {
+     "c": "",
+     "h": [
+      "先行詞",
+      "主格",
+      "所有格",
+      "目的格"
+     ],
+     "r": [
+      [
+       "人",
+       "who",
+       "whose",
+       "who(m)"
+      ],
+      [
+       "物",
+       "which",
+       "whose / of which",
+       "which"
+      ],
+      [
+       "人・物",
+       "that",
+       "―",
+       "that"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": "比較",
+   "l": [
+    "原級: as + 原級 + as(同じくらい)",
+    "比較級: -er / more ~ + than(〜より)",
+    "最上級: the -est / the most ~ (of / in)",
+    "不規則: good・well - better - best、bad - worse - worst、many・much - more - most、little - less - least",
+    "the + 比較級, the + 比較級(〜すればするほど)",
+    "倍数: twice as ~ as",
+    "否定: not as ~ as(〜ほど…でない)"
+   ]
+  },
+  {
+   "h": "仮定法",
+   "l": [
+    "be動詞は主語に関係なく were(口語では was も)",
+    "I wish + 仮定法(〜であればいいのに)",
+    "as if + 仮定法(まるで〜のように)",
+    "if の省略による倒置(Were I you, ... / Had I known, ...)",
+    "It is time + 仮定法過去(〜してもよい頃だ)"
+   ],
+   "tb": [
+    {
+     "c": "",
+     "h": [
+      "種類",
+      "形",
+      "意味"
+     ],
+     "r": [
+      [
+       "仮定法過去",
+       "If + S + 過去形, S + would / could / might + 原形",
+       "現在の事実に反する仮定"
+      ],
+      [
+       "仮定法過去完了",
+       "If + S + had + 過去分詞, S + would have + 過去分詞",
+       "過去の事実に反する仮定"
+      ],
+      [
+       "仮定法未来",
+       "If + S + should / were to ~, S + would ...",
+       "実現可能性が低い仮定"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": "接続詞・節",
+   "l": [
+    "等位接続詞: and, but, or, so(対等につなぐ)",
+    "従属接続詞: when, because, if, although, while, since, that など",
+    "名詞節: that(〜ということ)/ whether・if(〜かどうか)/ 疑問詞 / what",
+    "副詞節: 時(when, after, before, until)・理由(because, since)・条件(if, unless)・譲歩(although, though, even if)・目的(so that)・結果(so ~ that ...)",
+    "間接疑問: 疑問詞 + 主語 + 動詞(I know where he lives.)"
+   ]
+  },
+  {
+   "h": "節・句の働き(N / Mふ / Mけ)",
+   "l": [
+    "N(名詞): 主語・目的語・補語になる。名詞節(that節・疑問詞節)、不定詞の名詞的用法、動名詞句",
+    "Mふ(副詞): 動詞・形容詞・副詞・文全体を修飾する。副詞節、前置詞句(動詞を修飾)、不定詞の副詞的用法、分詞構文",
+    "Mけ(形容詞): 名詞を修飾する。関係詞節、前置詞句(名詞を修飾)、不定詞の形容詞的用法、分詞の後置修飾、同格の that節"
+   ]
+  },
+  {
+   "h": "疑問文・否定文・命令文・感嘆文",
+   "l": [
+    "疑問文: Do / Does / Did、助動詞、be動詞を文頭に / 疑問詞(who, what, when, where, why, how)",
+    "否定文: do not / not / never / no / nothing",
+    "命令文: 動詞の原形で始める(Be quiet.)。否定は Don't ~",
+    "感嘆文: What + (a +) 形容詞 + 名詞 + S + V! / How + 形容詞 + S + V!",
+    "付加疑問: 〜, isn't it?",
+    "There is / are + 主語(存在を表す)"
+   ]
+  }
+ ]
+}
