@@ -1,27 +1,33 @@
 <!doctype html>
-<html lang="ja"><head><meta charset="utf-8">
+<html lang="ja" data-theme="light">
+<head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="apple-mobile-web-app-capable" content="yes"><meta name="theme-color" content="#2b5fff">
-<link rel="manifest" href="manifest.json"><title>単語アプリ</title>
-<style>
-:root{--bg:#fff;--fg:#1b1d22;--ac:#2b5fff;--bd:#d6d9e0}
-@media(prefers-color-scheme:dark){:root{--bg:#14161a;--fg:#e8eaee;--ac:#4a6fe8;--bd:#343842}}
-html,body{height:100%;margin:0;background:var(--bg);color:var(--fg);font:16px -apple-system,"Hiragino Sans",sans-serif}
-#tabs{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;gap:8px;padding:calc(env(safe-area-inset-top,0px) + 6px) 12px 6px;background:var(--bg);border-bottom:1px solid var(--bd)}
-#tabs button{flex:1;padding:8px;border-radius:10px;border:1px solid var(--bd);background:transparent;color:inherit;font:inherit}
-#tabs button.on{background:var(--ac);border-color:var(--ac);color:#fff}
-iframe{position:fixed;left:0;bottom:0;top:calc(env(safe-area-inset-top,0px) + 52px);width:100%;height:calc(100% - env(safe-area-inset-top,0px) - 52px);border:0;background:var(--bg)}
-iframe[hidden]{display:none}
-</style></head><body>
-<div id="tabs"><button data-t="eng">🇬🇧 英単語</button><button data-t="kobun">📜 古文単語</button></div>
-<iframe id="eng" title="英単語" hidden></iframe><iframe id="kobun" title="古文単語" hidden></iframe>
+<title>単語アプリ</title>
+<meta name="description" content="英単語・古文単語を、間隔反復と多彩な出題形式で効率よく覚えるアプリ">
+<meta name="theme-color" content="#f5f6fb">
+<meta name="color-scheme" content="light dark">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="単語アプリ">
+<link rel="stylesheet" href="css/app.css">
 <script>
-const SRC={eng:'eng/index.html',kobun:'kobun/index.html'};
-function show(t){try{localStorage.setItem('hub-last',t)}catch(e){}
-for(const k in SRC){const f=document.getElementById(k);if(k==t&&!f.getAttribute('src'))f.src=SRC[k];f.hidden=k!=t}
-document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.t==t))}
-document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>show(b.dataset.t));
-let last='eng';try{last=localStorage.getItem('hub-last')||'eng'}catch(e){}
-show(SRC[last]?last:'eng');
-if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
-</script></body></html>
+try{var c=JSON.parse(localStorage.getItem('vh2:cfg')||'{}'),r=document.documentElement,d=c.theme==='dark'||((c.theme||'auto')==='auto'&&matchMedia('(prefers-color-scheme: dark)').matches);r.dataset.theme=d?'dark':'light';if(c.accent)r.dataset.accent=c.accent;if(c.fs)r.style.setProperty('--fs',c.fs)}catch(e){}
+</script>
+</head>
+<body>
+<a class="skip" href="#view">本文へスキップ</a>
+<div id="app">
+  <header id="top" class="top" hidden></header>
+  <main id="view" class="view" tabindex="-1"><div class="loading"><div class="spin"></div><p>読み込み中…</p></div></main>
+  <nav id="nav" class="nav" aria-label="メインメニュー" hidden></nav>
+</div>
+<div id="layer"></div>
+<noscript><p style="padding:24px">このアプリを使うにはJavaScriptを有効にしてください。</p></noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

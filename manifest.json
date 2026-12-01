@@ -1,1 +1,23 @@
-{"name":"単語アプリ(英単語・古文単語)","short_name":"単語アプリ","start_url":".","display":"standalone","background_color":"#ffffff","theme_color":"#2b5fff"}
+{
+  "id": "./",
+  "name": "単語アプリ",
+  "short_name": "単語アプリ",
+  "description": "英単語・古文単語を、間隔反復と多彩な出題形式で効率よく覚えるアプリ",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f5fb",
+  "theme_color": "#4a63f5",
+  "categories": ["education"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "今日の学習", "short_name": "学習", "url": "./#/study", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "単語一覧", "short_name": "単語", "url": "./#/words", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
