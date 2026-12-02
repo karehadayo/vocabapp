@@ -130,3 +130,8 @@ export function ring(pct, { size = 120, stroke = 12, label = '', sub = '', color
   return `<div class="ring" style="width:${size}px;height:${size}px"><svg width="${size}" height="${size}" viewBox="0 0 ${size} ${size}"><circle cx="${size / 2}" cy="${size / 2}" r="${r}" fill="none" stroke="var(--ring-bg)" stroke-width="${stroke}"/><circle class="ring-v" cx="${size / 2}" cy="${size / 2}" r="${r}" fill="none" stroke="${color}" stroke-width="${stroke}" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C * (1 - p / 100)}" transform="rotate(-90 ${size / 2} ${size / 2})"/></svg><div class="ring-t"><b>${label}</b>${sub ? `<small>${sub}</small>` : ''}</div></div>`;
 }
 export const stackBar = parts => { const t = parts.reduce((a, p) => a + p.v, 0) || 1; return `<div class="stack">${parts.map(p => `<i style="width:${p.v / t * 100}%;background:${p.c}" title="${esc(p.l)} ${p.v}"></i>`).join('')}</div>`; };
+
+export function pagerHTML(page, pages) {
+  if (pages <= 1) return '';
+  return `<div class="pager"><button class="btn sec sm" data-act="pg" data-d="-1" ${page <= 0 ? 'disabled' : ''}>${icon('left', 16)} 前へ</button><select data-act="pgsel" data-on="change" aria-label="ページ">${Array.from({ length: pages }, (_, i) => `<option value="${i}" ${i === page ? 'selected' : ''}>${i + 1} / ${pages}ページ</option>`).join('')}</select><button class="btn sec sm" data-act="pg" data-d="1" ${page >= pages - 1 ? 'disabled' : ''}>次へ ${icon('right', 16)}</button></div>`;
+}

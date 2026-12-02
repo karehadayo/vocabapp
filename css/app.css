@@ -308,3 +308,8 @@ u.dx{text-decoration:none;background:var(--ngs);color:var(--ng);border-radius:3p
 @media(hover:none){input,select,textarea{font-size:max(16px,1rem)}}
 button{-webkit-touch-callout:none}
 .opt,.chip-w,.tile,.mrow,.gbtn{user-select:none;-webkit-user-select:none}
+
+.pager{display:flex;align-items:center;gap:8px;margin:10px 0}.pager select{flex:1;text-align:center;font-weight:700}
+.cnt-row{margin:2px 2px 6px}
+.exd{margin:8px 0}.exd summary{cursor:pointer;color:var(--ac);font-weight:700;font-size:.88rem;padding:6px 0;list-style:none}.exd summary::-webkit-details-marker{display:none}.exd summary::before{content:'▸ '}.exd[open] summary::before{content:'▾ '}
+.sentrow{padding:12px 14px;border-bottom:1px solid var(--bd)}.sentrow:last-child{border-bottom:0}.sentrow .ex-t{font-size:.98rem}

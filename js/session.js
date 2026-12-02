@@ -11,6 +11,7 @@ let S = null, host = null, keyHandler = null, tick = null, autoT = null;
 export const init = h => { host = h; };
 export const active = () => !!S;
 const lang = () => S.deck.lang;
+const tts = () => S.deck.tts !== false;
 const $ = s => host.view.querySelector(s);
 
 // ---------- 開始・終了 ----------
@@ -83,7 +84,7 @@ function next() {
 function intro(e) {
   S.q = null;
   frame(`<div class="qcard"><span class="qtag new">新しい単語</span>${S.deck.introHTML(e.item)}</div>`, `<button class="btn pri lg blk" data-act="s-intro">覚えた!クイズに進む</button>`);
-  if (cfg.autoSpeak) speak(S.deck.speakText(e.item.w), { lang: lang() });
+  if (cfg.autoSpeak && tts()) speak(S.deck.speakText(e.item.w), { lang: lang() });
 }
 function render(q) {
   if (q.type === 'choice') return renderChoice(q);
@@ -124,7 +125,7 @@ function renderFlash(q) {
   frame(`<div class="fwrap"><div class="fcard" id="fcard" data-act="s-flip" role="button" tabindex="0" aria-label="カードをめくる"><div class="finner"><div class="face front"><span class="qtag">${rec ? esc(['', '学習中', '復習中', '習得'][levelOf(rec)]) : '新規'}</span>${S.deck.flashFace(it, 'front')}<small class="fhint">タップでめくる</small></div><div class="face back">${S.deck.flashFace(it, 'back')}</div></div></div></div><div id="fb"></div>`,
     `<button class="btn pri lg blk" data-act="s-flip">答えを見る</button>`);
   const c = $('#fcard'); attachSwipe(c);
-  if (cfg.flashSide !== 'back' && cfg.autoSpeak) speak(S.deck.speakText(it.w), { lang: lang() });
+  if (cfg.flashSide !== 'back' && cfg.autoSpeak && tts()) speak(S.deck.speakText(it.w), { lang: lang() });
 }
 function flip() {
   if (!S || !S.q || S.q.type !== 'flash' || S.locked) return;
@@ -132,7 +133,7 @@ function flip() {
   S.flipped = !S.flipped; c.classList.toggle('flipped', S.flipped); sfx('flip');
   const rec = srsMap(S.deck.id)[S.q.item.key], pv = preview(rec);
   $('#sfoot').innerHTML = S.flipped ? `<div class="grades">${[['もう一度', 0, 'again'], ['難しい', 1, 'hard'], ['良い', 2, 'good'], ['簡単', 3, 'easy']].map(([l, g, c]) => `<button class="gbtn ${c}" data-act="s-grade" data-g="${g}"><b>${l}</b><small>${pv[g]}</small></button>`).join('')}</div>` : `<button class="btn pri lg blk" data-act="s-flip">答えを見る</button>`;
-  if (S.flipped && cfg.flashSide === 'back' && cfg.autoSpeak) speak(S.deck.speakText(S.q.item.w), { lang: lang() });
+  if (S.flipped && cfg.flashSide === 'back' && cfg.autoSpeak && tts()) speak(S.deck.speakText(S.q.item.w), { lang: lang() });
 }
 function attachSwipe(c) {
   let x0 = 0, y0 = 0, dx = 0, drag = false, moved = false;
@@ -156,15 +157,17 @@ function gradeFlash(g) {
 // ---------- 発音 ----------
 function renderSpeak(q) {
   S.sp = { tries: 0, fallback: !canRecognize };
-  frame(`<div class="qcard">${tagChip(q)}${q.prompt}<div class="ctl"><button class="btn gh sm" data-act="s-play-target">${icon('speaker', 18)} お手本</button><button class="btn gh sm" data-act="s-play-target" data-slow="1">${icon('slow', 18)} ゆっくり</button></div></div><div id="spbox"></div><div id="fb"></div>`, '');
+  frame(`<div class="qcard">${tagChip(q)}${q.prompt}${q.model === false ? '' : `<div class="ctl"><button class="btn gh sm" data-act="s-play-target">${icon('speaker', 18)} お手本</button><button class="btn gh sm" data-act="s-play-target" data-slow="1">${icon('slow', 18)} ゆっくり</button></div>`}</div><div id="spbox"></div><div id="fb"></div>`, '');
   drawSpeak(q);
 }
 function drawSpeak(q, msg = '') {
-  const sp = S.sp;
+  const sp = S.sp, hidden = q.model === false;
   $('#spbox').innerHTML = sp.fallback
-    ? `<div class="note">${canRecognize ? '音声認識が使えなかったため' : 'この端末では音声認識が使えないため'}、自己チェックにします。お手本を聞いて、声に出して言ってみましょう。</div>`
+    ? `<div class="note">${canRecognize ? '音声認識が使えなかったため' : 'この端末では音声認識が使えないため'}、自己チェックにします。${hidden ? '答えを声に出して言ってから、「答えを見る」で確認しましょう。' : 'お手本を聞いて、声に出して言ってみましょう。'}</div>${sp.revealed ? `<div class="ansrow"><span class="muted">答え</span> <b>${esc(q.target)}</b></div>` : ''}`
     : `<div class="micwrap"><button class="mic ${sp.on ? 'on' : ''}" data-act="s-mic" aria-label="話す">${icon('mic', 38)}</button><div class="micmsg" aria-live="polite">${msg || (sp.on ? '聞いています…' : 'マイクを押して話す')}</div></div>`;
-  $('#sfoot').innerHTML = sp.fallback ? `<div class="foot-row"><button class="btn sec" data-act="s-self" data-v="0">もう一度練習</button><button class="btn pri" data-act="s-self" data-v="1">言えた</button></div>` : `<div class="foot-row"><button class="btn sec" data-act="s-skip">パス</button></div>`;
+  $('#sfoot').innerHTML = sp.fallback
+    ? (hidden && !sp.revealed ? `<button class="btn pri lg blk" data-act="s-reveal">答えを見る</button>` : `<div class="foot-row"><button class="btn sec" data-act="s-self" data-v="0">${hidden ? '言えなかった' : 'もう一度練習'}</button><button class="btn pri" data-act="s-self" data-v="1">言えた</button></div>`)
+    : `<div class="foot-row"><button class="btn sec" data-act="s-skip">パス</button></div>`;
 }
 function startMic() {
   const q = S.q, sp = S.sp; if (!q || S.locked || sp.on) return;
@@ -311,14 +314,15 @@ function finish() {
 function summary(ms, acc) {
   const d = S.deck, st = stats.streak(), miss = [...S.missed.values()];
   const title = S.ta ? `${S.ok}問正解!` : S.exam ? (acc >= 90 ? '素晴らしい!' : acc >= 70 ? 'よくできました' : 'もう少し!') : (acc >= 90 ? '素晴らしい!' : acc >= 60 ? 'おつかれさま!' : 'ここからが伸びしろ!');
-  const missRows = miss.map(({ q, e }) => { const it = e.item, w = q.wid != null ? d.byId(q.wid) : null; if (!w) return ''; return `<a class="row" href="#/word/${q.wid}"><span class="grow"><b>${esc(d.title(w))}</b> <small class="muted">${esc(d.sub(w))}</small><div class="muted s">${esc(d.gloss(w))}</div></span><button class="spk" data-act="spk" data-t="${esc(d.speakText(w))}" aria-label="発音">${icon('speaker', 18)}</button></a>`; }).join('');
+  const missRows = miss.map(({ q, e }) => { const w = q.wid != null ? d.byId(q.wid) : null; if (!w) return ''; return `<a class="row" href="#/word/${esc(q.wid)}"><span class="grow"><b>${esc(d.title(w))}</b> <small class="muted">${esc(d.sub(w))}</small><div class="muted s">${esc(d.gloss(w))}</div></span>${tts() ? `<button class="spk" data-act="spk" data-t="${esc(d.speakText(w))}" aria-label="発音">${icon('speaker', 18)}</button>` : ''}</a>`; }).filter(Boolean);
+  const missN = missRows.length;
   const review = S.exam ? `<h3 class="h3">答え合わせ</h3><div class="card">${S.results.map((r, i) => `<div class="rv ${r.ok ? 'ok' : 'ng'}"><span class="rv-n">${i + 1}</span><div class="grow">${r.q.prompt}<div class="rv-a">${r.ok ? '' : `あなた: <b>${esc(r.given || '(未解答)')}</b> → `}正解: <b>${esc(r.q.ans || (r.q.accept && r.q.accept[0]) || r.q.solution || '')}</b></div></div></div>`).join('')}</div>` : '';
   const ring1 = S.ta ? ring(Math.min(100, S.ok * 3), { size: 132, stroke: 12, label: S.ok, sub: '問正解', color: 'var(--ac)' }) : ring(acc, { size: 132, stroke: 12, label: acc + '%', sub: `${S.ok}/${S.firstTotal}`, color: acc >= 80 ? 'var(--ok)' : acc >= 50 ? 'var(--ac)' : 'var(--warn)' });
   host.view.innerHTML = `<div class="sum"><div class="sum-top">${ring1}<h2>${title}</h2><p class="muted">${S.ta ? `${S.ta}秒チャレンジ` : `${S.ok}/${S.firstTotal}問正解`} ・ ${fmtDur(ms)}</p></div>
   <div class="grid3"><div class="stat"><b>+${S.xp}</b><small>獲得XP</small></div><div class="stat"><b>${S.best}</b><small>最高コンボ</small></div><div class="stat"><b>${st.cur}日</b><small>連続学習</small></div></div>
   ${S.goalHit ? `<div class="card pad center">🎉 今日の目標(${cfg.goal}問)を達成しました! <b>+30XP</b></div>` : ''}${S.perfect ? '<div class="card pad center">🎯 パーフェクト!</div>' : ''}${S.ach.length ? `<div class="card pad">${S.ach.map(a => `<div class="ach-line">${a.ic} <b>${esc(a.name)}</b> <span class="muted">${esc(a.desc)}</span></div>`).join('')}</div>` : ''}
-  ${S.exam ? review : miss.length ? `<h3 class="h3">間違えた語 <small>${miss.length}</small></h3><div class="card list">${missRows}</div>` : ''}
-  <div class="sum-act">${S.again ? `<button class="btn pri lg blk" data-act="s-again">${S.kind === 'smart' ? '続けて学習する' : 'もう一度'}</button>` : ''}${miss.length && S.kind !== 'weak' ? `<button class="btn sec lg blk" data-act="s-redo">間違えた語を復習する</button>` : ''}<button class="btn gh lg blk" data-act="s-home">ホームへ</button></div></div>`;
+  ${S.exam ? review : missN ? `<h3 class="h3">間違えた語 <small>${missN}</small></h3><div class="card list">${missRows.join('')}</div>` : ''}
+  <div class="sum-act">${S.again ? `<button class="btn pri lg blk" data-act="s-again">${S.kind === 'smart' ? '続けて学習する' : 'もう一度'}</button>` : ''}${missN && S.kind !== 'weak' ? `<button class="btn sec lg blk" data-act="s-redo">間違えた語を復習する</button>` : ''}<button class="btn gh lg blk" data-act="s-home">ホームへ</button></div></div>`;
   window.scrollTo({ top: 0, left: 0, behavior: 'instant' }); host.showChrome(true);
 }
 
@@ -350,7 +354,8 @@ const actions = {
   's-flip': (t, e) => { const c = $('#fcard'); if (c && c.dataset.noclick) return; if (e && e.target.closest('.spk')) return; flip(); },
   's-grade': t => gradeFlash(+t.dataset.g),
   's-mic': () => startMic(),
-  's-self': t => { const ok = t.dataset.v === '1'; if (S.locked) return; if (!ok) { speak(S.q.target, { lang: lang() }); return; } answered(true, { given: '' }); },
+  's-reveal': () => { S.sp.revealed = true; if (tts()) speak(S.q.target, { lang: lang() }); drawSpeak(S.q); },
+  's-self': t => { const ok = t.dataset.v === '1'; if (S.locked) return; if (!ok) { if (S.q.model === false) return answered(false, { given: '' }); speak(S.q.target, { lang: lang() }); return; } answered(true, { given: '' }); },
   's-fav': t => { const d = S.deck, wid = S.q.wid, on = favs(d.id).toggle(wid); t.querySelector('span').textContent = on ? 'お気に入り済' : 'お気に入り'; t.querySelector('svg').classList.toggle('fill', on); sfx('tap'); },
   's-note': () => editNote(),
   's-ign': t => { const d = S.deck, wid = S.q.wid, on = igns(d.id).toggle(wid); t.querySelector('span').textContent = on ? '出題に戻す' : '覚えた(除外)'; toast(on ? 'この単語は出題されなくなります' : '出題に戻しました'); },
@@ -380,7 +385,7 @@ function bindKeys() {
       if (!S.flipped && (e.key === ' ' || e.key === 'Enter')) { e.preventDefault(); flip(); }
       else if (S.flipped && /^[1-4]$/.test(e.key)) { e.preventDefault(); gradeFlash(+e.key - 1); }
       else if (S.flipped && e.key === 'ArrowRight') gradeFlash(2); else if (S.flipped && e.key === 'ArrowLeft') gradeFlash(0);
-      else if (e.key === 'p') speak(S.deck.speakText(q.item.w), { lang: lang() });
+      else if (e.key === 'p' && tts()) speak(S.deck.speakText(q.item.w), { lang: lang() });
     }
     else if (q.type === 'input' && e.key === 'Tab' && q.hints && q.hints.length) { e.preventDefault(); actions['s-hint'](); }
     else if (q.type === 'input' && (e.key === '/' || e.key === '?') && q.replay) { e.preventDefault(); speak(q.replay, { lang: lang() }); }

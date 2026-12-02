@@ -40,7 +40,7 @@ export function homeHTML(d, ctx) {
   <div class="tiles">
     ${tile('go-mode', 'flash', 'cards', 'カード学習', 'めくって覚える')}
     ${tile('go-mode', 'choice', 'check', '意味テスト', '4択')}
-    ${tile('go-mode', 'listen', 'ear', '聞き取り', '音声で意味を選ぶ')}
+    ${d.mode('listen') ? tile('go-mode', 'listen', 'ear', '聞き取り', '音声で意味を選ぶ') : tile('go-mode', 'clc', 'list', '例文穴埋め', '空欄に入る語を選ぶ')}
     ${tile('go-weak', '', 'target', '苦手を克服', sm.weak ? `${sm.weak}問` : 'なし', !sm.weak)}
   </div>
   <h3 class="h3">進み具合 <small>${esc(d.name)} ${fmtNum(sm.words)}語</small></h3>
@@ -49,7 +49,7 @@ export function homeHTML(d, ctx) {
     <div class="legend">${[3, 2, 1, 0].map(i => `<span><i style="background:${['var(--bd2)', 'var(--warn)', 'var(--ac)', 'var(--ok)'][i]}"></i>${LV[i].name} <b>${sm.lv[i]}</b></span>`).join('')}</div>
     <div class="muted s">明日以降の復習: ${sm.forecast.slice(1).map((n, i) => n).reduce((a, b) => a + b, 0)}問(7日間)</div>
   </div>
-  ${wotd ? `<h3 class="h3">今日の一語</h3><a class="card pad wotd" href="#/word/${d.wid(wotd)}"><div class="row-h"><b class="big">${esc(d.title(wotd))}</b><span class="muted">${esc(d.sub(wotd))}</span><span class="grow"></span><button class="spk" data-act="spk" data-t="${esc(d.speakText(wotd))}" aria-label="発音">${icon('speaker', 20)}</button></div><div>${esc(d.gloss(wotd))}</div></a>` : ''}
+  ${wotd ? `<h3 class="h3">今日の一語</h3><a class="card pad wotd" href="#/word/${d.wid(wotd)}"><div class="row-h"><b class="big">${esc(d.title(wotd))}</b><span class="muted">${esc(d.sub(wotd))}</span><span class="grow"></span>${d.tts === false ? '' : `<button class="spk" data-act="spk" data-t="${esc(d.speakText(wotd))}" aria-label="発音">${icon('speaker', 20)}</button>`}</div><div>${esc(d.gloss(wotd))}</div></a>` : ''}
   `;
 }
 const tile = (act, mode, ic, label, sub, dis = false) => `<button class="tile" data-act="${act}" data-mode="${mode}" ${dis ? 'disabled' : ''}><span class="tile-i">${icon(ic, 24)}</span><b>${label}</b><small>${sub}</small></button>`;

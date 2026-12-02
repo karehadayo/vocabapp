@@ -99,7 +99,8 @@ function startSmart({ ahead = false } = {}) {
   begin({ deck: d, title: '今日の学習', kind: 'smart', entries, again: () => startSmart({ ahead: lib.plan(d).due.length === 0 }) });
 }
 function startMode(id) {
-  const d = deck, m = d.mode(id), entries = lib.entriesFor(d, id, cfg.len, lib.scopeItems(d));
+  const d = deck, m = d.mode(id); if (!m) return toast('この出題形式は使えません', { kind: 'ng' });
+  const entries = lib.entriesFor(d, id, cfg.len, lib.scopeItems(d));
   begin({ deck: d, title: m.label, kind: 'mode', entries, again: () => { deck = d; startMode(id); }, emptyMsg: 'この範囲に対象の問題がありません' });
 }
 function startWeak(d = deck, items) {

@@ -2,10 +2,14 @@
 import { esc, shuffle, pick, uniq, fetchJSON } from '../util.js';
 import { cfg } from '../store.js';
 import { icon } from '../ui.js';
+import { sentenceList } from '../screens/grammar.js';
 
 let M, S = {}, words = [], items = [], byId = new Map(), byWord = new Map(), GR = [], E = { roots: [] };
 const L = k => (M && M.pos[k]) || '';
 const mean = it => it.sn.meaning.join('、');
+// 意味の文中に答えの単語が含まれる場合(例: deal の「deal with ~」)は「＿＿ with ~」のように隠す
+const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const maskMean = it => mean(it).replace(new RegExp('(^|[^A-Za-z])(' + [it.w.word, ...(it.w.alt || [])].map(reEsc).join('|') + ')(?![A-Za-z])', 'gi'), '$1＿＿');
 const sentsOf = it => it.sn.sentences.map(id => S[id]).filter(Boolean);
 const spk = (t, extra = '') => `<button class="spk" data-act="spk" data-t="${esc(t)}" aria-label="発音を聞く">${icon('speaker', 18)}</button>${extra}`;
 const posTag = k => `<span class="pos">${esc(L(k))}</span>`;
@@ -30,12 +34,14 @@ const sentHTML = (s, hlTarget = true) => {
 const pattern = w => { const a = [...w]; return a.map((c, i) => i === 0 || /[^a-z]/i.test(c) ? c : '_').join(' ') + `　(${w.replace(/\s/g, '').length}文字)`; };
 
 // ---- 出題の生成 ----
-function distract(it, count = 3) {
-  const r = mean(it), ms = new Set(it.sn.meaning);
+function distractItems(it, count = 3) {
+  const r = mean(it), ms = new Set(it.sn.meaning), seen = new Set([r]), out = [];
   const cand = items.filter(x => x.w.id !== it.w.id && mean(x) !== r && !x.sn.meaning.some(m => ms.has(m)));
   const same = shuffle(cand.filter(x => x.sn.pos === it.sn.pos)), rest = shuffle(cand.filter(x => x.sn.pos !== it.sn.pos));
-  return uniq([...same.slice(0, 40), ...rest].map(mean)).slice(0, count);
+  for (const x of [...same.slice(0, 40), ...rest]) { const m = mean(x); if (!seen.has(m)) { seen.add(m); out.push(x); if (out.length >= count) break; } }
+  return out;
 }
+const distract = (it, count = 3) => distractItems(it, count).map(mean);
 function choiceEJ(it) {
   const r = mean(it);
   return {
@@ -51,7 +57,7 @@ function choiceJE(it) {
   const ds = uniq([...same.slice(0, 30), ...rest]).slice(0, 3);
   return {
     type: 'choice', mode: 'choice', tag: '日→英', wid: it.wid, key: it.key,
-    prompt: `<div class="qlabel">次の意味にあたる英単語は?</div><div class="qmean">${esc(mean(it))}</div><div class="qsub">${posTag(it.sn.pos)}</div>`,
+    prompt: `<div class="qlabel">次の意味にあたる英単語は?</div><div class="qmean">${esc(maskMean(it))}</div><div class="qsub">${posTag(it.sn.pos)}</div>`,
     opts: shuffle([it.w.word, ...ds]), ans: it.w.word, explain: explain(it), after: it.w.word,
   };
 }
@@ -60,7 +66,7 @@ function spell(it) {
   const w = it.w.word;
   return {
     type: 'input', mode: 'spell', tag: 'スペル', wid: it.wid, key: it.key,
-    prompt: `<div class="qlabel">意味に合う英単語を入力しよう</div><div class="qmean">${esc(mean(it))}</div><div class="qsub">${posTag(it.sn.pos)}</div>`,
+    prompt: `<div class="qlabel">意味に合う英単語を入力しよう</div><div class="qmean">${esc(maskMean(it))}</div><div class="qsub">${posTag(it.sn.pos)}</div>`,
     accept: [w, ...(it.w.alt || [])], placeholder: '英単語を入力',
     hints: [{ label: 'ヒント(文字数)', html: `<span class="mono">${esc(pattern(w))}</span>` }, { label: '発音を聞く', speak: w }],
     explain: explain(it), after: w, typed: true,
@@ -77,7 +83,7 @@ function cloze(it, mc) {
     let pool = [...(ans === it.w.word.toLowerCase() ? it.w.confusable || [] : []), ...oth.filter(x => shape(x) === sh).map(surf)];
     pool = uniq(shuffle(pool).map(x => x.toLowerCase())).filter(x => x !== ans);
     if (pool.length < 3) pool = [...pool, ...shuffle(uniq(oth.map(surf)).filter(x => x !== ans && !pool.includes(x)))];
-    return { type: 'choice', mode: 'clc', tag: '穴埋め', wid: it.wid, key: it.key, prompt, opts: shuffle([ans, ...pool.slice(0, 3)]), ans, explain: exp, after: s.text, afterSlow: false };
+    return { type: 'choice', mode: 'clc', tag: '穴埋め', wid: it.wid, key: it.key, prompt, opts: shuffle([ans, ...pool.slice(0, 3)]), ans, explain: exp, after: s.text };
   }
   return {
     type: 'input', mode: 'cls', tag: '穴埋め(入力)', wid: it.wid, key: it.key, prompt,
@@ -85,12 +91,18 @@ function cloze(it, mc) {
     accept: [ans, ...(ans === it.w.word.toLowerCase() ? it.w.alt || [] : [])], placeholder: '空欄に入る語', hints: [], explain: exp, after: s.text, typed: true,
   };
 }
+function clozeVoice(it) {
+  const ss = sentsOf(it); if (!ss.length) return speakQ(it);
+  const s = pick(ss), ti = s.target.tokenIndex, ans = surf(s);
+  const txt = s.tokens.map((t, i) => i === ti ? '<span class="blank">＿＿＿＿＿</span>' : esc(t.t)).join(' ').replace(/\s+([.,;:?!])/g, '$1');
+  return { type: 'speak', mode: 'clv', tag: '穴埋め(音声)', wid: it.wid, key: it.key, kind: 'word', model: false, target: ans, prompt: `<div class="qlabel">空欄に入る語を声に出して答えよう</div><p class="qsent">${txt}</p><p class="qja">${esc(s.ja)}</p>`, explain: explain(it, s) };
+}
 function listenWord(it) {
-  const r = mean(it);
+  const r = maskMean(it);
   return {
     type: 'choice', mode: 'listen', tag: '聞き取り', wid: it.wid, key: it.key, hide: true,
     prompt: `<div class="qlabel">音声を聞いて、意味を選ぼう</div>`, speak: it.w.word, replay: it.w.word, slow: true,
-    opts: shuffle([r, ...distract(it)]), ans: r, explain: explain(it),
+    opts: shuffle([r, ...distractItems(it).map(maskMean)]), ans: r, explain: explain(it),
   };
 }
 function dictation(it) {
@@ -99,7 +111,7 @@ function dictation(it) {
     type: 'input', mode: 'dict', tag: 'ディクテーション', wid: it.wid, key: it.key, hide: true,
     prompt: `<div class="qlabel">音声を聞いて、つづりを入力しよう</div><div class="qsub">${posTag(it.sn.pos)}</div>`,
     speak: w, replay: w, slow: true, accept: [w, ...(it.w.alt || [])], placeholder: '聞こえた英単語',
-    hints: [{ label: 'ヒント(文字数)', html: `<span class="mono">${esc(pattern(w))}</span>` }, { label: '意味を見る', html: `<span>${esc(mean(it))}</span>` }], explain: explain(it), typed: true,
+    hints: [{ label: 'ヒント(文字数)', html: `<span class="mono">${esc(pattern(w))}</span>` }, { label: '意味を見る', html: `<span>${esc(maskMean(it))}</span>` }], explain: explain(it), typed: true,
   };
 }
 function listenSent(s) {
@@ -166,19 +178,16 @@ function derQ(it) {
   };
 }
 function gramQ(s) {
-  const T = s.tokens, R = a => a[Math.random() * a.length | 0], qs = [];
-  const ix = T.map((t, i) => i).filter(i => T[i].pos !== 'punct' && !T[i].skip), X = ['punct', 'rel', 'interj'];
-  const po = (c, ex = []) => shuffle([c, ...shuffle(Object.keys(M.pos).filter(k => ![...X, c, ...ex].includes(k))).slice(0, 3)]).map(L);
+  // 仕様: 文法テストは「節・句のはたらき(名詞・副詞・形容詞)」の問題だけを出す
+  const T = s.tokens, tail = `<div class="exs">${sentHTML(s, false)}</div>`, cs = s.chunks.filter(c => !c.skip);
   const base = { type: 'choice', mode: 'gram', tag: '文法', wid: s.target.wordId, key: null };
-  const tail = `<div class="exs">${sentHTML(s, false)}</div>`;
-  let i = R(ix);
-  qs.push({ ...base, prompt: `<div class="qlabel">ハイライトした語の品詞は?</div><p class="qsent">${hl(s, i, i)}</p>`, ans: L(T[i].pos), opts: po(T[i].pos), explain: `<p>「${esc(T[i].t)}」は${esc(L(T[i].pos))}</p>${tail}`, kind: 'pos' });
-  const cs = s.chunks.filter(c => !c.skip);
-  if (cs.length) { const c = R(cs), n = { N: '名詞', Madv: '副詞', Madj: '形容詞' }; qs.push({ ...base, prompt: `<div class="qlabel">ハイライトした節・句のはたらきは?</div><p class="qsent">${hl(s, c.from, c.to)}</p>`, ans: n[c.type], opts: shuffle(['名詞', '副詞', '形容詞']), explain: `<p>${esc(c.label)}</p>${tail}`, kind: 'chunk' }); }
-  const tc = ix.filter(j => T[j].pos === 'v' && T[j].tense);
-  if (tc.length) { i = R(tc); const a = T[i].tense === 'past' ? '過去形' : '現在形'; qs.push({ ...base, prompt: `<div class="qlabel">ハイライトした動詞の時制は?</div><p class="qsent">${hl(s, i, i)}</p>`, ans: a, opts: shuffle(['現在形', '過去形']), explain: `<p>「${esc(T[i].t)}」は${a}</p>${tail}`, kind: 'tense' }); }
-  const ch = qs.filter(q => q.kind === 'chunk');
-  return ch.length && Math.random() < .65 ? ch[0] : R(qs);
+  if (cs.length) {
+    const c = pick(cs), n = { N: '名詞', Madv: '副詞', Madj: '形容詞' };
+    return { ...base, prompt: `<div class="qlabel">ハイライトした節・句のはたらきは?</div><p class="qsent">${hl(s, c.from, c.to)}</p>`, ans: n[c.type], opts: shuffle(['名詞', '副詞', '形容詞']), explain: `<p>${esc(c.label)}</p>${tail}` };
+  }
+  const i = pick(T.map((t, k) => k).filter(k => T[k].pos !== 'punct' && !T[k].skip)), X = ['punct', 'rel', 'interj'];
+  const opts = shuffle([T[i].pos, ...shuffle(Object.keys(M.pos).filter(k => ![...X, T[i].pos].includes(k))).slice(0, 3)]).map(L);
+  return { ...base, prompt: `<div class="qlabel">ハイライトした語の品詞は?</div><p class="qsent">${hl(s, i, i)}</p>`, ans: L(T[i].pos), opts, explain: `<p>「${esc(T[i].t)}」は${esc(L(T[i].pos))}</p>${tail}` };
 }
 function orderQ(s) {
   const a = chips(s);
@@ -210,7 +219,7 @@ function flashFace(it, side) {
 }
 function detailHTML(w) {
   const f = w.forms || {}, hv = w.senses.some(n => n.pos === 'v'), hn = w.senses.some(n => n.pos === 'n'), out = [];
-  out.push(`<section class="dsec"><h4>意味・例文</h4>${w.senses.map(sn => `<div class="sense"><div class="sense-h">${posTag(sn.pos)} <b>${esc(sn.meaning.join('、'))}</b></div>${sn.note ? `<div class="note">${esc(sn.note)}</div>` : ''}${sn.collocations && sn.collocations.length ? `<ul class="colls">${sn.collocations.map(c => `<li>${esc(c)}</li>`).join('')}</ul>` : ''}${sn.sentences.map(id => S[id] ? sentHTML(S[id], true) : '').join('')}</div>`).join('')}</section>`);
+  out.push(`<section class="dsec"><h4>意味・例文</h4>${w.senses.map(sn => `<div class="sense"><div class="sense-h">${posTag(sn.pos)} <b>${esc(sn.meaning.join('、'))}</b></div>${sn.note ? `<div class="note">${esc(sn.note)}</div>` : ''}${sn.collocations && sn.collocations.length ? `<ul class="colls">${sn.collocations.map(c => `<li>${esc(c)}</li>`).join('')}</ul>` : ''}${sn.sentences.length ? `<details class="exd"><summary>例文を見る(${sn.sentences.length})</summary>${sn.sentences.map(id => S[id] ? sentHTML(S[id], true) : '').join('')}</details>` : ''}</div>`).join('')}</section>`);
   const kv = [];
   if (hv) { kv.push(['原形', w.word], ['3単現', f['3sg']], ['過去', f.past], ['過去分詞', f.pp + (f.pp2 ? ' / ' + f.pp2 : '')], ['-ing', f.ing]); }
   if (hn && f.plural) kv.push(['複数形', f.plural]);
@@ -237,6 +246,9 @@ function etyScreen(el, { acts, rerender }) {
   acts({ q: draw }); draw();
 }
 
+function sentRows() {
+  return Object.values(S).sort((a, b) => { const wa = byId.get(a.target.wordId), wb = byId.get(b.target.wordId); return ((wa && wa.no) || 1e9) - ((wb && wb.no) || 1e9) || a.id.localeCompare(b.id); }).map(s => { const w = byId.get(s.target.wordId); return { k: (s.text + ' ' + s.ja + ' ' + (w ? w.word : '')).toLowerCase(), html: `<div class="ex-t">${hl(s, s.target.tokenIndex, s.target.tokenIndex)} ${spk(s.text)}</div><div class="ex-j">${esc(s.ja)}</div>${w ? `<a class="wl s" href="#/word/${w.id}">${esc(w.word)}</a>` : ''}` }; });
+}
 export default {
   id: 'eng', name: '英単語', icon: '🇬🇧', lang: 'en-US', hue: 'blue', color: '#4a63f5',
   async load() {
@@ -275,6 +287,7 @@ export default {
     { id: 'listen', label: '聞き取り(意味)', icon: 'ear', cat: 'audio', desc: '音声を聞いて意味を選ぶ', srs: true },
     { id: 'dict', label: 'ディクテーション', icon: 'ear', cat: 'audio', desc: '音声を聞いてつづりを入力', srs: true },
     { id: 'lsent', label: '例文リスニング', icon: 'speaker', cat: 'audio', desc: '英文を聞いて日本語を選ぶ', build: (its, n) => buildSent(its, n, 'lsent', () => true) },
+    { id: 'clv', label: '例文穴埋め(音声)', icon: 'mic', cat: 'audio', desc: '選択肢なし。空欄の語を声で答える', srs: true, need: it => it.sn.sentences.length > 0 },
     { id: 'speak', label: '発音チェック', icon: 'mic', cat: 'audio', desc: '発音して認識できるか確認', srs: false },
     { id: 'read', label: '音読チェック', icon: 'mic', cat: 'audio', desc: '例文を音読して判定', build: (its, n) => buildSent(its, n, 'read', () => true) },
     { id: 'gram', label: '文法テスト', icon: 'book', cat: 'skill', desc: '品詞・句のはたらき・時制', build: (its, n) => buildSent(its, n, 'gram', s => s.chunks.some(c => !c.skip)) },
@@ -295,13 +308,15 @@ export default {
       case 'choice': return choice(it); case 'choiceEJ': return choiceEJ(it); case 'choiceJE': return choiceJE(it);
       case 'spell': return spell(it); case 'clc': return cloze(it, true); case 'cls': return cloze(it, false);
       case 'listen': return listenWord(it); case 'dict': return dictation(it); case 'syn': return synQ(it);
-      case 'forms': return formsQ(it); case 'der': return derQ(it); case 'speak': return speakQ(it); case 'flash': return flashQ(it);
+      case 'forms': return formsQ(it); case 'der': return derQ(it); case 'speak': return speakQ(it); case 'clv': return clozeVoice(it); case 'flash': return flashQ(it);
     }
     return choice(it);
   },
   explain, introHTML, flashFace, detailHTML,
-  introFor: it => it.w,
-  extras: [{ id: 'ety', label: '語源', icon: 'tree', desc: '接頭辞・語根・接尾辞', render: etyScreen }],
+  extras: [
+    { id: 'ety', label: '語源', icon: 'tree', desc: '接頭辞・語根・接尾辞', render: etyScreen },
+    { id: 'sents', label: '例文一覧', icon: 'list', desc: '登録済みの英文と和訳', render: (el, h) => sentenceList(el, { ...h, rows: sentRows() }) },
+  ],
 };
 function buildSent(its, n, mode, ok) {
   const seen = new Set(), pool = [];

@@ -8,7 +8,7 @@ import { LV, accuracy } from '../srs.js';
 import { srsMap } from '../store.js';
 
 let range = 14;
-const MODE_NAMES = { choice: '意味テスト', spell: 'スペル', clc: '穴埋め(選択)', cls: '穴埋め(入力)', listen: '聞き取り', dict: 'ディクテーション', lsent: '例文リスニング', speak: '発音', read: '音読', gram: '文法', ord: '語順', syn: '類義語・反意語', forms: '活用・複数形', der: '派生語', flash: 'カード', gi: '古今異義', conj: '活用の種類', form: '活用形', kei: '敬語', recall: '古語入力' };
+const MODE_NAMES = { choice: '意味テスト', spell: 'スペル', clc: '穴埋め(選択)', cls: '穴埋め(入力)', listen: '聞き取り', dict: 'ディクテーション', lsent: '例文リスニング', speak: '発音', clv: '穴埋め(音声)', read: '音読', gram: '文法', ord: '語順', syn: '類義語・反意語', forms: '活用・複数形', der: '派生語', flash: 'カード', gi: '古今異義', conj: '活用の種類', form: '活用形', kei: '敬語', recall: '古語入力' };
 
 function barChart(h, vals, { color = 'var(--ac)', color2 = 'var(--ok)', labelEvery = 1 } = {}) {
   const W = 320, H = 130, pad = 18, bw = W / h.length, max = Math.max(5, ...h.map(x => x.q));

@@ -28,7 +28,7 @@ export function mount({ d, decks, view, setTop, host }) {
       <div class="srow"><span>意味テストの方向</span>${seg('dir', [['ej', d.id === 'eng' ? '英→日' : '古→現'], ['je', d.id === 'eng' ? '日→英' : '現→古'], ['mix', 'ミックス']])}</div>
       <div class="srow"><span>カード学習の表面</span>${seg('flashSide', [['front', d.id === 'eng' ? '英語から' : '古語から'], ['back', '意味から']])}</div>
       ${tog('typing', '入力問題を出す', 'スペル・ディクテーションなど(スマホでは入力が大変なときはオフ)')}
-      ${tog('listening', '聞き取り問題を出す')}
+      ${d.tts === false ? '' : tog('listening', '聞き取り問題を出す')}
       ${tog('retry', '間違えた問題をもう一度出す')}
       ${tog('hints', 'ヒントボタンを表示')}
       ${tog('confirm', '選択式は「タップ→決定」で答える', 'オフ: タップした時点で解答')}

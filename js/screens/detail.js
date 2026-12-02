@@ -17,7 +17,7 @@ export function mount({ d, view, setTop, go, id, host }) {
     view.innerHTML = `
     <section class="dhead card pad">
       <div class="dtop"><div class="grow"><div class="dword">${esc(d.title(w))}</div><div class="dsub">${esc(d.sub(w))}</div></div>
-        <div class="dbtns"><button class="icon-btn round" data-act="d-play" aria-label="発音">${icon('speaker', 22)}</button><button class="icon-btn round" data-act="d-slow" aria-label="ゆっくり発音">${icon('slow', 22)}</button><button class="icon-btn round fav-b${F.has(wid) ? ' on' : ''}" data-act="d-fav" aria-label="お気に入り">${icon('star', 22, F.has(wid) ? 'fill' : '')}</button></div></div>
+        <div class="dbtns">${d.tts === false ? '' : `<button class="icon-btn round" data-act="d-play" aria-label="発音">${icon('speaker', 22)}</button><button class="icon-btn round" data-act="d-slow" aria-label="ゆっくり発音">${icon('slow', 22)}</button>`}<button class="icon-btn round fav-b${F.has(wid) ? ' on' : ''}" data-act="d-fav" aria-label="お気に入り">${icon('star', 22, F.has(wid) ? 'fill' : '')}</button></div></div>
       <div class="chips"><span class="chip lvc" style="--c:${LV[lv].color}">${LV[lv].name}</span>${d.numberOf(w) ? `<span class="chip">No.${d.numberOf(w)}</span>` : ''}${d.sectionTitle(d.sectionOf(w)) ? `<span class="chip">${esc(d.sectionTitle(d.sectionOf(w)))}</span>` : ''}${I.has(wid) ? '<span class="chip">除外中</span>' : ''}</div>
     </section>
     ${d.detailHTML(w)}
