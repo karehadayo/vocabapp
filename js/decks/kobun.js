@@ -108,8 +108,8 @@ function imgScreen(el, { acts }) {
 export default {
   id: 'kobun', name: '古文単語', icon: '📜', lang: 'ja-JP', tts: false, hue: 'violet', color: '#7a5af8',
   async load() {
-    const [ws, g] = await Promise.all([fetchJSON('kobun/data/words.json'), fetchJSON('kobun/data/grammar.json').catch(() => ({ sections: [] }))]);
-    words = Array.isArray(ws) ? ws : (ws.words || []); GR = Array.isArray(g) ? g : (g.sections || []);
+    const [ws, g] = await Promise.all(['words', 'grammar'].map(n => fetchJSON(`kobun/data/${n}.json`)));
+    words = ws; GR = g.sections;
     const tb = k => { const s = GR.find(x => x.h.includes(k)); return s && s.tb && s.tb[0]; };
     const a = tb('助動詞の一覧'), kk = tb('係り結び');
     AUX = a ? a.r.map(([n, m, c]) => ({ n, m, c })) : []; KAK = kk ? kk.r.map(([n, f, m]) => ({ n, f, m })) : []; items = []; byId = new Map();
