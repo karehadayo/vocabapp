@@ -1,11 +1,10 @@
-// Firebase の設定(README の「ログイン機能のセットアップ」を参照)
-// Firebase コンソール → プロジェクトの設定 → マイアプリ(Web)の firebaseConfig をそのまま貼り付けてください。
-// 空のままなら、ログイン機能は無効(端末保存のみ)で動作します。
-export const firebaseConfig = {
-  apiKey: '',
-  authDomain: '',
-  projectId: '',
-  storageBucket: '',
-  messagingSenderId: '',
-  appId: '',
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
+const firebaseConfig = {
+  apiKey: "AIzaSyAm_ZRpDR_JA3hIKRxEaDdYrZa2uzX20Hw",
+  authDomain: "login-vocab-app.firebaseapp.com",
+  projectId: "login-vocab-app",
+  storageBucket: "login-vocab-app.firebasestorage.app",
+  messagingSenderId: "421044196173",
+  appId: "1:421044196173:web:2cc0dee9e866490f861d04",
+  measurementId: "G-3266ZZF0D1"
 };
