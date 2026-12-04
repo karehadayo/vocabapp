@@ -1,5 +1,5 @@
 // 単語アプリ Service Worker: オフライン対応。ネットワーク優先(短いタイムアウト) + キャッシュ代替。
-const VERSION = '2026.12.04-3';
+const VERSION = '2026.12.04-4';
 const CACHE = 'vh-' + VERSION;
 const SHELL = [
   './', 'index.html', 'manifest.json', 'css/app.css',
@@ -11,6 +11,7 @@ const SHELL = [
   'icons/favicon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png',
 ];
 self.addEventListener('install', e => {
+  self.skipWaiting();   // 新しいバージョンをすぐ有効にする
   e.waitUntil(caches.open(CACHE).then(c => Promise.all(SHELL.map(u => c.add(new Request(u, { cache: 'reload' })).catch(() => { })))));
 });
 self.addEventListener('activate', e => {

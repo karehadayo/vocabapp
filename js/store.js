@@ -1,5 +1,5 @@
 // 保存層: localStorage を名前空間つきで扱い、旧バージョンのデータを移行する
-export const VERSION = '2.1.0';
+export const VERSION = '2.1.3';
 const NS = 'vh2:';
 const cache = new Map(), bus = {};
 export const on = (e, f) => (bus[e] ||= []).push(f);
