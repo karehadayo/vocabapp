@@ -16,7 +16,7 @@ const ACC = [['blue', '#4a63f5'], ['violet', '#7a5af8'], ['teal', '#0f9d8a'], ['
 const fmtT = t => t ? new Date(t).toLocaleString('ja-JP', { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' }) : 'まだ';
 function accountHTML() {
   const c = cloud.state(), dev = `<div class="muted s">学習記録は、ログインしていなくてもこの端末に自動で保存されます(通信できなくても使えます)。</div>`;
-  if (!c.enabled) return `<h3 class="h3">アカウント</h3><div class="card pad sgroup">${dev}<div class="muted s">ログイン・端末間の同期は、まだ設定されていません(READMEの「ログイン機能のセットアップ」を参照)。</div></div>`;
+  if (!c.enabled) return `<h3 class="h3">アカウント</h3><div class="card pad sgroup">${dev}<div class="muted s">${c.configError ? `<span style="color:var(--ng)">${esc(c.configError)}</span>` : 'ログイン・端末間の同期は、まだ設定されていません(READMEの「ログイン機能のセットアップ」を参照)。'}</div></div>`;
   if (c.status === 'loading') return `<h3 class="h3">アカウント</h3><div class="card pad sgroup"><div class="muted s">接続中…</div>${dev}</div>`;
   if (c.status === 'offline') return `<h3 class="h3">アカウント</h3><div class="card pad sgroup"><div class="muted s">オフラインのためログイン機能を読み込めませんでした。通信できるようになると利用できます。</div>${dev}</div>`;
   if (!c.user) return `<h3 class="h3">アカウント</h3><div class="card pad sgroup">
@@ -102,7 +102,7 @@ export function mount({ d, decks, view, setTop, host }) {
     'test-voice': () => speak('The quick brown fox jumps over the lazy dog.'),
     'ac-login': () => authSheet('login'),
     'ac-signup': () => authSheet('signup'),
-    'ac-google': async () => { try { if (await cloud.google(cloud.state().remember)) toast('ログイン中…'); } catch (e) { toast(e.message, { kind: 'ng', ms: 4500 }); } },
+    'ac-google': async () => { try { if (await cloud.google(cloud.state().remember)) toast('ログインしました', { kind: 'ok' }); } catch (e) { toast(e.message, { kind: 'ng', ms: 4500 }); } },
     'ac-sync': () => cloud.syncNow({ manual: true }),
     'ac-logout': async () => { if (!await confirmDlg('ログアウト', 'この端末の学習記録はそのまま残ります。', 'ログアウト')) return; try { await cloud.logout(); toast('ログアウトしました'); } catch (e) { toast(e.message, { kind: 'ng' }); } },
     'ac-more': () => sheet(`<div class="sgroup">
