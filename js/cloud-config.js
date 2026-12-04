@@ -1,5 +1,5 @@
 // For Firebase JS SDK v7.20.0 and later, measurementId is optional
-const firebaseConfig = {
+export const firebaseConfig = {
   apiKey: "AIzaSyAm_ZRpDR_JA3hIKRxEaDdYrZa2uzX20Hw",
   authDomain: "login-vocab-app.firebaseapp.com",
   projectId: "login-vocab-app",
