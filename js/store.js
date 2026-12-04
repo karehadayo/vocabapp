@@ -1,5 +1,5 @@
 // 保存層: localStorage を名前空間つきで扱い、旧バージョンのデータを移行する
-export const VERSION = '2.0.0';
+export const VERSION = '2.1.0';
 const NS = 'vh2:';
 const cache = new Map(), bus = {};
 export const on = (e, f) => (bus[e] ||= []).push(f);
@@ -14,7 +14,7 @@ export function load(k, def) {
 }
 export function save(k, v) {
   cache.set(k, v);
-  try { localStorage.setItem(NS + k, JSON.stringify(v)); return true; }
+  try { localStorage.setItem(NS + k, JSON.stringify(v)); emit('saved', k); return true; }
   catch (e) { if (Date.now() - lastErr > 5000) { lastErr = Date.now(); emit('storage-error', e); } return false; }
 }
 export function allKeys() { const r = []; try { for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k && k.startsWith(NS)) r.push(k.slice(NS.length)); } } catch (e) { /* 無視 */ } return r; }
@@ -97,9 +97,9 @@ export function exportAll() {
 const mergeRec = (a, b) => !a ? b : !b ? a : ((b.ls || 0) > (a.ls || 0) || ((b.ls || 0) === (a.ls || 0) && (b.t || 0) > (a.t || 0)) ? b : a);
 export function snapshot() { try { localStorage.setItem(NS + 'snap', JSON.stringify(exportAll())); } catch (e) { /* 容量不足なら諦める */ } }
 export function hasSnapshot() { return rawGet('snap') !== null; }
-export function importAll(obj, mode = 'merge') {
+export function importAll(obj, mode = 'merge', o = {}) {
   if (!obj || obj.app !== 'vocab-hub' || !obj.keys) throw new Error('このアプリのバックアップではありません');
-  snapshot();
+  if (!o.noSnap) snapshot();
   const K = obj.keys;
   for (const k in K) {
     const v = K[k]; if (v === null || v === undefined) continue;
@@ -121,5 +121,7 @@ export function importAll(obj, mode = 'merge') {
 }
 export function restoreSnapshot() { const s = parse(rawGet('snap')); if (!s) throw new Error('戻せるデータがありません'); const keep = rawGet('snap'); for (const k of allKeys()) if (k !== 'snap') { try { localStorage.removeItem(NS + k); } catch (e) { /* 無視 */ } } cache.clear(); sets.clear(); for (const k in s.keys) if (s.keys[k] !== null) save(k, s.keys[k]); try { localStorage.setItem(NS + 'snap', keep); } catch (e) { /* 無視 */ } Object.assign(cfg, DEF, load('cfg', {})); }
 export function resetDeck(d) { snapshot(); for (const k of allKeys()) if (k.startsWith(d + ':') && !/:(fav|note|sel|ign)$/.test(k) && !/:scope$/.test(k)) { try { localStorage.removeItem(NS + k); } catch (e) { /* 無視 */ } cache.delete(k); } }
+// 学習記録だけを消す(設定・退避データは残す)
+export function clearProgress() { for (const k of allKeys()) if (k !== 'snap' && k !== 'cfg' && k !== 'migrated') { try { localStorage.removeItem(NS + k); } catch (e) { /* 無視 */ } } cache.clear(); sets.clear(); Object.assign(cfg, DEF, load('cfg', {})); }
 export function resetAll() { snapshot(); for (const k of allKeys()) if (k !== 'snap') { try { localStorage.removeItem(NS + k); } catch (e) { /* 無視 */ } } cache.clear(); sets.clear(); Object.assign(cfg, DEF); }
 export function storageInfo() { let n = 0; try { for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); n += (k.length + (localStorage.getItem(k) || '').length) * 2; } } catch (e) { /* 無視 */ } return n; }

@@ -10,6 +10,7 @@ js/main.js                             ルーティング・セッション起�
 js/session.js                          出題エンジン(問題表示・解答・フィードバック・結果)
 js/srs.js  stats.js  lib.js            間隔反復・学習記録/実績・出題範囲とキュー作成
 js/store.js                            保存(localStorage)・旧データ移行・バックアップ
+js/cloud.js  cloud-config.js           アカウント(ID/パスワード・Google)とクラウド同期(Firebase)
 js/audio.js  ui.js  util.js            読み上げ/効果音/音声認識・UI部品・共通関数
 js/decks/eng.js  kobun.js              デッキごとの出題生成・表示(新しい教材はここに追加)
 js/screens/*.js                        各画面(ホーム/学習/単語/詳細/記録/設定 ほか)
@@ -41,3 +42,21 @@ python -m http.server 8000      # → http://localhost:8000/
 
 ## 保存データ
 localStorage の `vh2:*` キー(設定 `cfg`、進捗 `eng:p` / `kobun:p`、`act`(日別記録) など)。旧版(`vocab-*` / `kobun-*`)の記録は初回起動時に自動で引き継がれます(旧キーは残ります)。
+
+## ログイン機能のセットアップ(Firebase・無料枠でOK)
+設定しないままでも、今までどおり端末保存だけで動きます。ログイン/同期を使うには一度だけ次を行います。
+
+1. https://console.firebase.google.com でプロジェクトを作成
+2. 「Authentication」→「始める」→ ログイン方法で **メール/パスワード** と **Google** を有効化(IDログインはメール/パスワードを内部で利用します)
+3. 「Authentication」→「設定」→ **承認済みドメイン** に公開先(例: `ユーザー名.github.io`)を追加
+4. 「Firestore Database」→ データベースを作成 →「ルール」に `firebase/firestore.rules` の内容を貼り付けて公開
+5. 「プロジェクトの設定」→「マイアプリ」→ Webアプリを追加 → 表示された `firebaseConfig` を `js/cloud-config.js` に貼り付け
+6. `sw.js` の `VERSION` を変えて公開
+
+### 仕組み
+- 学習記録はまず端末(localStorage)に保存。ログイン中は「クラウドの記録を取得 → 統合 → 送信」で同期します(復習日時が新しい方を採用)。
+- オフライン中の変更は端末に残り、通信できると自動で送られます。ログアウトしても端末の記録は消えません。
+- 設定(テーマ・音声など)は端末ごとのため同期しません。
+- 別アカウントで同じ端末にログインすると、端末の記録を「統合する/使わない」から選べます。
+- IDログインはメールを使わないため、パスワードを忘れると復旧できません(Googleログインなら復旧可能)。
+- 保存先は Firestore の `users/{uid}`(本人だけ読み書き可)。

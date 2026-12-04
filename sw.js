@@ -1,9 +1,9 @@
 // 単語アプリ Service Worker: オフライン対応。ネットワーク優先(短いタイムアウト) + キャッシュ代替。
-const VERSION = '2026.12.03-2';
+const VERSION = '2026.12.04-1';
 const CACHE = 'vh-' + VERSION;
 const SHELL = [
   './', 'index.html', 'manifest.json', 'css/app.css',
-  'js/main.js', 'js/util.js', 'js/store.js', 'js/srs.js', 'js/stats.js', 'js/audio.js', 'js/ui.js', 'js/lib.js', 'js/session.js',
+  'js/main.js', 'js/util.js', 'js/store.js', 'js/srs.js', 'js/stats.js', 'js/audio.js', 'js/ui.js', 'js/lib.js', 'js/session.js', 'js/cloud.js', 'js/cloud-config.js',
   'js/decks/eng.js', 'js/decks/kobun.js',
   'js/screens/home.js', 'js/screens/study.js', 'js/screens/words.js', 'js/screens/detail.js', 'js/screens/stats.js', 'js/screens/settings.js', 'js/screens/scope.js', 'js/screens/notebook.js', 'js/screens/grammar.js',
   'eng/data/meta.json', 'eng/data/words.json', 'eng/data/sentences.json', 'eng/data/etymology.json', 'eng/data/grammar.json',

@@ -4,6 +4,7 @@ import * as store from './store.js';
 import * as stats from './stats.js';
 import * as lib from './lib.js';
 import * as session from './session.js';
+import * as cloud from './cloud.js';
 import { speak, stopSpeak } from './audio.js';
 import { icon, acts, gact, bindDelegation, toast, confirmDlg } from './ui.js';
 import eng from './decks/eng.js';
@@ -186,6 +187,7 @@ async function boot() {
   navEl.hidden = false; topEl.hidden = false;
   if (!location.hash) history.replaceState(null, '', '#/home');
   route();
+  cloud.init({ onPulled: () => route(), busy: () => session.active() });
   registerSW();
 }
 function registerSW() {

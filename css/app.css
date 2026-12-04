@@ -313,3 +313,6 @@ button{-webkit-touch-callout:none}
 .cnt-row{margin:2px 2px 6px}
 .exd{margin:8px 0}.exd summary{cursor:pointer;color:var(--ac);font-weight:700;font-size:.88rem;padding:6px 0;list-style:none}.exd summary::-webkit-details-marker{display:none}.exd summary::before{content:'▸ '}.exd[open] summary::before{content:'▾ '}
 .sentrow{padding:12px 14px;border-bottom:1px solid var(--bd)}.sentrow:last-child{border-bottom:0}.sentrow .ex-t{font-size:.98rem}
+
+.acct-in{width:100%;border:1px solid var(--bd2);background:var(--surface);border-radius:14px;padding:12px;font-size:1rem;margin-bottom:10px}.acct-in:focus{outline:none;border-color:var(--ac);box-shadow:0 0 0 3px var(--acs)}
+.acct-err{color:var(--ng);font-size:.85rem;min-height:1.2em;margin:-2px 0 8px}.acct-who{display:flex;align-items:center;gap:10px;font-weight:700}.acct-who .dot{width:10px;height:10px;border-radius:50%;background:var(--ok);flex:none}.acct-who .dot.off{background:var(--mut)}
