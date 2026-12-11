@@ -62264,5 +62264,5477 @@
         "label": "前置詞句、offers を修飾"
       }
     ]
+  },
+  {
+    "id": "s1194",
+    "text": "She is a young writer with bright prospects.",
+    "ja": "彼女は前途有望な若い作家だ。",
+    "target": {
+      "wordId": "w0550",
+      "senseIndex": 0,
+      "tokenIndex": 7
+    },
+    "tokens": [
+      {
+        "t": "She",
+        "pos": "pron"
+      },
+      {
+        "t": "is",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "a",
+        "pos": "art"
+      },
+      {
+        "t": "young",
+        "pos": "adj"
+      },
+      {
+        "t": "writer",
+        "pos": "n"
+      },
+      {
+        "t": "with",
+        "pos": "prep"
+      },
+      {
+        "t": "bright",
+        "pos": "adj"
+      },
+      {
+        "t": "prospects",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 5,
+        "to": 7,
+        "type": "Madj",
+        "label": "前置詞句、writer を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1195",
+    "text": "The prospects for economic recovery are poor.",
+    "ja": "景気回復の見通しは暗い。",
+    "target": {
+      "wordId": "w0550",
+      "senseIndex": 0,
+      "tokenIndex": 1
+    },
+    "tokens": [
+      {
+        "t": "The",
+        "pos": "art"
+      },
+      {
+        "t": "prospects",
+        "pos": "n"
+      },
+      {
+        "t": "for",
+        "pos": "prep"
+      },
+      {
+        "t": "economic",
+        "pos": "adj"
+      },
+      {
+        "t": "recovery",
+        "pos": "n"
+      },
+      {
+        "t": "are",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "poor",
+        "pos": "adj"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 2,
+        "to": 4,
+        "type": "Madj",
+        "label": "前置詞句、prospects を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1196",
+    "text": "Lack of money is the biggest obstacle to our plan.",
+    "ja": "資金不足が私たちの計画の最大の障害だ。",
+    "target": {
+      "wordId": "w0551",
+      "senseIndex": 0,
+      "tokenIndex": 6
+    },
+    "tokens": [
+      {
+        "t": "Lack",
+        "pos": "n"
+      },
+      {
+        "t": "of",
+        "pos": "prep"
+      },
+      {
+        "t": "money",
+        "pos": "n"
+      },
+      {
+        "t": "is",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "the",
+        "pos": "art"
+      },
+      {
+        "t": "biggest",
+        "pos": "adj"
+      },
+      {
+        "t": "obstacle",
+        "pos": "n"
+      },
+      {
+        "t": "to",
+        "pos": "prep"
+      },
+      {
+        "t": "our",
+        "pos": "pron",
+        "skip": true
+      },
+      {
+        "t": "plan",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 1,
+        "to": 2,
+        "type": "Madj",
+        "label": "前置詞句、Lack を修飾"
+      },
+      {
+        "from": 7,
+        "to": 9,
+        "type": "Madj",
+        "label": "前置詞句、obstacle を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1197",
+    "text": "The team overcame many obstacles to win the title.",
+    "ja": "チームは数々の障害を乗り越えて優勝した。",
+    "target": {
+      "wordId": "w0551",
+      "senseIndex": 0,
+      "tokenIndex": 4
+    },
+    "tokens": [
+      {
+        "t": "The",
+        "pos": "art"
+      },
+      {
+        "t": "team",
+        "pos": "n"
+      },
+      {
+        "t": "overcame",
+        "pos": "v",
+        "tense": "past"
+      },
+      {
+        "t": "many",
+        "pos": "adj",
+        "skip": true
+      },
+      {
+        "t": "obstacles",
+        "pos": "n"
+      },
+      {
+        "t": "to",
+        "pos": "to"
+      },
+      {
+        "t": "win",
+        "pos": "v",
+        "form": "base"
+      },
+      {
+        "t": "the",
+        "pos": "art"
+      },
+      {
+        "t": "title",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 5,
+        "to": 8,
+        "type": "Madv",
+        "label": "不定詞句(目的)、overcame を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1198",
+    "text": "She studies Gothic architecture at university.",
+    "ja": "彼女は大学でゴシック建築を研究している。",
+    "target": {
+      "wordId": "w0552",
+      "senseIndex": 0,
+      "tokenIndex": 3
+    },
+    "tokens": [
+      {
+        "t": "She",
+        "pos": "pron"
+      },
+      {
+        "t": "studies",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "Gothic",
+        "pos": "adj"
+      },
+      {
+        "t": "architecture",
+        "pos": "n"
+      },
+      {
+        "t": "at",
+        "pos": "prep"
+      },
+      {
+        "t": "university",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 4,
+        "to": 5,
+        "type": "Madv",
+        "label": "前置詞句(場所)、studies を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1199",
+    "text": "The architecture of the old castle is impressive.",
+    "ja": "その古い城の建築様式は印象的だ。",
+    "target": {
+      "wordId": "w0552",
+      "senseIndex": 0,
+      "tokenIndex": 1
+    },
+    "tokens": [
+      {
+        "t": "The",
+        "pos": "art"
+      },
+      {
+        "t": "architecture",
+        "pos": "n"
+      },
+      {
+        "t": "of",
+        "pos": "prep"
+      },
+      {
+        "t": "the",
+        "pos": "art"
+      },
+      {
+        "t": "old",
+        "pos": "adj"
+      },
+      {
+        "t": "castle",
+        "pos": "n"
+      },
+      {
+        "t": "is",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "impressive",
+        "pos": "adj"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 2,
+        "to": 5,
+        "type": "Madj",
+        "label": "前置詞句、architecture を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1200",
+    "text": "The stem of this rose is covered with thorns.",
+    "ja": "このバラの茎はとげで覆われている。",
+    "target": {
+      "wordId": "w0553",
+      "senseIndex": 0,
+      "tokenIndex": 1
+    },
+    "tokens": [
+      {
+        "t": "The",
+        "pos": "art"
+      },
+      {
+        "t": "stem",
+        "pos": "n"
+      },
+      {
+        "t": "of",
+        "pos": "prep"
+      },
+      {
+        "t": "this",
+        "pos": "adj",
+        "skip": true
+      },
+      {
+        "t": "rose",
+        "pos": "n"
+      },
+      {
+        "t": "is",
+        "pos": "aux",
+        "tense": "present"
+      },
+      {
+        "t": "covered",
+        "pos": "v",
+        "form": "pp"
+      },
+      {
+        "t": "with",
+        "pos": "prep"
+      },
+      {
+        "t": "thorns",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 2,
+        "to": 4,
+        "type": "Madj",
+        "label": "前置詞句、stem を修飾"
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "type": "Madv",
+        "label": "前置詞句、covered を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1201",
+    "text": "Scientists are studying stem cells to treat diseases.",
+    "ja": "科学者たちは病気を治療するために幹細胞を研究している。",
+    "target": {
+      "wordId": "w0553",
+      "senseIndex": 0,
+      "tokenIndex": 3
+    },
+    "tokens": [
+      {
+        "t": "Scientists",
+        "pos": "n"
+      },
+      {
+        "t": "are",
+        "pos": "aux",
+        "tense": "present"
+      },
+      {
+        "t": "studying",
+        "pos": "v",
+        "form": "ing"
+      },
+      {
+        "t": "stem",
+        "pos": "n"
+      },
+      {
+        "t": "cells",
+        "pos": "n"
+      },
+      {
+        "t": "to",
+        "pos": "to"
+      },
+      {
+        "t": "treat",
+        "pos": "v",
+        "form": "base"
+      },
+      {
+        "t": "diseases",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 5,
+        "to": 7,
+        "type": "Madv",
+        "label": "不定詞句(目的)、studying を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1202",
+    "text": "Many of her problems stem from a lack of confidence.",
+    "ja": "彼女の問題の多くは自信のなさに由来する。",
+    "target": {
+      "wordId": "w0553",
+      "senseIndex": 1,
+      "tokenIndex": 4
+    },
+    "tokens": [
+      {
+        "t": "Many",
+        "pos": "pron"
+      },
+      {
+        "t": "of",
+        "pos": "prep"
+      },
+      {
+        "t": "her",
+        "pos": "pron",
+        "skip": true
+      },
+      {
+        "t": "problems",
+        "pos": "n"
+      },
+      {
+        "t": "stem",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "from",
+        "pos": "prep"
+      },
+      {
+        "t": "a",
+        "pos": "art"
+      },
+      {
+        "t": "lack",
+        "pos": "n"
+      },
+      {
+        "t": "of",
+        "pos": "prep"
+      },
+      {
+        "t": "confidence",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 0,
+        "to": 3,
+        "type": "Madj",
+        "label": "前置詞句、Many を修飾"
+      },
+      {
+        "from": 5,
+        "to": 9,
+        "type": "Madv",
+        "label": "前置詞句、stem を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1203",
+    "text": "The magician created the illusion of flying.",
+    "ja": "手品師は空を飛んでいるような錯覚を作り出した。",
+    "target": {
+      "wordId": "w0554",
+      "senseIndex": 0,
+      "tokenIndex": 4
+    },
+    "tokens": [
+      {
+        "t": "The",
+        "pos": "art"
+      },
+      {
+        "t": "magician",
+        "pos": "n"
+      },
+      {
+        "t": "created",
+        "pos": "v",
+        "tense": "past"
+      },
+      {
+        "t": "the",
+        "pos": "art"
+      },
+      {
+        "t": "illusion",
+        "pos": "n"
+      },
+      {
+        "t": "of",
+        "pos": "prep"
+      },
+      {
+        "t": "flying",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 5,
+        "to": 6,
+        "type": "Madj",
+        "label": "前置詞句、illusion を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1204",
+    "text": "Many people have the illusion that money brings happiness.",
+    "ja": "多くの人はお金が幸せをもたらすという幻想を抱いている。",
+    "target": {
+      "wordId": "w0554",
+      "senseIndex": 0,
+      "tokenIndex": 4
+    },
+    "tokens": [
+      {
+        "t": "Many",
+        "pos": "adj",
+        "skip": true
+      },
+      {
+        "t": "people",
+        "pos": "n"
+      },
+      {
+        "t": "have",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "the",
+        "pos": "art"
+      },
+      {
+        "t": "illusion",
+        "pos": "n"
+      },
+      {
+        "t": "that",
+        "pos": "conj"
+      },
+      {
+        "t": "money",
+        "pos": "n"
+      },
+      {
+        "t": "brings",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "happiness",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 5,
+        "to": 8,
+        "type": "Madj",
+        "label": "同格のthat節、illusion を説明"
+      }
+    ]
+  },
+  {
+    "id": "s1205",
+    "text": "The company was accused of racial discrimination.",
+    "ja": "会社は人種差別で非難された。",
+    "target": {
+      "wordId": "w0555",
+      "senseIndex": 0,
+      "tokenIndex": 6
+    },
+    "tokens": [
+      {
+        "t": "The",
+        "pos": "art"
+      },
+      {
+        "t": "company",
+        "pos": "n"
+      },
+      {
+        "t": "was",
+        "pos": "aux",
+        "tense": "past"
+      },
+      {
+        "t": "accused",
+        "pos": "v",
+        "form": "pp"
+      },
+      {
+        "t": "of",
+        "pos": "prep"
+      },
+      {
+        "t": "racial",
+        "pos": "adj"
+      },
+      {
+        "t": "discrimination",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 4,
+        "to": 6,
+        "type": "Madv",
+        "label": "前置詞句、accused を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1206",
+    "text": "Discrimination against women is still a serious problem.",
+    "ja": "女性に対する差別は今でも深刻な問題だ。",
+    "target": {
+      "wordId": "w0555",
+      "senseIndex": 0,
+      "tokenIndex": 0
+    },
+    "tokens": [
+      {
+        "t": "Discrimination",
+        "pos": "n"
+      },
+      {
+        "t": "against",
+        "pos": "prep"
+      },
+      {
+        "t": "women",
+        "pos": "n"
+      },
+      {
+        "t": "is",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "still",
+        "pos": "adv"
+      },
+      {
+        "t": "a",
+        "pos": "art"
+      },
+      {
+        "t": "serious",
+        "pos": "adj"
+      },
+      {
+        "t": "problem",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 1,
+        "to": 2,
+        "type": "Madj",
+        "label": "前置詞句、Discrimination を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1207",
+    "text": "It is a shame that you cannot join us.",
+    "ja": "あなたが一緒に来られないのは残念だ。",
+    "target": {
+      "wordId": "w0556",
+      "senseIndex": 0,
+      "tokenIndex": 3
+    },
+    "tokens": [
+      {
+        "t": "It",
+        "pos": "pron"
+      },
+      {
+        "t": "is",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "a",
+        "pos": "art"
+      },
+      {
+        "t": "shame",
+        "pos": "n"
+      },
+      {
+        "t": "that",
+        "pos": "conj"
+      },
+      {
+        "t": "you",
+        "pos": "pron"
+      },
+      {
+        "t": "cannot",
+        "pos": "aux",
+        "tense": "present"
+      },
+      {
+        "t": "join",
+        "pos": "v",
+        "form": "base"
+      },
+      {
+        "t": "us",
+        "pos": "pron"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 4,
+        "to": 8,
+        "type": "Madj",
+        "label": "同格のthat節、shame を説明"
+      }
+    ]
+  },
+  {
+    "id": "s1208",
+    "text": "He felt deep shame about his behavior.",
+    "ja": "彼は自分の行いを深く恥じた。",
+    "target": {
+      "wordId": "w0556",
+      "senseIndex": 0,
+      "tokenIndex": 3
+    },
+    "tokens": [
+      {
+        "t": "He",
+        "pos": "pron"
+      },
+      {
+        "t": "felt",
+        "pos": "v",
+        "tense": "past"
+      },
+      {
+        "t": "deep",
+        "pos": "adj"
+      },
+      {
+        "t": "shame",
+        "pos": "n"
+      },
+      {
+        "t": "about",
+        "pos": "prep"
+      },
+      {
+        "t": "his",
+        "pos": "pron",
+        "skip": true
+      },
+      {
+        "t": "behavior",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 4,
+        "to": 6,
+        "type": "Madj",
+        "label": "前置詞句、shame を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1209",
+    "text": "Her rude words shamed everyone in the room.",
+    "ja": "彼女の無礼な言葉は部屋にいた全員を恥じ入らせた。",
+    "target": {
+      "wordId": "w0556",
+      "senseIndex": 1,
+      "tokenIndex": 3
+    },
+    "tokens": [
+      {
+        "t": "Her",
+        "pos": "pron",
+        "skip": true
+      },
+      {
+        "t": "rude",
+        "pos": "adj"
+      },
+      {
+        "t": "words",
+        "pos": "n"
+      },
+      {
+        "t": "shamed",
+        "pos": "v",
+        "tense": "past"
+      },
+      {
+        "t": "everyone",
+        "pos": "pron"
+      },
+      {
+        "t": "in",
+        "pos": "prep"
+      },
+      {
+        "t": "the",
+        "pos": "art"
+      },
+      {
+        "t": "room",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 5,
+        "to": 7,
+        "type": "Madj",
+        "label": "前置詞句、everyone を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1210",
+    "text": "The region suffered a severe drought last year.",
+    "ja": "その地域は昨年深刻な干ばつに見舞われた。",
+    "target": {
+      "wordId": "w0557",
+      "senseIndex": 0,
+      "tokenIndex": 5
+    },
+    "tokens": [
+      {
+        "t": "The",
+        "pos": "art"
+      },
+      {
+        "t": "region",
+        "pos": "n"
+      },
+      {
+        "t": "suffered",
+        "pos": "v",
+        "tense": "past"
+      },
+      {
+        "t": "a",
+        "pos": "art"
+      },
+      {
+        "t": "severe",
+        "pos": "adj"
+      },
+      {
+        "t": "drought",
+        "pos": "n"
+      },
+      {
+        "t": "last",
+        "pos": "adj",
+        "skip": true
+      },
+      {
+        "t": "year",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": []
+  },
+  {
+    "id": "s1211",
+    "text": "The drought destroyed most of the crops.",
+    "ja": "干ばつは作物のほとんどを枯らした。",
+    "target": {
+      "wordId": "w0557",
+      "senseIndex": 0,
+      "tokenIndex": 1
+    },
+    "tokens": [
+      {
+        "t": "The",
+        "pos": "art"
+      },
+      {
+        "t": "drought",
+        "pos": "n"
+      },
+      {
+        "t": "destroyed",
+        "pos": "v",
+        "tense": "past"
+      },
+      {
+        "t": "most",
+        "pos": "pron"
+      },
+      {
+        "t": "of",
+        "pos": "prep"
+      },
+      {
+        "t": "the",
+        "pos": "art"
+      },
+      {
+        "t": "crops",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 4,
+        "to": 6,
+        "type": "Madj",
+        "label": "前置詞句、most を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1212",
+    "text": "This ice cream has a rich chocolate flavor.",
+    "ja": "このアイスクリームは濃厚なチョコレートの風味がある。",
+    "target": {
+      "wordId": "w0558",
+      "senseIndex": 0,
+      "tokenIndex": 7
+    },
+    "tokens": [
+      {
+        "t": "This",
+        "pos": "adj",
+        "skip": true
+      },
+      {
+        "t": "ice",
+        "pos": "n"
+      },
+      {
+        "t": "cream",
+        "pos": "n"
+      },
+      {
+        "t": "has",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "a",
+        "pos": "art"
+      },
+      {
+        "t": "rich",
+        "pos": "adj"
+      },
+      {
+        "t": "chocolate",
+        "pos": "n"
+      },
+      {
+        "t": "flavor",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": []
+  },
+  {
+    "id": "s1213",
+    "text": "Each region of Italy has its own flavor.",
+    "ja": "イタリアの各地方にはそれぞれ独自の特色がある。",
+    "target": {
+      "wordId": "w0558",
+      "senseIndex": 0,
+      "tokenIndex": 7
+    },
+    "tokens": [
+      {
+        "t": "Each",
+        "pos": "adj",
+        "skip": true
+      },
+      {
+        "t": "region",
+        "pos": "n"
+      },
+      {
+        "t": "of",
+        "pos": "prep"
+      },
+      {
+        "t": "Italy",
+        "pos": "n"
+      },
+      {
+        "t": "has",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "its",
+        "pos": "pron",
+        "skip": true
+      },
+      {
+        "t": "own",
+        "pos": "adj",
+        "skip": true
+      },
+      {
+        "t": "flavor",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 2,
+        "to": 3,
+        "type": "Madj",
+        "label": "前置詞句、region を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1214",
+    "text": "She flavored the soup with fresh herbs.",
+    "ja": "彼女は新鮮なハーブでスープに風味をつけた。",
+    "target": {
+      "wordId": "w0558",
+      "senseIndex": 1,
+      "tokenIndex": 1
+    },
+    "tokens": [
+      {
+        "t": "She",
+        "pos": "pron"
+      },
+      {
+        "t": "flavored",
+        "pos": "v",
+        "tense": "past"
+      },
+      {
+        "t": "the",
+        "pos": "art"
+      },
+      {
+        "t": "soup",
+        "pos": "n"
+      },
+      {
+        "t": "with",
+        "pos": "prep"
+      },
+      {
+        "t": "fresh",
+        "pos": "adj"
+      },
+      {
+        "t": "herbs",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 4,
+        "to": 6,
+        "type": "Madv",
+        "label": "前置詞句、flavored を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1215",
+    "text": "A large portion of the budget goes to education.",
+    "ja": "予算の大部分は教育に充てられる。",
+    "target": {
+      "wordId": "w0559",
+      "senseIndex": 0,
+      "tokenIndex": 2
+    },
+    "tokens": [
+      {
+        "t": "A",
+        "pos": "art"
+      },
+      {
+        "t": "large",
+        "pos": "adj"
+      },
+      {
+        "t": "portion",
+        "pos": "n"
+      },
+      {
+        "t": "of",
+        "pos": "prep"
+      },
+      {
+        "t": "the",
+        "pos": "art"
+      },
+      {
+        "t": "budget",
+        "pos": "n"
+      },
+      {
+        "t": "goes",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "to",
+        "pos": "prep"
+      },
+      {
+        "t": "education",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 3,
+        "to": 5,
+        "type": "Madj",
+        "label": "前置詞句、portion を修飾"
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "type": "Madv",
+        "label": "前置詞句、goes を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1216",
+    "text": "The restaurant serves generous portions.",
+    "ja": "そのレストランはたっぷりの量を出す。",
+    "target": {
+      "wordId": "w0559",
+      "senseIndex": 0,
+      "tokenIndex": 4
+    },
+    "tokens": [
+      {
+        "t": "The",
+        "pos": "art"
+      },
+      {
+        "t": "restaurant",
+        "pos": "n"
+      },
+      {
+        "t": "serves",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "generous",
+        "pos": "adj"
+      },
+      {
+        "t": "portions",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": []
+  },
+  {
+    "id": "s1217",
+    "text": "I found a recipe for apple pie on the Internet.",
+    "ja": "私はインターネットでアップルパイのレシピを見つけた。",
+    "target": {
+      "wordId": "w0560",
+      "senseIndex": 0,
+      "tokenIndex": 3
+    },
+    "tokens": [
+      {
+        "t": "I",
+        "pos": "pron"
+      },
+      {
+        "t": "found",
+        "pos": "v",
+        "tense": "past"
+      },
+      {
+        "t": "a",
+        "pos": "art"
+      },
+      {
+        "t": "recipe",
+        "pos": "n"
+      },
+      {
+        "t": "for",
+        "pos": "prep"
+      },
+      {
+        "t": "apple",
+        "pos": "n"
+      },
+      {
+        "t": "pie",
+        "pos": "n"
+      },
+      {
+        "t": "on",
+        "pos": "prep"
+      },
+      {
+        "t": "the",
+        "pos": "art"
+      },
+      {
+        "t": "Internet",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 4,
+        "to": 6,
+        "type": "Madj",
+        "label": "前置詞句、recipe を修飾"
+      },
+      {
+        "from": 7,
+        "to": 9,
+        "type": "Madv",
+        "label": "前置詞句(場所)、found を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1218",
+    "text": "Hard work is the recipe for success.",
+    "ja": "努力は成功の秘訣だ。",
+    "target": {
+      "wordId": "w0560",
+      "senseIndex": 0,
+      "tokenIndex": 4
+    },
+    "tokens": [
+      {
+        "t": "Hard",
+        "pos": "adj"
+      },
+      {
+        "t": "work",
+        "pos": "n"
+      },
+      {
+        "t": "is",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "the",
+        "pos": "art"
+      },
+      {
+        "t": "recipe",
+        "pos": "n"
+      },
+      {
+        "t": "for",
+        "pos": "prep"
+      },
+      {
+        "t": "success",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 5,
+        "to": 6,
+        "type": "Madj",
+        "label": "前置詞句、recipe を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1219",
+    "text": "They lived in luxury after he won the lottery.",
+    "ja": "彼が宝くじに当たってから、彼らはぜいたくに暮らした。",
+    "target": {
+      "wordId": "w0561",
+      "senseIndex": 0,
+      "tokenIndex": 3
+    },
+    "tokens": [
+      {
+        "t": "They",
+        "pos": "pron"
+      },
+      {
+        "t": "lived",
+        "pos": "v",
+        "tense": "past"
+      },
+      {
+        "t": "in",
+        "pos": "prep"
+      },
+      {
+        "t": "luxury",
+        "pos": "n"
+      },
+      {
+        "t": "after",
+        "pos": "conj"
+      },
+      {
+        "t": "he",
+        "pos": "pron"
+      },
+      {
+        "t": "won",
+        "pos": "v",
+        "tense": "past"
+      },
+      {
+        "t": "the",
+        "pos": "art"
+      },
+      {
+        "t": "lottery",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 2,
+        "to": 3,
+        "type": "Madv",
+        "label": "前置詞句(様態)、lived を修飾"
+      },
+      {
+        "from": 4,
+        "to": 8,
+        "type": "Madv",
+        "label": "副詞節(時)、lived を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1220",
+    "text": "A new car is a luxury for many students.",
+    "ja": "新車は多くの学生にとってぜいたく品だ。",
+    "target": {
+      "wordId": "w0561",
+      "senseIndex": 0,
+      "tokenIndex": 5
+    },
+    "tokens": [
+      {
+        "t": "A",
+        "pos": "art"
+      },
+      {
+        "t": "new",
+        "pos": "adj"
+      },
+      {
+        "t": "car",
+        "pos": "n"
+      },
+      {
+        "t": "is",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "a",
+        "pos": "art"
+      },
+      {
+        "t": "luxury",
+        "pos": "n"
+      },
+      {
+        "t": "for",
+        "pos": "prep"
+      },
+      {
+        "t": "many",
+        "pos": "adj",
+        "skip": true
+      },
+      {
+        "t": "students",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 6,
+        "to": 8,
+        "type": "Madj",
+        "label": "前置詞句、luxury を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1221",
+    "text": "There is a small chip in the edge of this plate.",
+    "ja": "この皿の縁に小さな欠けがある。",
+    "target": {
+      "wordId": "w0562",
+      "senseIndex": 0,
+      "tokenIndex": 4
+    },
+    "tokens": [
+      {
+        "t": "There",
+        "pos": "adv",
+        "skip": true
+      },
+      {
+        "t": "is",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "a",
+        "pos": "art"
+      },
+      {
+        "t": "small",
+        "pos": "adj"
+      },
+      {
+        "t": "chip",
+        "pos": "n"
+      },
+      {
+        "t": "in",
+        "pos": "prep"
+      },
+      {
+        "t": "the",
+        "pos": "art"
+      },
+      {
+        "t": "edge",
+        "pos": "n"
+      },
+      {
+        "t": "of",
+        "pos": "prep"
+      },
+      {
+        "t": "this",
+        "pos": "adj",
+        "skip": true
+      },
+      {
+        "t": "plate",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 5,
+        "to": 10,
+        "type": "Madj",
+        "label": "前置詞句、chip を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1222",
+    "text": "This computer has a very fast chip.",
+    "ja": "このコンピュータにはとても高速なチップが入っている。",
+    "target": {
+      "wordId": "w0562",
+      "senseIndex": 0,
+      "tokenIndex": 6
+    },
+    "tokens": [
+      {
+        "t": "This",
+        "pos": "adj",
+        "skip": true
+      },
+      {
+        "t": "computer",
+        "pos": "n"
+      },
+      {
+        "t": "has",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "a",
+        "pos": "art"
+      },
+      {
+        "t": "very",
+        "pos": "adv"
+      },
+      {
+        "t": "fast",
+        "pos": "adj"
+      },
+      {
+        "t": "chip",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": []
+  },
+  {
+    "id": "s1223",
+    "text": "He chipped a tooth when he fell off his bike.",
+    "ja": "彼は自転車から落ちて歯を欠いた。",
+    "target": {
+      "wordId": "w0562",
+      "senseIndex": 1,
+      "tokenIndex": 1
+    },
+    "tokens": [
+      {
+        "t": "He",
+        "pos": "pron"
+      },
+      {
+        "t": "chipped",
+        "pos": "v",
+        "tense": "past"
+      },
+      {
+        "t": "a",
+        "pos": "art"
+      },
+      {
+        "t": "tooth",
+        "pos": "n"
+      },
+      {
+        "t": "when",
+        "pos": "conj"
+      },
+      {
+        "t": "he",
+        "pos": "pron"
+      },
+      {
+        "t": "fell",
+        "pos": "v",
+        "tense": "past"
+      },
+      {
+        "t": "off",
+        "pos": "prep"
+      },
+      {
+        "t": "his",
+        "pos": "pron",
+        "skip": true
+      },
+      {
+        "t": "bike",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 4,
+        "to": 9,
+        "type": "Madv",
+        "label": "副詞節(時)、chipped を修飾"
+      },
+      {
+        "from": 7,
+        "to": 9,
+        "type": "Madv",
+        "label": "前置詞句、fell を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1224",
+    "text": "Drinking tea before bed is her nightly ritual.",
+    "ja": "寝る前にお茶を飲むのが彼女の毎晩の習慣だ。",
+    "target": {
+      "wordId": "w0563",
+      "senseIndex": 0,
+      "tokenIndex": 7
+    },
+    "tokens": [
+      {
+        "t": "Drinking",
+        "pos": "v",
+        "form": "ing"
+      },
+      {
+        "t": "tea",
+        "pos": "n"
+      },
+      {
+        "t": "before",
+        "pos": "prep"
+      },
+      {
+        "t": "bed",
+        "pos": "n"
+      },
+      {
+        "t": "is",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "her",
+        "pos": "pron",
+        "skip": true
+      },
+      {
+        "t": "nightly",
+        "pos": "adj"
+      },
+      {
+        "t": "ritual",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 2,
+        "to": 3,
+        "type": "Madv",
+        "label": "前置詞句、Drinking を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1225",
+    "text": "The ritual begins at dawn.",
+    "ja": "儀式は夜明けに始まる。",
+    "target": {
+      "wordId": "w0563",
+      "senseIndex": 0,
+      "tokenIndex": 1
+    },
+    "tokens": [
+      {
+        "t": "The",
+        "pos": "art"
+      },
+      {
+        "t": "ritual",
+        "pos": "n"
+      },
+      {
+        "t": "begins",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "at",
+        "pos": "prep"
+      },
+      {
+        "t": "dawn",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 3,
+        "to": 4,
+        "type": "Madv",
+        "label": "前置詞句(時)、begins を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1226",
+    "text": "The priest performed a ritual dance.",
+    "ja": "司祭は儀式の踊りを披露した。",
+    "target": {
+      "wordId": "w0563",
+      "senseIndex": 1,
+      "tokenIndex": 4
+    },
+    "tokens": [
+      {
+        "t": "The",
+        "pos": "art"
+      },
+      {
+        "t": "priest",
+        "pos": "n"
+      },
+      {
+        "t": "performed",
+        "pos": "v",
+        "tense": "past"
+      },
+      {
+        "t": "a",
+        "pos": "art"
+      },
+      {
+        "t": "ritual",
+        "pos": "adj"
+      },
+      {
+        "t": "dance",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": []
+  },
+  {
+    "id": "s1227",
+    "text": "They moved to the countryside for the sake of their children.",
+    "ja": "彼らは子供たちのために田舎に引っ越した。",
+    "target": {
+      "wordId": "w0564",
+      "senseIndex": 0,
+      "tokenIndex": 7
+    },
+    "tokens": [
+      {
+        "t": "They",
+        "pos": "pron"
+      },
+      {
+        "t": "moved",
+        "pos": "v",
+        "tense": "past"
+      },
+      {
+        "t": "to",
+        "pos": "prep"
+      },
+      {
+        "t": "the",
+        "pos": "art"
+      },
+      {
+        "t": "countryside",
+        "pos": "n"
+      },
+      {
+        "t": "for",
+        "pos": "prep"
+      },
+      {
+        "t": "the",
+        "pos": "art"
+      },
+      {
+        "t": "sake",
+        "pos": "n"
+      },
+      {
+        "t": "of",
+        "pos": "prep"
+      },
+      {
+        "t": "their",
+        "pos": "pron",
+        "skip": true
+      },
+      {
+        "t": "children",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 2,
+        "to": 4,
+        "type": "Madv",
+        "label": "前置詞句(場所)、moved を修飾"
+      },
+      {
+        "from": 5,
+        "to": 10,
+        "type": "Madv",
+        "label": "前置詞句(目的)、moved を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1228",
+    "text": "For the sake of safety, please wear a helmet.",
+    "ja": "安全のために、ヘルメットをかぶってください。",
+    "target": {
+      "wordId": "w0564",
+      "senseIndex": 0,
+      "tokenIndex": 2
+    },
+    "tokens": [
+      {
+        "t": "For",
+        "pos": "prep"
+      },
+      {
+        "t": "the",
+        "pos": "art"
+      },
+      {
+        "t": "sake",
+        "pos": "n"
+      },
+      {
+        "t": "of",
+        "pos": "prep"
+      },
+      {
+        "t": "safety",
+        "pos": "n"
+      },
+      {
+        "t": ",",
+        "pos": "punct"
+      },
+      {
+        "t": "please",
+        "pos": "adv"
+      },
+      {
+        "t": "wear",
+        "pos": "v",
+        "form": "base"
+      },
+      {
+        "t": "a",
+        "pos": "art"
+      },
+      {
+        "t": "helmet",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 0,
+        "to": 4,
+        "type": "Madv",
+        "label": "前置詞句(目的)、wear を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1229",
+    "text": "Aichi Prefecture is famous for its automobile industry.",
+    "ja": "愛知県は自動車産業で有名だ。",
+    "target": {
+      "wordId": "w0565",
+      "senseIndex": 0,
+      "tokenIndex": 1
+    },
+    "tokens": [
+      {
+        "t": "Aichi",
+        "pos": "n"
+      },
+      {
+        "t": "Prefecture",
+        "pos": "n"
+      },
+      {
+        "t": "is",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "famous",
+        "pos": "adj"
+      },
+      {
+        "t": "for",
+        "pos": "prep"
+      },
+      {
+        "t": "its",
+        "pos": "pron",
+        "skip": true
+      },
+      {
+        "t": "automobile",
+        "pos": "n"
+      },
+      {
+        "t": "industry",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 4,
+        "to": 7,
+        "type": "Madv",
+        "label": "前置詞句(理由)、famous を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1230",
+    "text": "Japan has forty-seven prefectures.",
+    "ja": "日本には47の都道府県がある。",
+    "target": {
+      "wordId": "w0565",
+      "senseIndex": 0,
+      "tokenIndex": 3
+    },
+    "tokens": [
+      {
+        "t": "Japan",
+        "pos": "n"
+      },
+      {
+        "t": "has",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "forty-seven",
+        "pos": "adj",
+        "skip": true
+      },
+      {
+        "t": "prefectures",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": []
+  },
+  {
+    "id": "s1231",
+    "text": "The city council approved the new budget.",
+    "ja": "市議会は新しい予算を承認した。",
+    "target": {
+      "wordId": "w0566",
+      "senseIndex": 0,
+      "tokenIndex": 2
+    },
+    "tokens": [
+      {
+        "t": "The",
+        "pos": "art"
+      },
+      {
+        "t": "city",
+        "pos": "n"
+      },
+      {
+        "t": "council",
+        "pos": "n"
+      },
+      {
+        "t": "approved",
+        "pos": "v",
+        "tense": "past"
+      },
+      {
+        "t": "the",
+        "pos": "art"
+      },
+      {
+        "t": "new",
+        "pos": "adj"
+      },
+      {
+        "t": "budget",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": []
+  },
+  {
+    "id": "s1232",
+    "text": "The local council decided to build a new library.",
+    "ja": "地方議会は新しい図書館を建てることを決めた。",
+    "target": {
+      "wordId": "w0566",
+      "senseIndex": 0,
+      "tokenIndex": 2
+    },
+    "tokens": [
+      {
+        "t": "The",
+        "pos": "art"
+      },
+      {
+        "t": "local",
+        "pos": "adj"
+      },
+      {
+        "t": "council",
+        "pos": "n"
+      },
+      {
+        "t": "decided",
+        "pos": "v",
+        "tense": "past"
+      },
+      {
+        "t": "to",
+        "pos": "to"
+      },
+      {
+        "t": "build",
+        "pos": "v",
+        "form": "base"
+      },
+      {
+        "t": "a",
+        "pos": "art"
+      },
+      {
+        "t": "new",
+        "pos": "adj"
+      },
+      {
+        "t": "library",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 4,
+        "to": 8,
+        "type": "N",
+        "label": "不定詞句(名詞用法)、decided の目的語"
+      }
+    ]
+  },
+  {
+    "id": "s1233",
+    "text": "The new administration plans to reduce taxes.",
+    "ja": "新政権は減税を計画している。",
+    "target": {
+      "wordId": "w0567",
+      "senseIndex": 0,
+      "tokenIndex": 2
+    },
+    "tokens": [
+      {
+        "t": "The",
+        "pos": "art"
+      },
+      {
+        "t": "new",
+        "pos": "adj"
+      },
+      {
+        "t": "administration",
+        "pos": "n"
+      },
+      {
+        "t": "plans",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "to",
+        "pos": "to"
+      },
+      {
+        "t": "reduce",
+        "pos": "v",
+        "form": "base"
+      },
+      {
+        "t": "taxes",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 4,
+        "to": 6,
+        "type": "N",
+        "label": "不定詞句(名詞用法)、plans の目的語"
+      }
+    ]
+  },
+  {
+    "id": "s1234",
+    "text": "She is responsible for the administration of the school.",
+    "ja": "彼女は学校の運営に責任を負っている。",
+    "target": {
+      "wordId": "w0567",
+      "senseIndex": 0,
+      "tokenIndex": 5
+    },
+    "tokens": [
+      {
+        "t": "She",
+        "pos": "pron"
+      },
+      {
+        "t": "is",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "responsible",
+        "pos": "adj"
+      },
+      {
+        "t": "for",
+        "pos": "prep"
+      },
+      {
+        "t": "the",
+        "pos": "art"
+      },
+      {
+        "t": "administration",
+        "pos": "n"
+      },
+      {
+        "t": "of",
+        "pos": "prep"
+      },
+      {
+        "t": "the",
+        "pos": "art"
+      },
+      {
+        "t": "school",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 3,
+        "to": 8,
+        "type": "Madv",
+        "label": "前置詞句、responsible を修飾"
+      },
+      {
+        "from": 6,
+        "to": 8,
+        "type": "Madj",
+        "label": "前置詞句、administration を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1235",
+    "text": "Math is a required subject in the school curriculum.",
+    "ja": "数学は学校の教育課程の必修科目だ。",
+    "target": {
+      "wordId": "w0568",
+      "senseIndex": 0,
+      "tokenIndex": 8
+    },
+    "tokens": [
+      {
+        "t": "Math",
+        "pos": "n"
+      },
+      {
+        "t": "is",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "a",
+        "pos": "art"
+      },
+      {
+        "t": "required",
+        "pos": "adj"
+      },
+      {
+        "t": "subject",
+        "pos": "n"
+      },
+      {
+        "t": "in",
+        "pos": "prep"
+      },
+      {
+        "t": "the",
+        "pos": "art"
+      },
+      {
+        "t": "school",
+        "pos": "n"
+      },
+      {
+        "t": "curriculum",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 5,
+        "to": 8,
+        "type": "Madj",
+        "label": "前置詞句、subject を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1236",
+    "text": "The school plans to change its curriculum next year.",
+    "ja": "学校は来年カリキュラムを変更する予定だ。",
+    "target": {
+      "wordId": "w0568",
+      "senseIndex": 0,
+      "tokenIndex": 6
+    },
+    "tokens": [
+      {
+        "t": "The",
+        "pos": "art"
+      },
+      {
+        "t": "school",
+        "pos": "n"
+      },
+      {
+        "t": "plans",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "to",
+        "pos": "to"
+      },
+      {
+        "t": "change",
+        "pos": "v",
+        "form": "base"
+      },
+      {
+        "t": "its",
+        "pos": "pron",
+        "skip": true
+      },
+      {
+        "t": "curriculum",
+        "pos": "n"
+      },
+      {
+        "t": "next",
+        "pos": "adj",
+        "skip": true
+      },
+      {
+        "t": "year",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 3,
+        "to": 8,
+        "type": "N",
+        "label": "不定詞句(名詞用法)、plans の目的語"
+      }
+    ]
+  },
+  {
+    "id": "s1237",
+    "text": "Time is more precious than money.",
+    "ja": "時間はお金よりも貴重だ。",
+    "target": {
+      "wordId": "w0569",
+      "senseIndex": 0,
+      "tokenIndex": 3
+    },
+    "tokens": [
+      {
+        "t": "Time",
+        "pos": "n"
+      },
+      {
+        "t": "is",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "more",
+        "pos": "adv"
+      },
+      {
+        "t": "precious",
+        "pos": "adj"
+      },
+      {
+        "t": "than",
+        "pos": "conj"
+      },
+      {
+        "t": "money",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": []
+  },
+  {
+    "id": "s1238",
+    "text": "He wore a ring with a precious stone.",
+    "ja": "彼は宝石のついた指輪をつけていた。",
+    "target": {
+      "wordId": "w0569",
+      "senseIndex": 0,
+      "tokenIndex": 6
+    },
+    "tokens": [
+      {
+        "t": "He",
+        "pos": "pron"
+      },
+      {
+        "t": "wore",
+        "pos": "v",
+        "tense": "past"
+      },
+      {
+        "t": "a",
+        "pos": "art"
+      },
+      {
+        "t": "ring",
+        "pos": "n"
+      },
+      {
+        "t": "with",
+        "pos": "prep"
+      },
+      {
+        "t": "a",
+        "pos": "art"
+      },
+      {
+        "t": "precious",
+        "pos": "adj"
+      },
+      {
+        "t": "stone",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 4,
+        "to": 7,
+        "type": "Madj",
+        "label": "前置詞句、ring を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1239",
+    "text": "She is generous with her time.",
+    "ja": "彼女は時間を惜しまない。",
+    "target": {
+      "wordId": "w0570",
+      "senseIndex": 0,
+      "tokenIndex": 2
+    },
+    "tokens": [
+      {
+        "t": "She",
+        "pos": "pron"
+      },
+      {
+        "t": "is",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "generous",
+        "pos": "adj"
+      },
+      {
+        "t": "with",
+        "pos": "prep"
+      },
+      {
+        "t": "her",
+        "pos": "pron",
+        "skip": true
+      },
+      {
+        "t": "time",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 3,
+        "to": 5,
+        "type": "Madv",
+        "label": "前置詞句、generous を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1240",
+    "text": "He made a generous donation to the hospital.",
+    "ja": "彼は病院に多額の寄付をした。",
+    "target": {
+      "wordId": "w0570",
+      "senseIndex": 0,
+      "tokenIndex": 3
+    },
+    "tokens": [
+      {
+        "t": "He",
+        "pos": "pron"
+      },
+      {
+        "t": "made",
+        "pos": "v",
+        "tense": "past"
+      },
+      {
+        "t": "a",
+        "pos": "art"
+      },
+      {
+        "t": "generous",
+        "pos": "adj"
+      },
+      {
+        "t": "donation",
+        "pos": "n"
+      },
+      {
+        "t": "to",
+        "pos": "prep"
+      },
+      {
+        "t": "the",
+        "pos": "art"
+      },
+      {
+        "t": "hospital",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 5,
+        "to": 7,
+        "type": "Madj",
+        "label": "前置詞句、donation を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1241",
+    "text": "I wore casual clothes to the party.",
+    "ja": "私はパーティーにカジュアルな服を着て行った。",
+    "target": {
+      "wordId": "w0571",
+      "senseIndex": 0,
+      "tokenIndex": 2
+    },
+    "tokens": [
+      {
+        "t": "I",
+        "pos": "pron"
+      },
+      {
+        "t": "wore",
+        "pos": "v",
+        "tense": "past"
+      },
+      {
+        "t": "casual",
+        "pos": "adj"
+      },
+      {
+        "t": "clothes",
+        "pos": "n"
+      },
+      {
+        "t": "to",
+        "pos": "prep"
+      },
+      {
+        "t": "the",
+        "pos": "art"
+      },
+      {
+        "t": "party",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 4,
+        "to": 6,
+        "type": "Madv",
+        "label": "前置詞句、wore を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1242",
+    "text": "The dinner was a casual get-together among friends.",
+    "ja": "夕食は友人同士の気軽な集まりだった。",
+    "target": {
+      "wordId": "w0571",
+      "senseIndex": 0,
+      "tokenIndex": 4
+    },
+    "tokens": [
+      {
+        "t": "The",
+        "pos": "art"
+      },
+      {
+        "t": "dinner",
+        "pos": "n"
+      },
+      {
+        "t": "was",
+        "pos": "v",
+        "tense": "past"
+      },
+      {
+        "t": "a",
+        "pos": "art"
+      },
+      {
+        "t": "casual",
+        "pos": "adj"
+      },
+      {
+        "t": "get-together",
+        "pos": "n"
+      },
+      {
+        "t": "among",
+        "pos": "prep"
+      },
+      {
+        "t": "friends",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 6,
+        "to": 7,
+        "type": "Madj",
+        "label": "前置詞句、get-together を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1243",
+    "text": "She is optimistic about the future.",
+    "ja": "彼女は将来について楽観的だ。",
+    "target": {
+      "wordId": "w0572",
+      "senseIndex": 0,
+      "tokenIndex": 2
+    },
+    "tokens": [
+      {
+        "t": "She",
+        "pos": "pron"
+      },
+      {
+        "t": "is",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "optimistic",
+        "pos": "adj"
+      },
+      {
+        "t": "about",
+        "pos": "prep"
+      },
+      {
+        "t": "the",
+        "pos": "art"
+      },
+      {
+        "t": "future",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 3,
+        "to": 5,
+        "type": "Madv",
+        "label": "前置詞句、optimistic を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1244",
+    "text": "Optimistic people tend to recover quickly from illness.",
+    "ja": "楽観的な人は病気から早く回復する傾向がある。",
+    "target": {
+      "wordId": "w0572",
+      "senseIndex": 0,
+      "tokenIndex": 0
+    },
+    "tokens": [
+      {
+        "t": "Optimistic",
+        "pos": "adj"
+      },
+      {
+        "t": "people",
+        "pos": "n"
+      },
+      {
+        "t": "tend",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "to",
+        "pos": "to"
+      },
+      {
+        "t": "recover",
+        "pos": "v",
+        "form": "base"
+      },
+      {
+        "t": "quickly",
+        "pos": "adv"
+      },
+      {
+        "t": "from",
+        "pos": "prep"
+      },
+      {
+        "t": "illness",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 6,
+        "to": 7,
+        "type": "Madv",
+        "label": "前置詞句、recover を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1245",
+    "text": "The car shook on the rough road.",
+    "ja": "車はでこぼこ道で揺れた。",
+    "target": {
+      "wordId": "w0573",
+      "senseIndex": 0,
+      "tokenIndex": 5
+    },
+    "tokens": [
+      {
+        "t": "The",
+        "pos": "art"
+      },
+      {
+        "t": "car",
+        "pos": "n"
+      },
+      {
+        "t": "shook",
+        "pos": "v",
+        "tense": "past"
+      },
+      {
+        "t": "on",
+        "pos": "prep"
+      },
+      {
+        "t": "the",
+        "pos": "art"
+      },
+      {
+        "t": "rough",
+        "pos": "adj"
+      },
+      {
+        "t": "road",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 3,
+        "to": 6,
+        "type": "Madv",
+        "label": "前置詞句(場所)、shook を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1246",
+    "text": "This is only a rough estimate.",
+    "ja": "これは大まかな見積もりにすぎない。",
+    "target": {
+      "wordId": "w0573",
+      "senseIndex": 0,
+      "tokenIndex": 4
+    },
+    "tokens": [
+      {
+        "t": "This",
+        "pos": "pron"
+      },
+      {
+        "t": "is",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "only",
+        "pos": "adv"
+      },
+      {
+        "t": "a",
+        "pos": "art"
+      },
+      {
+        "t": "rough",
+        "pos": "adj"
+      },
+      {
+        "t": "estimate",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": []
+  },
+  {
+    "id": "s1247",
+    "text": "Boys sometimes play rough with each other.",
+    "ja": "男の子はときどき互いに手荒く遊ぶ。",
+    "target": {
+      "wordId": "w0573",
+      "senseIndex": 1,
+      "tokenIndex": 3
+    },
+    "tokens": [
+      {
+        "t": "Boys",
+        "pos": "n"
+      },
+      {
+        "t": "sometimes",
+        "pos": "adv"
+      },
+      {
+        "t": "play",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "rough",
+        "pos": "adv"
+      },
+      {
+        "t": "with",
+        "pos": "prep"
+      },
+      {
+        "t": "each",
+        "pos": "pron"
+      },
+      {
+        "t": "other",
+        "pos": "pron"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 4,
+        "to": 6,
+        "type": "Madv",
+        "label": "前置詞句、play を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1248",
+    "text": "The medicine has an unpleasant taste.",
+    "ja": "その薬は不快な味がする。",
+    "target": {
+      "wordId": "w0574",
+      "senseIndex": 0,
+      "tokenIndex": 4
+    },
+    "tokens": [
+      {
+        "t": "The",
+        "pos": "art"
+      },
+      {
+        "t": "medicine",
+        "pos": "n"
+      },
+      {
+        "t": "has",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "an",
+        "pos": "art"
+      },
+      {
+        "t": "unpleasant",
+        "pos": "adj"
+      },
+      {
+        "t": "taste",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": []
+  },
+  {
+    "id": "s1249",
+    "text": "The waiter was rude and unpleasant to the customers.",
+    "ja": "そのウェイターは客に対して無礼で不愉快だった。",
+    "target": {
+      "wordId": "w0574",
+      "senseIndex": 0,
+      "tokenIndex": 5
+    },
+    "tokens": [
+      {
+        "t": "The",
+        "pos": "art"
+      },
+      {
+        "t": "waiter",
+        "pos": "n"
+      },
+      {
+        "t": "was",
+        "pos": "v",
+        "tense": "past"
+      },
+      {
+        "t": "rude",
+        "pos": "adj"
+      },
+      {
+        "t": "and",
+        "pos": "conj"
+      },
+      {
+        "t": "unpleasant",
+        "pos": "adj"
+      },
+      {
+        "t": "to",
+        "pos": "prep"
+      },
+      {
+        "t": "the",
+        "pos": "art"
+      },
+      {
+        "t": "customers",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 6,
+        "to": 8,
+        "type": "Madv",
+        "label": "前置詞句、unpleasant を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1250",
+    "text": "Arctic animals have thick fur to stay warm.",
+    "ja": "北極の動物は暖かく過ごすために厚い毛皮を持っている。",
+    "target": {
+      "wordId": "w0575",
+      "senseIndex": 0,
+      "tokenIndex": 0
+    },
+    "tokens": [
+      {
+        "t": "Arctic",
+        "pos": "adj"
+      },
+      {
+        "t": "animals",
+        "pos": "n"
+      },
+      {
+        "t": "have",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "thick",
+        "pos": "adj"
+      },
+      {
+        "t": "fur",
+        "pos": "n"
+      },
+      {
+        "t": "to",
+        "pos": "to"
+      },
+      {
+        "t": "stay",
+        "pos": "v",
+        "form": "base"
+      },
+      {
+        "t": "warm",
+        "pos": "adj"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 5,
+        "to": 7,
+        "type": "Madv",
+        "label": "不定詞句(目的)、have を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1251",
+    "text": "The ship sailed across the Arctic Ocean.",
+    "ja": "船は北極海を横断した。",
+    "target": {
+      "wordId": "w0575",
+      "senseIndex": 0,
+      "tokenIndex": 5
+    },
+    "tokens": [
+      {
+        "t": "The",
+        "pos": "art"
+      },
+      {
+        "t": "ship",
+        "pos": "n"
+      },
+      {
+        "t": "sailed",
+        "pos": "v",
+        "tense": "past"
+      },
+      {
+        "t": "across",
+        "pos": "prep"
+      },
+      {
+        "t": "the",
+        "pos": "art"
+      },
+      {
+        "t": "Arctic",
+        "pos": "adj"
+      },
+      {
+        "t": "Ocean",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 3,
+        "to": 6,
+        "type": "Madv",
+        "label": "前置詞句、sailed を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1252",
+    "text": "Many polar bears live in the Arctic.",
+    "ja": "多くのホッキョクグマは北極圏に生息している。",
+    "target": {
+      "wordId": "w0575",
+      "senseIndex": 1,
+      "tokenIndex": 6
+    },
+    "tokens": [
+      {
+        "t": "Many",
+        "pos": "adj",
+        "skip": true
+      },
+      {
+        "t": "polar",
+        "pos": "adj"
+      },
+      {
+        "t": "bears",
+        "pos": "n"
+      },
+      {
+        "t": "live",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "in",
+        "pos": "prep"
+      },
+      {
+        "t": "the",
+        "pos": "art"
+      },
+      {
+        "t": "Arctic",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 4,
+        "to": 6,
+        "type": "Madv",
+        "label": "前置詞句(場所)、live を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1253",
+    "text": "The ultimate goal of education is to develop thinking skills.",
+    "ja": "教育の最終目標は思考力を育てることだ。",
+    "target": {
+      "wordId": "w0576",
+      "senseIndex": 0,
+      "tokenIndex": 1
+    },
+    "tokens": [
+      {
+        "t": "The",
+        "pos": "art"
+      },
+      {
+        "t": "ultimate",
+        "pos": "adj"
+      },
+      {
+        "t": "goal",
+        "pos": "n"
+      },
+      {
+        "t": "of",
+        "pos": "prep"
+      },
+      {
+        "t": "education",
+        "pos": "n"
+      },
+      {
+        "t": "is",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "to",
+        "pos": "to"
+      },
+      {
+        "t": "develop",
+        "pos": "v",
+        "form": "base"
+      },
+      {
+        "t": "thinking",
+        "pos": "adj"
+      },
+      {
+        "t": "skills",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 3,
+        "to": 4,
+        "type": "Madj",
+        "label": "前置詞句、goal を修飾"
+      },
+      {
+        "from": 6,
+        "to": 9,
+        "type": "N",
+        "label": "不定詞句(名詞用法)、補語"
+      }
+    ]
+  },
+  {
+    "id": "s1254",
+    "text": "The ultimate decision rests with the manager.",
+    "ja": "最終的な決定は部長に委ねられている。",
+    "target": {
+      "wordId": "w0576",
+      "senseIndex": 0,
+      "tokenIndex": 1
+    },
+    "tokens": [
+      {
+        "t": "The",
+        "pos": "art"
+      },
+      {
+        "t": "ultimate",
+        "pos": "adj"
+      },
+      {
+        "t": "decision",
+        "pos": "n"
+      },
+      {
+        "t": "rests",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "with",
+        "pos": "prep"
+      },
+      {
+        "t": "the",
+        "pos": "art"
+      },
+      {
+        "t": "manager",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 4,
+        "to": 6,
+        "type": "Madv",
+        "label": "前置詞句、rests を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1255",
+    "text": "She has been deaf since birth.",
+    "ja": "彼女は生まれつき耳が聞こえない。",
+    "target": {
+      "wordId": "w0577",
+      "senseIndex": 0,
+      "tokenIndex": 3
+    },
+    "tokens": [
+      {
+        "t": "She",
+        "pos": "pron"
+      },
+      {
+        "t": "has",
+        "pos": "aux",
+        "tense": "present"
+      },
+      {
+        "t": "been",
+        "pos": "v",
+        "form": "pp"
+      },
+      {
+        "t": "deaf",
+        "pos": "adj"
+      },
+      {
+        "t": "since",
+        "pos": "prep"
+      },
+      {
+        "t": "birth",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 4,
+        "to": 5,
+        "type": "Madv",
+        "label": "前置詞句(時)、been を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1256",
+    "text": "He turned a deaf ear to my advice.",
+    "ja": "彼は私の忠告に耳を貸さなかった。",
+    "target": {
+      "wordId": "w0577",
+      "senseIndex": 0,
+      "tokenIndex": 3
+    },
+    "tokens": [
+      {
+        "t": "He",
+        "pos": "pron"
+      },
+      {
+        "t": "turned",
+        "pos": "v",
+        "tense": "past"
+      },
+      {
+        "t": "a",
+        "pos": "art"
+      },
+      {
+        "t": "deaf",
+        "pos": "adj"
+      },
+      {
+        "t": "ear",
+        "pos": "n"
+      },
+      {
+        "t": "to",
+        "pos": "prep"
+      },
+      {
+        "t": "my",
+        "pos": "pron",
+        "skip": true
+      },
+      {
+        "t": "advice",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 5,
+        "to": 7,
+        "type": "Madj",
+        "label": "前置詞句、ear を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1257",
+    "text": "This bag is made of genuine leather.",
+    "ja": "このかばんは本革でできている。",
+    "target": {
+      "wordId": "w0578",
+      "senseIndex": 0,
+      "tokenIndex": 5
+    },
+    "tokens": [
+      {
+        "t": "This",
+        "pos": "adj",
+        "skip": true
+      },
+      {
+        "t": "bag",
+        "pos": "n"
+      },
+      {
+        "t": "is",
+        "pos": "aux",
+        "tense": "present"
+      },
+      {
+        "t": "made",
+        "pos": "v",
+        "form": "pp"
+      },
+      {
+        "t": "of",
+        "pos": "prep"
+      },
+      {
+        "t": "genuine",
+        "pos": "adj"
+      },
+      {
+        "t": "leather",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 4,
+        "to": 6,
+        "type": "Madv",
+        "label": "前置詞句、made を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1258",
+    "text": "She showed genuine interest in my work.",
+    "ja": "彼女は私の仕事に純粋な興味を示した。",
+    "target": {
+      "wordId": "w0578",
+      "senseIndex": 0,
+      "tokenIndex": 2
+    },
+    "tokens": [
+      {
+        "t": "She",
+        "pos": "pron"
+      },
+      {
+        "t": "showed",
+        "pos": "v",
+        "tense": "past"
+      },
+      {
+        "t": "genuine",
+        "pos": "adj"
+      },
+      {
+        "t": "interest",
+        "pos": "n"
+      },
+      {
+        "t": "in",
+        "pos": "prep"
+      },
+      {
+        "t": "my",
+        "pos": "pron",
+        "skip": true
+      },
+      {
+        "t": "work",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 4,
+        "to": 6,
+        "type": "Madj",
+        "label": "前置詞句、interest を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1259",
+    "text": "Manual labor is physically demanding.",
+    "ja": "肉体労働は体力を要する。",
+    "target": {
+      "wordId": "w0579",
+      "senseIndex": 0,
+      "tokenIndex": 0
+    },
+    "tokens": [
+      {
+        "t": "Manual",
+        "pos": "adj"
+      },
+      {
+        "t": "labor",
+        "pos": "n"
+      },
+      {
+        "t": "is",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "physically",
+        "pos": "adv"
+      },
+      {
+        "t": "demanding",
+        "pos": "adj"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": []
+  },
+  {
+    "id": "s1260",
+    "text": "This car has a manual transmission.",
+    "ja": "この車は手動式の変速機がついている。",
+    "target": {
+      "wordId": "w0579",
+      "senseIndex": 0,
+      "tokenIndex": 4
+    },
+    "tokens": [
+      {
+        "t": "This",
+        "pos": "adj",
+        "skip": true
+      },
+      {
+        "t": "car",
+        "pos": "n"
+      },
+      {
+        "t": "has",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "a",
+        "pos": "art"
+      },
+      {
+        "t": "manual",
+        "pos": "adj"
+      },
+      {
+        "t": "transmission",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": []
+  },
+  {
+    "id": "s1261",
+    "text": "Please read the instruction manual carefully.",
+    "ja": "使用説明書を注意深く読んでください。",
+    "target": {
+      "wordId": "w0579",
+      "senseIndex": 1,
+      "tokenIndex": 4
+    },
+    "tokens": [
+      {
+        "t": "Please",
+        "pos": "adv"
+      },
+      {
+        "t": "read",
+        "pos": "v",
+        "form": "base"
+      },
+      {
+        "t": "the",
+        "pos": "art"
+      },
+      {
+        "t": "instruction",
+        "pos": "n"
+      },
+      {
+        "t": "manual",
+        "pos": "n"
+      },
+      {
+        "t": "carefully",
+        "pos": "adv"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": []
+  },
+  {
+    "id": "s1262",
+    "text": "The company produces mechanical products for farms.",
+    "ja": "その会社は農場向けの機械製品を生産している。",
+    "target": {
+      "wordId": "w0580",
+      "senseIndex": 0,
+      "tokenIndex": 3
+    },
+    "tokens": [
+      {
+        "t": "The",
+        "pos": "art"
+      },
+      {
+        "t": "company",
+        "pos": "n"
+      },
+      {
+        "t": "produces",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "mechanical",
+        "pos": "adj"
+      },
+      {
+        "t": "products",
+        "pos": "n"
+      },
+      {
+        "t": "for",
+        "pos": "prep"
+      },
+      {
+        "t": "farms",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 5,
+        "to": 6,
+        "type": "Madj",
+        "label": "前置詞句、products を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1263",
+    "text": "The accident was caused by a mechanical failure.",
+    "ja": "事故は機械の故障が原因だった。",
+    "target": {
+      "wordId": "w0580",
+      "senseIndex": 0,
+      "tokenIndex": 6
+    },
+    "tokens": [
+      {
+        "t": "The",
+        "pos": "art"
+      },
+      {
+        "t": "accident",
+        "pos": "n"
+      },
+      {
+        "t": "was",
+        "pos": "aux",
+        "tense": "past"
+      },
+      {
+        "t": "caused",
+        "pos": "v",
+        "form": "pp"
+      },
+      {
+        "t": "by",
+        "pos": "prep"
+      },
+      {
+        "t": "a",
+        "pos": "art"
+      },
+      {
+        "t": "mechanical",
+        "pos": "adj"
+      },
+      {
+        "t": "failure",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 4,
+        "to": 7,
+        "type": "Madv",
+        "label": "前置詞句、caused を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1264",
+    "text": "I drink instant coffee in the morning.",
+    "ja": "私は朝、インスタントコーヒーを飲む。",
+    "target": {
+      "wordId": "w0581",
+      "senseIndex": 0,
+      "tokenIndex": 2
+    },
+    "tokens": [
+      {
+        "t": "I",
+        "pos": "pron"
+      },
+      {
+        "t": "drink",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "instant",
+        "pos": "adj"
+      },
+      {
+        "t": "coffee",
+        "pos": "n"
+      },
+      {
+        "t": "in",
+        "pos": "prep"
+      },
+      {
+        "t": "the",
+        "pos": "art"
+      },
+      {
+        "t": "morning",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 4,
+        "to": 6,
+        "type": "Madv",
+        "label": "前置詞句(時)、drink を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1265",
+    "text": "The new song became an instant hit.",
+    "ja": "新曲はたちまちヒットした。",
+    "target": {
+      "wordId": "w0581",
+      "senseIndex": 0,
+      "tokenIndex": 5
+    },
+    "tokens": [
+      {
+        "t": "The",
+        "pos": "art"
+      },
+      {
+        "t": "new",
+        "pos": "adj"
+      },
+      {
+        "t": "song",
+        "pos": "n"
+      },
+      {
+        "t": "became",
+        "pos": "v",
+        "tense": "past"
+      },
+      {
+        "t": "an",
+        "pos": "art"
+      },
+      {
+        "t": "instant",
+        "pos": "adj"
+      },
+      {
+        "t": "hit",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": []
+  },
+  {
+    "id": "s1266",
+    "text": "For an instant, I thought I saw a ghost.",
+    "ja": "一瞬、幽霊を見たのかと思った。",
+    "target": {
+      "wordId": "w0581",
+      "senseIndex": 1,
+      "tokenIndex": 2
+    },
+    "tokens": [
+      {
+        "t": "For",
+        "pos": "prep"
+      },
+      {
+        "t": "an",
+        "pos": "art"
+      },
+      {
+        "t": "instant",
+        "pos": "n"
+      },
+      {
+        "t": ",",
+        "pos": "punct"
+      },
+      {
+        "t": "I",
+        "pos": "pron"
+      },
+      {
+        "t": "thought",
+        "pos": "v",
+        "tense": "past"
+      },
+      {
+        "t": "I",
+        "pos": "pron"
+      },
+      {
+        "t": "saw",
+        "pos": "v",
+        "tense": "past"
+      },
+      {
+        "t": "a",
+        "pos": "art"
+      },
+      {
+        "t": "ghost",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 0,
+        "to": 2,
+        "type": "Madv",
+        "label": "前置詞句、thought を修飾"
+      },
+      {
+        "from": 6,
+        "to": 9,
+        "type": "N",
+        "label": "名詞節(that省略)、thought の目的語"
+      }
+    ]
+  },
+  {
+    "id": "s1267",
+    "text": "She smiled the instant that she saw him.",
+    "ja": "彼女は彼を見たとたん微笑んだ。",
+    "target": {
+      "wordId": "w0581",
+      "senseIndex": 1,
+      "tokenIndex": 3
+    },
+    "tokens": [
+      {
+        "t": "She",
+        "pos": "pron"
+      },
+      {
+        "t": "smiled",
+        "pos": "v",
+        "tense": "past"
+      },
+      {
+        "t": "the",
+        "pos": "art"
+      },
+      {
+        "t": "instant",
+        "pos": "n"
+      },
+      {
+        "t": "that",
+        "pos": "conj"
+      },
+      {
+        "t": "she",
+        "pos": "pron"
+      },
+      {
+        "t": "saw",
+        "pos": "v",
+        "tense": "past"
+      },
+      {
+        "t": "him",
+        "pos": "pron"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 2,
+        "to": 7,
+        "type": "Madv",
+        "label": "副詞節(the instant that…)、smiled を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1268",
+    "text": "We have a spare bedroom for guests.",
+    "ja": "私たちには客用の予備の寝室がある。",
+    "target": {
+      "wordId": "w0582",
+      "senseIndex": 0,
+      "tokenIndex": 3
+    },
+    "tokens": [
+      {
+        "t": "We",
+        "pos": "pron"
+      },
+      {
+        "t": "have",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "a",
+        "pos": "art"
+      },
+      {
+        "t": "spare",
+        "pos": "adj"
+      },
+      {
+        "t": "bedroom",
+        "pos": "n"
+      },
+      {
+        "t": "for",
+        "pos": "prep"
+      },
+      {
+        "t": "guests",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 5,
+        "to": 6,
+        "type": "Madj",
+        "label": "前置詞句、bedroom を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1269",
+    "text": "I do not have much spare time these days.",
+    "ja": "最近は余暇があまりない。",
+    "target": {
+      "wordId": "w0582",
+      "senseIndex": 0,
+      "tokenIndex": 5
+    },
+    "tokens": [
+      {
+        "t": "I",
+        "pos": "pron"
+      },
+      {
+        "t": "do",
+        "pos": "aux",
+        "tense": "present"
+      },
+      {
+        "t": "not",
+        "pos": "adv"
+      },
+      {
+        "t": "have",
+        "pos": "v",
+        "form": "base"
+      },
+      {
+        "t": "much",
+        "pos": "adj",
+        "skip": true
+      },
+      {
+        "t": "spare",
+        "pos": "adj"
+      },
+      {
+        "t": "time",
+        "pos": "n"
+      },
+      {
+        "t": "these",
+        "pos": "adj",
+        "skip": true
+      },
+      {
+        "t": "days",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": []
+  },
+  {
+    "id": "s1270",
+    "text": "Always keep a spare in your car.",
+    "ja": "いつも車にスペアを積んでおきなさい。",
+    "target": {
+      "wordId": "w0582",
+      "senseIndex": 1,
+      "tokenIndex": 3
+    },
+    "tokens": [
+      {
+        "t": "Always",
+        "pos": "adv"
+      },
+      {
+        "t": "keep",
+        "pos": "v",
+        "form": "base"
+      },
+      {
+        "t": "a",
+        "pos": "art"
+      },
+      {
+        "t": "spare",
+        "pos": "n"
+      },
+      {
+        "t": "in",
+        "pos": "prep"
+      },
+      {
+        "t": "your",
+        "pos": "pron",
+        "skip": true
+      },
+      {
+        "t": "car",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 4,
+        "to": 6,
+        "type": "Madv",
+        "label": "前置詞句(場所)、keep を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1271",
+    "text": "Can you spare a few minutes for me?",
+    "ja": "少し時間を割いてもらえますか。",
+    "target": {
+      "wordId": "w0582",
+      "senseIndex": 2,
+      "tokenIndex": 2
+    },
+    "tokens": [
+      {
+        "t": "Can",
+        "pos": "aux",
+        "tense": "present"
+      },
+      {
+        "t": "you",
+        "pos": "pron"
+      },
+      {
+        "t": "spare",
+        "pos": "v",
+        "form": "base"
+      },
+      {
+        "t": "a",
+        "pos": "art"
+      },
+      {
+        "t": "few",
+        "pos": "adj",
+        "skip": true
+      },
+      {
+        "t": "minutes",
+        "pos": "n"
+      },
+      {
+        "t": "for",
+        "pos": "prep"
+      },
+      {
+        "t": "me",
+        "pos": "pron"
+      },
+      {
+        "t": "?",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 6,
+        "to": 7,
+        "type": "Madv",
+        "label": "前置詞句、spare を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1272",
+    "text": "Children become immune to the disease after the vaccination.",
+    "ja": "子供はワクチン接種後にその病気に対して免疫を持つようになる。",
+    "target": {
+      "wordId": "w0583",
+      "senseIndex": 0,
+      "tokenIndex": 2
+    },
+    "tokens": [
+      {
+        "t": "Children",
+        "pos": "n"
+      },
+      {
+        "t": "become",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "immune",
+        "pos": "adj"
+      },
+      {
+        "t": "to",
+        "pos": "prep"
+      },
+      {
+        "t": "the",
+        "pos": "art"
+      },
+      {
+        "t": "disease",
+        "pos": "n"
+      },
+      {
+        "t": "after",
+        "pos": "prep"
+      },
+      {
+        "t": "the",
+        "pos": "art"
+      },
+      {
+        "t": "vaccination",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 3,
+        "to": 5,
+        "type": "Madv",
+        "label": "前置詞句、immune を修飾"
+      },
+      {
+        "from": 6,
+        "to": 8,
+        "type": "Madv",
+        "label": "前置詞句(時)、become を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1273",
+    "text": "The immune system protects the body from germs.",
+    "ja": "免疫系は体を細菌から守る。",
+    "target": {
+      "wordId": "w0583",
+      "senseIndex": 0,
+      "tokenIndex": 1
+    },
+    "tokens": [
+      {
+        "t": "The",
+        "pos": "art"
+      },
+      {
+        "t": "immune",
+        "pos": "adj"
+      },
+      {
+        "t": "system",
+        "pos": "n"
+      },
+      {
+        "t": "protects",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "the",
+        "pos": "art"
+      },
+      {
+        "t": "body",
+        "pos": "n"
+      },
+      {
+        "t": "from",
+        "pos": "prep"
+      },
+      {
+        "t": "germs",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 6,
+        "to": 7,
+        "type": "Madv",
+        "label": "前置詞句、protects を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1274",
+    "text": "She faced the harsh reality of life.",
+    "ja": "彼女は人生の厳しい現実に直面した。",
+    "target": {
+      "wordId": "w0584",
+      "senseIndex": 0,
+      "tokenIndex": 3
+    },
+    "tokens": [
+      {
+        "t": "She",
+        "pos": "pron"
+      },
+      {
+        "t": "faced",
+        "pos": "v",
+        "tense": "past"
+      },
+      {
+        "t": "the",
+        "pos": "art"
+      },
+      {
+        "t": "harsh",
+        "pos": "adj"
+      },
+      {
+        "t": "reality",
+        "pos": "n"
+      },
+      {
+        "t": "of",
+        "pos": "prep"
+      },
+      {
+        "t": "life",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 5,
+        "to": 6,
+        "type": "Madj",
+        "label": "前置詞句、reality を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1275",
+    "text": "The harsh winter killed many animals.",
+    "ja": "厳しい冬で多くの動物が死んだ。",
+    "target": {
+      "wordId": "w0584",
+      "senseIndex": 0,
+      "tokenIndex": 1
+    },
+    "tokens": [
+      {
+        "t": "The",
+        "pos": "art"
+      },
+      {
+        "t": "harsh",
+        "pos": "adj"
+      },
+      {
+        "t": "winter",
+        "pos": "n"
+      },
+      {
+        "t": "killed",
+        "pos": "v",
+        "tense": "past"
+      },
+      {
+        "t": "many",
+        "pos": "adj",
+        "skip": true
+      },
+      {
+        "t": "animals",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": []
+  },
+  {
+    "id": "s1276",
+    "text": "The decision was the result of collective effort.",
+    "ja": "その決定は集団の努力の結果だった。",
+    "target": {
+      "wordId": "w0585",
+      "senseIndex": 0,
+      "tokenIndex": 6
+    },
+    "tokens": [
+      {
+        "t": "The",
+        "pos": "art"
+      },
+      {
+        "t": "decision",
+        "pos": "n"
+      },
+      {
+        "t": "was",
+        "pos": "v",
+        "tense": "past"
+      },
+      {
+        "t": "the",
+        "pos": "art"
+      },
+      {
+        "t": "result",
+        "pos": "n"
+      },
+      {
+        "t": "of",
+        "pos": "prep"
+      },
+      {
+        "t": "collective",
+        "pos": "adj"
+      },
+      {
+        "t": "effort",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 5,
+        "to": 7,
+        "type": "Madj",
+        "label": "前置詞句、result を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1277",
+    "text": "The collective wisdom of the group solved the problem.",
+    "ja": "集団の知恵が問題を解決した。",
+    "target": {
+      "wordId": "w0585",
+      "senseIndex": 0,
+      "tokenIndex": 1
+    },
+    "tokens": [
+      {
+        "t": "The",
+        "pos": "art"
+      },
+      {
+        "t": "collective",
+        "pos": "adj"
+      },
+      {
+        "t": "wisdom",
+        "pos": "n"
+      },
+      {
+        "t": "of",
+        "pos": "prep"
+      },
+      {
+        "t": "the",
+        "pos": "art"
+      },
+      {
+        "t": "group",
+        "pos": "n"
+      },
+      {
+        "t": "solved",
+        "pos": "v",
+        "tense": "past"
+      },
+      {
+        "t": "the",
+        "pos": "art"
+      },
+      {
+        "t": "problem",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 3,
+        "to": 5,
+        "type": "Madj",
+        "label": "前置詞句、wisdom を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1278",
+    "text": "The artists formed a collective to share studio space.",
+    "ja": "芸術家たちはスタジオを共有するための共同体を作った。",
+    "target": {
+      "wordId": "w0585",
+      "senseIndex": 1,
+      "tokenIndex": 4
+    },
+    "tokens": [
+      {
+        "t": "The",
+        "pos": "art"
+      },
+      {
+        "t": "artists",
+        "pos": "n"
+      },
+      {
+        "t": "formed",
+        "pos": "v",
+        "tense": "past"
+      },
+      {
+        "t": "a",
+        "pos": "art"
+      },
+      {
+        "t": "collective",
+        "pos": "n"
+      },
+      {
+        "t": "to",
+        "pos": "to"
+      },
+      {
+        "t": "share",
+        "pos": "v",
+        "form": "base"
+      },
+      {
+        "t": "studio",
+        "pos": "n"
+      },
+      {
+        "t": "space",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 5,
+        "to": 8,
+        "type": "Madv",
+        "label": "不定詞句(目的)、formed を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1279",
+    "text": "It is inevitable that prices will rise.",
+    "ja": "物価が上がることは避けられない。",
+    "target": {
+      "wordId": "w0586",
+      "senseIndex": 0,
+      "tokenIndex": 2
+    },
+    "tokens": [
+      {
+        "t": "It",
+        "pos": "pron"
+      },
+      {
+        "t": "is",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "inevitable",
+        "pos": "adj"
+      },
+      {
+        "t": "that",
+        "pos": "conj"
+      },
+      {
+        "t": "prices",
+        "pos": "n"
+      },
+      {
+        "t": "will",
+        "pos": "aux",
+        "tense": "present"
+      },
+      {
+        "t": "rise",
+        "pos": "v",
+        "form": "base"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 3,
+        "to": 6,
+        "type": "N",
+        "label": "名詞節(that節)、真主語"
+      }
+    ]
+  },
+  {
+    "id": "s1280",
+    "text": "Change is inevitable in any society.",
+    "ja": "変化はどんな社会でも避けられない。",
+    "target": {
+      "wordId": "w0586",
+      "senseIndex": 0,
+      "tokenIndex": 2
+    },
+    "tokens": [
+      {
+        "t": "Change",
+        "pos": "n"
+      },
+      {
+        "t": "is",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "inevitable",
+        "pos": "adj"
+      },
+      {
+        "t": "in",
+        "pos": "prep"
+      },
+      {
+        "t": "any",
+        "pos": "adj",
+        "skip": true
+      },
+      {
+        "t": "society",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 3,
+        "to": 5,
+        "type": "Madv",
+        "label": "前置詞句、inevitable を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1281",
+    "text": "The war had a profound effect on society.",
+    "ja": "戦争は社会に重大な影響を与えた。",
+    "target": {
+      "wordId": "w0587",
+      "senseIndex": 0,
+      "tokenIndex": 4
+    },
+    "tokens": [
+      {
+        "t": "The",
+        "pos": "art"
+      },
+      {
+        "t": "war",
+        "pos": "n"
+      },
+      {
+        "t": "had",
+        "pos": "v",
+        "tense": "past"
+      },
+      {
+        "t": "a",
+        "pos": "art"
+      },
+      {
+        "t": "profound",
+        "pos": "adj"
+      },
+      {
+        "t": "effect",
+        "pos": "n"
+      },
+      {
+        "t": "on",
+        "pos": "prep"
+      },
+      {
+        "t": "society",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 6,
+        "to": 7,
+        "type": "Madj",
+        "label": "前置詞句、effect を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1282",
+    "text": "His knowledge of music is profound.",
+    "ja": "彼の音楽の知識は深い。",
+    "target": {
+      "wordId": "w0587",
+      "senseIndex": 0,
+      "tokenIndex": 5
+    },
+    "tokens": [
+      {
+        "t": "His",
+        "pos": "pron",
+        "skip": true
+      },
+      {
+        "t": "knowledge",
+        "pos": "n"
+      },
+      {
+        "t": "of",
+        "pos": "prep"
+      },
+      {
+        "t": "music",
+        "pos": "n"
+      },
+      {
+        "t": "is",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "profound",
+        "pos": "adj"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 2,
+        "to": 3,
+        "type": "Madj",
+        "label": "前置詞句、knowledge を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1283",
+    "text": "He has a steady job at a bank.",
+    "ja": "彼は銀行で安定した仕事に就いている。",
+    "target": {
+      "wordId": "w0588",
+      "senseIndex": 0,
+      "tokenIndex": 3
+    },
+    "tokens": [
+      {
+        "t": "He",
+        "pos": "pron"
+      },
+      {
+        "t": "has",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "a",
+        "pos": "art"
+      },
+      {
+        "t": "steady",
+        "pos": "adj"
+      },
+      {
+        "t": "job",
+        "pos": "n"
+      },
+      {
+        "t": "at",
+        "pos": "prep"
+      },
+      {
+        "t": "a",
+        "pos": "art"
+      },
+      {
+        "t": "bank",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 5,
+        "to": 7,
+        "type": "Madj",
+        "label": "前置詞句、job を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1284",
+    "text": "The company showed steady growth last year.",
+    "ja": "会社は昨年着実な成長を示した。",
+    "target": {
+      "wordId": "w0588",
+      "senseIndex": 0,
+      "tokenIndex": 3
+    },
+    "tokens": [
+      {
+        "t": "The",
+        "pos": "art"
+      },
+      {
+        "t": "company",
+        "pos": "n"
+      },
+      {
+        "t": "showed",
+        "pos": "v",
+        "tense": "past"
+      },
+      {
+        "t": "steady",
+        "pos": "adj"
+      },
+      {
+        "t": "growth",
+        "pos": "n"
+      },
+      {
+        "t": "last",
+        "pos": "adj",
+        "skip": true
+      },
+      {
+        "t": "year",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": []
+  },
+  {
+    "id": "s1285",
+    "text": "She steadied herself by holding the railing.",
+    "ja": "彼女は手すりをつかんで体を安定させた。",
+    "target": {
+      "wordId": "w0588",
+      "senseIndex": 1,
+      "tokenIndex": 1
+    },
+    "tokens": [
+      {
+        "t": "She",
+        "pos": "pron"
+      },
+      {
+        "t": "steadied",
+        "pos": "v",
+        "tense": "past"
+      },
+      {
+        "t": "herself",
+        "pos": "pron"
+      },
+      {
+        "t": "by",
+        "pos": "prep"
+      },
+      {
+        "t": "holding",
+        "pos": "v",
+        "form": "ing"
+      },
+      {
+        "t": "the",
+        "pos": "art"
+      },
+      {
+        "t": "railing",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 3,
+        "to": 6,
+        "type": "Madv",
+        "label": "前置詞句(手段)、steadied を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1286",
+    "text": "Is Tom your steady?",
+    "ja": "トムはあなたの決まった恋人なの?",
+    "target": {
+      "wordId": "w0588",
+      "senseIndex": 2,
+      "tokenIndex": 3
+    },
+    "tokens": [
+      {
+        "t": "Is",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "Tom",
+        "pos": "n"
+      },
+      {
+        "t": "your",
+        "pos": "pron",
+        "skip": true
+      },
+      {
+        "t": "steady",
+        "pos": "n"
+      },
+      {
+        "t": "?",
+        "pos": "punct"
+      }
+    ],
+    "chunks": []
+  },
+  {
+    "id": "s1287",
+    "text": "She is mature for her age.",
+    "ja": "彼女は年齢のわりに大人びている。",
+    "target": {
+      "wordId": "w0589",
+      "senseIndex": 0,
+      "tokenIndex": 2
+    },
+    "tokens": [
+      {
+        "t": "She",
+        "pos": "pron"
+      },
+      {
+        "t": "is",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "mature",
+        "pos": "adj"
+      },
+      {
+        "t": "for",
+        "pos": "prep"
+      },
+      {
+        "t": "her",
+        "pos": "pron",
+        "skip": true
+      },
+      {
+        "t": "age",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 3,
+        "to": 5,
+        "type": "Madv",
+        "label": "前置詞句、mature を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1288",
+    "text": "People of mature years often enjoy a quiet life.",
+    "ja": "熟年の人々はしばしば静かな生活を楽しむ。",
+    "target": {
+      "wordId": "w0589",
+      "senseIndex": 0,
+      "tokenIndex": 2
+    },
+    "tokens": [
+      {
+        "t": "People",
+        "pos": "n"
+      },
+      {
+        "t": "of",
+        "pos": "prep"
+      },
+      {
+        "t": "mature",
+        "pos": "adj"
+      },
+      {
+        "t": "years",
+        "pos": "n"
+      },
+      {
+        "t": "often",
+        "pos": "adv"
+      },
+      {
+        "t": "enjoy",
+        "pos": "v",
+        "tense": "present"
+      },
+      {
+        "t": "a",
+        "pos": "art"
+      },
+      {
+        "t": "quiet",
+        "pos": "adj"
+      },
+      {
+        "t": "life",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 1,
+        "to": 3,
+        "type": "Madj",
+        "label": "前置詞句、People を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1289",
+    "text": "The wine is matured in oak barrels for ten years.",
+    "ja": "そのワインはオーク樽で10年熟成される。",
+    "target": {
+      "wordId": "w0589",
+      "senseIndex": 1,
+      "tokenIndex": 3
+    },
+    "tokens": [
+      {
+        "t": "The",
+        "pos": "art"
+      },
+      {
+        "t": "wine",
+        "pos": "n"
+      },
+      {
+        "t": "is",
+        "pos": "aux",
+        "tense": "present"
+      },
+      {
+        "t": "matured",
+        "pos": "v",
+        "form": "pp"
+      },
+      {
+        "t": "in",
+        "pos": "prep"
+      },
+      {
+        "t": "oak",
+        "pos": "n"
+      },
+      {
+        "t": "barrels",
+        "pos": "n"
+      },
+      {
+        "t": "for",
+        "pos": "prep"
+      },
+      {
+        "t": "ten",
+        "pos": "adj",
+        "skip": true
+      },
+      {
+        "t": "years",
+        "pos": "n"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": [
+      {
+        "from": 4,
+        "to": 6,
+        "type": "Madv",
+        "label": "前置詞句、matured を修飾"
+      },
+      {
+        "from": 7,
+        "to": 9,
+        "type": "Madv",
+        "label": "前置詞句(期間)、matured を修飾"
+      }
+    ]
+  },
+  {
+    "id": "s1290",
+    "text": "She bowed politely, and he did likewise.",
+    "ja": "彼女は丁寧にお辞儀をし、彼も同様にした。",
+    "target": {
+      "wordId": "w0590",
+      "senseIndex": 0,
+      "tokenIndex": 7
+    },
+    "tokens": [
+      {
+        "t": "She",
+        "pos": "pron"
+      },
+      {
+        "t": "bowed",
+        "pos": "v",
+        "tense": "past"
+      },
+      {
+        "t": "politely",
+        "pos": "adv"
+      },
+      {
+        "t": ",",
+        "pos": "punct"
+      },
+      {
+        "t": "and",
+        "pos": "conj"
+      },
+      {
+        "t": "he",
+        "pos": "pron"
+      },
+      {
+        "t": "did",
+        "pos": "v",
+        "tense": "past"
+      },
+      {
+        "t": "likewise",
+        "pos": "adv"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": []
+  },
+  {
+    "id": "s1291",
+    "text": "Please treat others kindly and expect them to do likewise.",
+    "ja": "他人に親切にし、相手にも同じようにしてくれることを期待しなさい。",
+    "target": {
+      "wordId": "w0590",
+      "senseIndex": 0,
+      "tokenIndex": 9
+    },
+    "tokens": [
+      {
+        "t": "Please",
+        "pos": "adv"
+      },
+      {
+        "t": "treat",
+        "pos": "v",
+        "form": "base"
+      },
+      {
+        "t": "others",
+        "pos": "pron"
+      },
+      {
+        "t": "kindly",
+        "pos": "adv"
+      },
+      {
+        "t": "and",
+        "pos": "conj"
+      },
+      {
+        "t": "expect",
+        "pos": "v",
+        "form": "base"
+      },
+      {
+        "t": "them",
+        "pos": "pron"
+      },
+      {
+        "t": "to",
+        "pos": "to"
+      },
+      {
+        "t": "do",
+        "pos": "v",
+        "form": "base"
+      },
+      {
+        "t": "likewise",
+        "pos": "adv"
+      },
+      {
+        "t": ".",
+        "pos": "punct"
+      }
+    ],
+    "chunks": []
   }
 ]

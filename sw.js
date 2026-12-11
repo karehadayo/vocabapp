@@ -1,5 +1,5 @@
 // 単語アプリ Service Worker: オフライン対応。ネットワーク優先(短いタイムアウト) + キャッシュ代替。
-const VERSION = '2026.12.04-4';
+const VERSION = '2026.12.11-1';
 const CACHE = 'vh-' + VERSION;
 const SHELL = [
   './', 'index.html', 'manifest.json', 'css/app.css',
