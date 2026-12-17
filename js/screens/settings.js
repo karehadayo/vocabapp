@@ -6,6 +6,7 @@ import { speak, voiceList, hasTTS, canRecognize } from '../audio.js';
 import { icon, acts, toast, confirmDlg, dialog, sheet, alertDlg } from '../ui.js';
 import * as stats from '../stats.js';
 import * as cloud from '../cloud.js';
+import { showPatchNotes } from '../patchnotes.js';
 
 const seg = (k, opts, num = false) => `<div class="seg" role="group">${opts.map(([v, l]) => `<button class="${String(cfg[k]) === String(v) ? 'on' : ''}" data-act="set" data-k="${k}" data-v="${v}" ${num ? 'data-n="1"' : ''}>${l}</button>`).join('')}</div>`;
 const tog = (k, label, sub = '') => `<label class="swrow"><span>${label}${sub ? `<small>${sub}</small>` : ''}</span><input type="checkbox" class="sw" data-act="tog" data-on="change" data-k="${k}" ${cfg[k] ? 'checked' : ''}></label>`;
@@ -88,6 +89,7 @@ export function mount({ d, decks, view, setTop, host }) {
     <h3 class="h3">このアプリ</h3><div class="card pad sgroup">
       <div class="srow inline"><span>バージョン</span><b>${esc(VERSION)}</b></div>
       <div class="srow inline"><span>収録語数</span><span class="muted">${decks.map(x => `${esc(x.name)} ${fmtNum(x.words.length)}語`).join(' / ')}</span></div>
+      <button class="btn sec blk" data-act="patchnotes">${icon('info', 18)} パッチノート</button>
       <button class="btn sec blk" data-act="check-update">アップデートを確認</button>
       <button class="btn sec blk" data-act="shortcuts">${icon('info', 18)} キーボードショートカット</button>
     </div>`;
@@ -140,6 +142,7 @@ export function mount({ d, decks, view, setTop, host }) {
     'reset-deck': async () => { if (!await confirmDlg(`${d.name}の学習記録をリセット`, '習熟度・間違いの記録を消します。お気に入りとメモは残ります。', 'リセット', true)) return; resetDeck(d.id); toast('リセットしました'); rerender(); },
     'reset-all': async () => { if (!await confirmDlg('すべてのデータを初期化', '学習記録・設定・お気に入り・メモ・統計をすべて消します。', '初期化する', true)) return; resetAll(); host.applyTheme(); toast('初期化しました'); rerender(); },
     'check-update': async () => { try { const r = await navigator.serviceWorker.getRegistration(); if (r) { await r.update(); toast(r.waiting || r.installing ? '新しいバージョンを取得しました' : '最新のバージョンです', { kind: 'ok' }); } else toast('更新を確認できませんでした'); } catch (e) { toast('更新を確認できませんでした(オフライン?)', { kind: 'ng' }); } },
+    patchnotes: () => showPatchNotes(),
     shortcuts: () => alertDlg('キーボードショートカット', '<ul class="kbd"><li><kbd>1</kbd>〜<kbd>4</kbd> 選択肢を選ぶ</li><li><kbd>Enter</kbd> 決定 / 次へ</li><li><kbd>Space</kbd> 音声をもう一度</li><li><kbd>Tab</kbd> ヒント(入力問題)</li><li><kbd>Space</kbd> カードをめくる</li><li><kbd>1</kbd>〜<kbd>4</kbd> カードの評価(めくった後)</li><li><kbd>←</kbd><kbd>→</kbd> もう一度 / 良い</li><li><kbd>Esc</kbd> 中断</li></ul>'),
   });
   function authSheet(mode) {

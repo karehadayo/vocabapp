@@ -316,3 +316,11 @@ button{-webkit-touch-callout:none}
 
 .acct-in{width:100%;border:1px solid var(--bd2);background:var(--surface);border-radius:14px;padding:12px;font-size:1rem;margin-bottom:10px}.acct-in:focus{outline:none;border-color:var(--ac);box-shadow:0 0 0 3px var(--acs)}
 .acct-err{color:var(--ng);font-size:.85rem;min-height:1.2em;margin:-2px 0 8px}.acct-who{display:flex;align-items:center;gap:10px;font-weight:700}.acct-who .dot{width:10px;height:10px;border-radius:50%;background:var(--ok);flex:none}.acct-who .dot.off{background:var(--mut)}
+
+/* パッチノート */
+.dlg-b:has(.pn){margin-bottom:14px}.pn{max-height:52vh;overflow:auto;text-align:left;color:var(--fg,inherit)}
+.pn section+section{margin-top:16px;padding-top:12px;border-top:1px solid var(--bd,rgba(128,128,128,.25))}
+.pn h4{font-size:1rem;margin:0 0 8px;display:flex;align-items:baseline;gap:8px}.pn h4 span{font-size:.75rem;font-weight:400;color:var(--mut)}
+.pn ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}.pn li{font-size:.9rem;line-height:1.55}
+.pn-tag{font-style:normal;font-size:.68rem;font-weight:700;padding:1px 7px;border-radius:99px;margin-right:6px;color:#fff;background:var(--ac);vertical-align:1px}
+.pn-tag.add{background:#16a34a}.pn-tag.fix{background:#d97706}.pn-tag.chg{background:#7c3aed}

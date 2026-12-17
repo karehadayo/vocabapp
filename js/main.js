@@ -18,6 +18,7 @@ import * as settings from './screens/settings.js';
 import * as notebook from './screens/notebook.js';
 import { mountGrammar, mountExtra } from './screens/grammar.js';
 import { openScope } from './screens/scope.js';
+import { maybeShowPatchNotes } from './patchnotes.js';
 
 const { cfg } = store;
 const DECKS = { eng, kobun };
@@ -166,6 +167,7 @@ function ensure(id) {
   return loading[id];
 }
 async function boot() {
+  const fresh = store.allKeys().length === 0;
   store.migrate(); applyTheme();
   matchMedia('(prefers-color-scheme: dark)').addEventListener('change', applyTheme);
   bindDelegation(document.body);
@@ -189,6 +191,7 @@ async function boot() {
   route();
   cloud.init({ onPulled: () => route(), busy: () => session.active() });
   registerSW();
+  maybeShowPatchNotes(fresh);
 }
 function registerSW() {
   if (!('serviceWorker' in navigator) || location.protocol === 'file:') return;
