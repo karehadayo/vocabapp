@@ -1,7 +1,7 @@
 // 設定画面(表示・学習・音・データ)
 import { esc, download, readFile, fmtNum } from '../util.js';
 import { cfg, set, exportAll, importAll, restoreSnapshot, hasSnapshot, resetDeck, resetAll, storageInfo, VERSION, load, save, srsMap, igns, favs, notes } from '../store.js';
-import { levelOf, LV } from '../srs.js';
+import { LV, gradeId } from '../grade.js';
 import { speak, voiceList, hasTTS, canRecognize } from '../audio.js';
 import { icon, acts, toast, confirmDlg, dialog, sheet, alertDlg } from '../ui.js';
 import * as stats from '../stats.js';
@@ -49,6 +49,7 @@ export function mount({ d, decks, view, setTop, host }) {
     <h3 class="h3">学習</h3><div class="card pad sgroup">
       <div class="srow"><span>1日の目標(問題数)</span>${seg('goal', [[10, '10'], [20, '20'], [30, '30'], [50, '50'], [100, '100']], true)}</div>
       <div class="srow"><span>1日の新しい単語</span>${seg('newPerDay', [[5, '5'], [10, '10'], [15, '15'], [20, '20'], [30, '30']], true)}</div>
+      <div class="srow"><span>定着テストの曜日</span>${seg('ckDay', [[1, '月'], [2, '火'], [3, '水'], [4, '木'], [5, '金'], [6, '土'], [0, '日']], true)}</div>
       <div class="srow"><span>1回の問題数</span>${seg('len', [[5, '5'], [10, '10'], [20, '20'], [30, '30'], [50, '50']], true)}</div>
       <div class="srow"><span>新しい単語の順番</span>${seg('order', [['no', '番号順'], ['random', 'ランダム']])}</div>
       <div class="srow"><span>意味テストの方向</span>${seg('dir', [['ej', d.id === 'eng' ? '英→日' : '古→現'], ['je', d.id === 'eng' ? '日→英' : '現→古'], ['mix', 'ミックス']])}</div>
@@ -135,7 +136,7 @@ export function mount({ d, decks, view, setTop, host }) {
     'bk-csv': () => {
       const Pm = srsMap(d.id), I = igns(d.id), q = s => '"' + String(s ?? '').replace(/"/g, '""') + '"', rows = [['番号', '単語', '読み/発音', '意味', 'セクション', '状態', '次回復習日', '出題回数', '正解数', '正答率(%)', '間違い回数', 'お気に入り', 'メモ'].map(q).join(',')];
       const nt = notes(d.id), F = favs(d.id);
-      [...d.items].sort((a, b) => (d.numberOf(a.w) || 1e9) - (d.numberOf(b.w) || 1e9) || a.i - b.i).forEach(it => { const r = Pm[it.key], lv = I.has(it.wid) ? '除外' : LV[levelOf(r)].name; rows.push([d.numberOf(it.w) || '', d.title(it.w), d.sub(it.w), d.mean(it), d.sectionTitle(d.sectionOf(it.w)), lv, r ? new Date(r.due).toLocaleDateString('ja-JP') : '', r ? r.t || 0 : 0, r ? r.c || 0 : 0, r && r.t ? Math.round((r.c || 0) / r.t * 100) : '', r ? r.wrong || 0 : 0, F.has(it.wid) ? '★' : '', nt[it.wid] || ''].map(q).join(',')); });
+      [...d.items].sort((a, b) => (d.numberOf(a.w) || 1e9) - (d.numberOf(b.w) || 1e9) || a.i - b.i).forEach(it => { const r = Pm[it.key], lv = I.has(it.wid) ? '除外' : LV[gradeId(d, it.wid)].label; rows.push([d.numberOf(it.w) || '', d.title(it.w), d.sub(it.w), d.mean(it), d.sectionTitle(d.sectionOf(it.w)), lv, r ? new Date(r.due).toLocaleDateString('ja-JP') : '', r ? r.t || 0 : 0, r ? r.c || 0 : 0, r && r.t ? Math.round((r.c || 0) / r.t * 100) : '', r ? r.wrong || 0 : 0, F.has(it.wid) ? '★' : '', nt[it.wid] || ''].map(q).join(',')); });
       download(`vocab-${d.id}-progress-${new Date().toISOString().slice(0, 10)}.csv`, '\ufeff' + rows.join('\r\n'), 'text/csv;charset=utf-8'); toast('CSVを書き出しました', { kind: 'ok' });
     },
     'bk-undo': async () => { if (!await confirmDlg('直前の状態に戻す', '最後の「復元」や「リセット」の前の状態に戻します。', '戻す')) return; try { restoreSnapshot(); host.applyTheme(); toast('元に戻しました', { kind: 'ok' }); rerender(); } catch (e) { toast(e.message, { kind: 'ng' }); } },

@@ -1,6 +1,7 @@
 // セッション(出題→解答→フィードバック→結果)の実行エンジン
 import { cfg, favs, igns, notes, saveNotes, srsMap, saveSrs, pset } from './store.js';
 import { schedule, levelOf, preview } from './srs.js';
+import { touch as touchGrade, gradeId, LV } from './grade.js';
 import * as stats from './stats.js';
 import { speak, stopSpeak, sfx, haptic, recognize, canRecognize, hasTTS } from './audio.js';
 import { esc, shuffle, normEn, lev, diffHTML, fmtDur, pct, sleep } from './util.js';
@@ -122,7 +123,7 @@ function drawOrder(q) {
 function renderFlash(q) {
   const it = q.item, rec = srsMap(S.deck.id)[it.key];
   S.flipped = false;
-  frame(`<div class="fwrap"><div class="fcard" id="fcard" data-act="s-flip" role="button" tabindex="0" aria-label="カードをめくる"><div class="finner"><div class="face front"><span class="qtag">${rec ? esc(['', '学習中', '復習中', '習得'][levelOf(rec)]) : '新規'}</span>${S.deck.flashFace(it, 'front')}<small class="fhint">タップでめくる</small></div><div class="face back">${S.deck.flashFace(it, 'back')}</div></div></div></div><div id="fb"></div>`,
+  frame(`<div class="fwrap"><div class="fcard" id="fcard" data-act="s-flip" role="button" tabindex="0" aria-label="カードをめくる"><div class="finner"><div class="face front"><span class="qtag">${rec ? esc(LV[gradeId(S.deck, it.wid)].label) : '新規'}</span>${S.deck.flashFace(it, 'front')}<small class="fhint">タップでめくる</small></div><div class="face back">${S.deck.flashFace(it, 'back')}</div></div></div></div><div id="fb"></div>`,
     `<button class="btn pri lg blk" data-act="s-flip">答えを見る</button>`);
   const c = $('#fcard'); attachSwipe(c);
   if (cfg.flashSide !== 'back' && cfg.autoSpeak && tts()) speak(S.deck.speakText(it.w), { lang: lang() });
@@ -258,7 +259,9 @@ function record(ok, info = {}) {
     let g = info.grade != null ? info.grade : ok ? (info.hinted ? 1 : (q.typed && ms < 8000 ? 3 : 2)) : 0;
     if (!had && !wordHas) stats.logNew(d.id, 1);
     Pm[q.key] = schedule(Pm[q.key], g); saveSrs(d.id);
+    touchGrade(d, q.wid);   // 新出(C)の語は、学習したら B(定着中)になる
   }
+  if (first && S.onAnswer) { try { S.onAnswer({ q, e, ok, info }); } catch (err) { console.error(err); } }
   stats.logAnswer({ deck: d.id, mode: q.mode, ok, ms, xp });
   if (first) { if (ok) S.ok++; if (info.skipFeedback) { S.results.push({ q, ok, given: '' }); if (!ok) { const mk = q.wid != null ? q.wid : q.key; if (!S.missed.has(mk)) S.missed.set(mk, { q, e }); } } }
   if (!ok && cfg.retry && !S.exam && !S.ta && (e.retry || 0) < 2 && q.type !== 'speak') {
@@ -301,25 +304,27 @@ function finish() {
   const acc = S.ta ? null : pct(S.ok, Math.max(1, S.firstTotal));
   const perfect = !S.ta && S.firstTotal >= 10 && S.ok === S.firstTotal && !S.exam;
   let bonus = 20; if (perfect) { bonus += 30; stats.bump('perfect'); }
-  if (S.exam) { stats.bump('exam', acc, true); bonus += acc >= 80 ? 20 : 0; }
+  if (S.exam && !S.check) { stats.bump('exam', acc, true); bonus += acc >= 80 ? 20 : 0; }
   if (S.ta) { stats.bump('ta', S.ok, true); bonus = S.ok; }
   stats.addXp(bonus); S.xp += bonus;
   const goalHit = S.q0 < cfg.goal && stats.today().q >= cfg.goal; S.goalHit = goalHit; if (goalHit) { stats.addXp(30); S.xp += 30; }
   const ach = stats.checkAch(lib.masteredTotal(host.decks()));
   S.ach = ach; S.perfect = perfect;
+  S.extra = ''; if (S.onFinish) { try { S.extra = S.onFinish(S) || ''; } catch (err) { console.error(err); } }
   sfx('done'); if ((acc !== null && acc >= 80) || (S.ta && S.ok >= 10) || goalHit) confetti();
   ach.forEach((a, i) => setTimeout(() => toast(`${a.ic} 実績解除: ${esc(a.name)}`, { kind: 'ok', ms: 3200 }), 900 + i * 400));
   summary(ms, acc);
 }
 function summary(ms, acc) {
   const d = S.deck, st = stats.streak(), miss = [...S.missed.values()];
-  const title = S.ta ? `${S.ok}問正解!` : S.exam ? (acc >= 90 ? '素晴らしい!' : acc >= 70 ? 'よくできました' : 'もう少し!') : (acc >= 90 ? '素晴らしい!' : acc >= 60 ? 'おつかれさま!' : 'ここからが伸びしろ!');
+  const title = S.sumTitle ? S.sumTitle : S.ta ? `${S.ok}問正解!` : S.exam ? (acc >= 90 ? '素晴らしい!' : acc >= 70 ? 'よくできました' : 'もう少し!') : (acc >= 90 ? '素晴らしい!' : acc >= 60 ? 'おつかれさま!' : 'ここからが伸びしろ!');
   const missRows = miss.map(({ q, e }) => { const w = q.wid != null ? d.byId(q.wid) : null; if (!w) return ''; return `<a class="row" href="#/word/${esc(q.wid)}"><span class="grow"><b>${esc(d.title(w))}</b> <small class="muted">${esc(d.sub(w))}</small><div class="muted s">${esc(d.gloss(w))}</div></span>${tts() ? `<button class="spk" data-act="spk" data-t="${esc(d.speakText(w))}" aria-label="発音">${icon('speaker', 18)}</button>` : ''}</a>`; }).filter(Boolean);
   const missN = missRows.length;
   const review = S.exam ? `<h3 class="h3">答え合わせ</h3><div class="card">${S.results.map((r, i) => `<div class="rv ${r.ok ? 'ok' : 'ng'}"><span class="rv-n">${i + 1}</span><div class="grow">${r.q.prompt}<div class="rv-a">${r.ok ? '' : `あなた: <b>${esc(r.given || '(未解答)')}</b> → `}正解: <b>${esc(r.q.ans || (r.q.accept && r.q.accept[0]) || r.q.solution || '')}</b></div></div></div>`).join('')}</div>` : '';
   const ring1 = S.ta ? ring(Math.min(100, S.ok * 3), { size: 132, stroke: 12, label: S.ok, sub: '問正解', color: 'var(--ac)' }) : ring(acc, { size: 132, stroke: 12, label: acc + '%', sub: `${S.ok}/${S.firstTotal}`, color: acc >= 80 ? 'var(--ok)' : acc >= 50 ? 'var(--ac)' : 'var(--warn)' });
   host.view.innerHTML = `<div class="sum"><div class="sum-top">${ring1}<h2>${title}</h2><p class="muted">${S.ta ? `${S.ta}秒チャレンジ` : `${S.ok}/${S.firstTotal}問正解`} ・ ${fmtDur(ms)}</p></div>
   <div class="grid3"><div class="stat"><b>+${S.xp}</b><small>獲得XP</small></div><div class="stat"><b>${S.best}</b><small>最高コンボ</small></div><div class="stat"><b>${st.cur}日</b><small>連続学習</small></div></div>
+  ${S.extra || ''}
   ${S.goalHit ? `<div class="card pad center">🎉 今日の目標(${cfg.goal}問)を達成しました! <b>+30XP</b></div>` : ''}${S.perfect ? '<div class="card pad center">🎯 パーフェクト!</div>' : ''}${S.ach.length ? `<div class="card pad">${S.ach.map(a => `<div class="ach-line">${a.ic} <b>${esc(a.name)}</b> <span class="muted">${esc(a.desc)}</span></div>`).join('')}</div>` : ''}
   ${S.exam ? review : missN ? `<h3 class="h3">間違えた語 <small>${missN}</small></h3><div class="card list">${missRows.join('')}</div>` : ''}
   <div class="sum-act">${S.again ? `<button class="btn pri lg blk" data-act="s-again">${S.kind === 'smart' ? '続けて学習する' : 'もう一度'}</button>` : ''}${missN && S.kind !== 'weak' ? `<button class="btn sec lg blk" data-act="s-redo">間違えた語を復習する</button>` : ''}<button class="btn gh lg blk" data-act="s-home">ホームへ</button></div></div>`;

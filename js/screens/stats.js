@@ -4,7 +4,8 @@ import { load } from '../store.js';
 import * as stats from '../stats.js';
 import * as lib from '../lib.js';
 import { icon, ring, stackBar, acts } from '../ui.js';
-import { LV, accuracy } from '../srs.js';
+import { accuracy } from '../srs.js';
+import { LV } from '../grade.js';
 import { srsMap } from '../store.js';
 
 let range = 14;
@@ -41,7 +42,7 @@ export function mount({ d, decks, view, setTop }) {
     const mst = load('mst', {})[d.id] || {};
     const modes = Object.entries(mst).filter(([, v]) => v[0] > 0).sort((a, b) => b[1][0] - a[1][0]);
     const weak = lib.weakItems(d).slice(0, 8);
-    const secs = d.sections.map(s => { const ws = d.words.filter(w => d.sectionOf(w) === s.id), lv = [0, 0, 0, 0]; ws.forEach(w => lv[lib.wordLevel(d, w, Pm)]++); return { s, n: ws.length, lv }; }).filter(x => x.n);
+    const secs = d.sections.map(s => { const ws = d.words.filter(w => d.sectionOf(w) === s.id), lv = [0, 0, 0]; ws.forEach(w => lv[lib.wordLevel(d, w)]++); return { s, n: ws.length, lv }; }).filter(x => x.n);
     const fc = sm.forecast, fmax = Math.max(5, ...fc);
     const m = stats.meta(), ach = stats.ACH;
     view.innerHTML = `
@@ -55,12 +56,12 @@ export function mount({ d, decks, view, setTop }) {
     <div class="card pad">${barChart(h, null, { labelEvery: range > 14 ? 5 : range > 7 ? 2 : 1 })}<div class="legend"><span><i style="background:var(--ac);opacity:.35"></i>解答</span><span><i style="background:var(--ok)"></i>正解</span><span class="grow"></span><span class="muted">直近7日 ${wq}問 / 正答率 ${pct(wc, wq)}%</span></div></div>
     <h3 class="h3">学習カレンダー</h3><div class="card pad">${heatmap()}</div>
     <h3 class="h3">${esc(d.name)}の習熟度</h3>
-    <div class="card pad">${stackBar([{ v: sm.lv[3], c: 'var(--ok)', l: '習得' }, { v: sm.lv[2], c: 'var(--ac)', l: '復習中' }, { v: sm.lv[1], c: 'var(--warn)', l: '学習中' }, { v: sm.lv[0], c: 'var(--bd2)', l: '未学習' }])}
-      <div class="legend">${[3, 2, 1, 0].map(i => `<span><i style="background:${['var(--bd2)', 'var(--warn)', 'var(--ac)', 'var(--ok)'][i]}"></i>${LV[i].name} <b>${sm.lv[i]}</b></span>`).join('')}</div>
-      <div class="muted s">習得 = 間隔21日以上で、安定して正解できる語。全${sm.words}語中 ${pct(sm.lv[3], sm.words)}% が習得済みです。</div></div>
+    <div class="card pad">${stackBar([2, 1, 0].map(i => ({ v: sm.lv[i], c: LV[i].color, l: LV[i].label })))}
+      <div class="legend">${[2, 1, 0].map(i => `<span><i style="background:${LV[i].color}"></i>${LV[i].label} <b>${sm.lv[i]}</b></span>`).join('')}</div>
+      <div class="muted s">A 定着 = 定着テストに合格した語(C 未定着 = 新出の語 / B 定着中 = 新出ではないが定着していない語)。全${sm.words}語中 ${pct(sm.lv[2], sm.words)}% が定着(A)です。</div></div>
     <h3 class="h3">これからの復習予定</h3>
     <div class="card pad"><div class="fcast">${fc.map((n, i) => `<div class="fc"><span class="fcb"><i style="height:${n / fmax * 100}%"></i></span><b>${n}</b><small>${i === 0 ? '今日' : i === 1 ? '明日' : (new Date(dayStart() + i * DAY - 4 * 36e5).getMonth() + 1) + '/' + new Date(dayStart() + i * DAY - 4 * 36e5).getDate()}</small></div>`).join('')}</div></div>
-    ${secs.length > 1 ? `<h3 class="h3">セクション別</h3><div class="card pad secs">${secs.map(x => `<div class="secrow"><div class="row-h"><b>${esc(x.s.title)}</b><span class="grow"></span><span class="muted s">${x.lv[3]}/${x.n}</span></div>${stackBar([{ v: x.lv[3], c: 'var(--ok)', l: '習得' }, { v: x.lv[2], c: 'var(--ac)', l: '復習中' }, { v: x.lv[1], c: 'var(--warn)', l: '学習中' }, { v: x.lv[0], c: 'var(--bd2)', l: '未学習' }])}</div>`).join('')}</div>` : ''}
+    ${secs.length > 1 ? `<h3 class="h3">セクション別</h3><div class="card pad secs">${secs.map(x => `<div class="secrow"><div class="row-h"><b>${esc(x.s.title)}</b><span class="grow"></span><span class="muted s">${x.lv[2]}/${x.n}</span></div>${stackBar([2, 1, 0].map(i => ({ v: x.lv[i], c: LV[i].color, l: LV[i].label })))}</div>`).join('')}</div>` : ''}
     ${modes.length ? `<h3 class="h3">形式別の正答率</h3><div class="card pad">${modes.map(([k, v]) => `<div class="mrate"><span class="grow">${esc(MODE_NAMES[k] || k)}</span><span class="muted s">${v[0]}問</span><div class="bar sm"><i style="width:${pct(v[1], v[0])}%"></i></div><b>${pct(v[1], v[0])}%</b></div>`).join('')}</div>` : ''}
     ${weak.length ? `<h3 class="h3">苦手な単語 <small>${sm.weak}</small></h3><div class="card list">${weak.map(it => { const r = Pm[it.key]; return `<a class="row" href="#/word/${esc(it.wid)}"><span class="grow"><b>${esc(d.title(it.w))}</b> <small class="muted">${esc(d.sub(it.w))}</small><div class="muted s">${esc(d.gloss(it.w))}</div></span><span class="badge ng">×${r.wrong}</span></a>`; }).join('')}</div>` : ''}
     <h3 class="h3">実績 <small>${Object.keys(m.ach).length}/${ach.length}</small></h3>

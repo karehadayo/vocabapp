@@ -4,7 +4,8 @@ import { cfg } from '../store.js';
 import * as stats from '../stats.js';
 import * as lib from '../lib.js';
 import { icon, ring, stackBar } from '../ui.js';
-import { LV } from '../srs.js';
+import { LV } from '../grade.js';
+import { ckCardHTML } from '../check.js';
 
 export function homeHTML(d, ctx) {
   const t = stats.today(), st = stats.streak(), sm = lib.summary(d), pl = lib.plan(d), goal = cfg.goal;
@@ -26,14 +27,15 @@ export function homeHTML(d, ctx) {
     <div class="hero-r">
       <div class="hero-h">今日の学習</div>
       <div class="chips"><span class="chip due">復習 <b>${dueN}</b></span><span class="chip new">新規 <b>${newN}</b></span></div>
-      <div class="muted s">範囲: ${esc(lib.scopeLabel(d))}${pl.freshWords ? ` ・ 未学習 ${pl.freshWords}語` : ''}</div>
+      <div class="muted s">範囲: ${esc(lib.scopeLabel(d))}${pl.freshWords ? ` ・ C 未定着 ${pl.freshWords}語` : ''}</div>
     </div>
     <div class="hero-cta">${cta}</div>
   </section>
   ${need ? `<div class="banner" data-act="go-backup">${icon('download', 18)} しばらくバックアップしていません。学習記録を保存しましょう<span class="grow"></span>${icon('right', 18)}</div>` : ''}
+  ${ckCardHTML(d)}
   <div class="grid3 mini">
     <div class="stat"><b>${icon('flame', 18, st.cur ? 'flame' : '')}${st.cur}<small>日</small></b><small>連続学習${st.doneToday ? '' : '(今日はまだ)'}</small></div>
-    <div class="stat"><b>${sm.lv[3]}<small>語</small></b><small>習得済み</small></div>
+    <div class="stat"><b>${sm.lv[2]}<small>語</small></b><small>A 定着</small></div>
     <div class="stat"><b>Lv.${li.n}</b><small>${li.xp - li.lo}/${li.hi - li.lo} XP</small></div>
   </div>
   <h3 class="h3">クイックスタート</h3>
@@ -45,8 +47,8 @@ export function homeHTML(d, ctx) {
   </div>
   <h3 class="h3">進み具合 <small>${esc(d.name)} ${fmtNum(sm.words)}語</small></h3>
   <div class="card pad">
-    ${stackBar([{ v: sm.lv[3], c: 'var(--ok)', l: '習得' }, { v: sm.lv[2], c: 'var(--ac)', l: '復習中' }, { v: sm.lv[1], c: 'var(--warn)', l: '学習中' }, { v: sm.lv[0], c: 'var(--bd2)', l: '未学習' }])}
-    <div class="legend">${[3, 2, 1, 0].map(i => `<span><i style="background:${['var(--bd2)', 'var(--warn)', 'var(--ac)', 'var(--ok)'][i]}"></i>${LV[i].name} <b>${sm.lv[i]}</b></span>`).join('')}</div>
+    ${stackBar([2, 1, 0].map(i => ({ v: sm.lv[i], c: LV[i].color, l: LV[i].label })))}
+    <div class="legend">${[2, 1, 0].map(i => `<span><i style="background:${LV[i].color}"></i>${LV[i].label} <b>${sm.lv[i]}</b></span>`).join('')}</div>
     <div class="muted s">明日以降の復習: ${sm.forecast.slice(1).map((n, i) => n).reduce((a, b) => a + b, 0)}問(7日間)</div>
   </div>
   ${wotd ? `<h3 class="h3">今日の一語</h3><a class="card pad wotd" href="#/word/${d.wid(wotd)}"><div class="row-h"><b class="big">${esc(d.title(wotd))}</b><span class="muted">${esc(d.sub(wotd))}</span><span class="grow"></span>${d.tts === false ? '' : `<button class="spk" data-act="spk" data-t="${esc(d.speakText(wotd))}" aria-label="発音">${icon('speaker', 20)}</button>`}</div><div>${esc(d.gloss(wotd))}</div></a>` : ''}

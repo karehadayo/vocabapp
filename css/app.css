@@ -324,3 +324,12 @@ button{-webkit-touch-callout:none}
 .pn ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}.pn li{font-size:.9rem;line-height:1.55}
 .pn-tag{font-style:normal;font-size:.68rem;font-weight:700;padding:1px 7px;border-radius:99px;margin-right:6px;color:#fff;background:var(--ac);vertical-align:1px}
 .pn-tag.add{background:#16a34a}.pn-tag.fix{background:#d97706}.pn-tag.chg{background:#7c3aed}
+
+/* 習熟度(C/B/A)・習熟度チェック・定着テスト */
+.gb{flex:none;width:22px;height:22px;border-radius:7px;display:inline-grid;place-items:center;font-size:.72rem;font-weight:800;font-style:normal;color:#fff;background:var(--c,var(--mut))}
+.gdef{list-style:none;margin:12px 0 8px;padding:0;display:grid;gap:8px;font-size:.88rem}.gdef li{display:flex;gap:10px;align-items:center}
+.ckcard{display:grid;gap:10px}.ckcard.due,.ckdue{border:1px solid var(--ac);background:linear-gradient(135deg,var(--acs),transparent)}
+.ckcard .row-h b{display:flex;align-items:center;gap:6px}.ckcard a.muted{text-decoration:none}
+.ckres{display:grid;gap:10px;margin:14px 0}.ckres h3{margin:0}.ck-head{margin:0;font-size:1.05rem}.ck-bar{display:grid;gap:4px}
+.ck-det summary{cursor:pointer;color:var(--mut);font-size:.85rem}.plrow{display:flex;align-items:center;gap:8px;padding:6px 0;font-size:.85rem}.plrow .bar{width:70px}
+.rngl{max-width:60%;text-align:right}

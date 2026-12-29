@@ -1,12 +1,6 @@
 // 間隔反復(SM-2を単純化したもの)。旧バージョンの box/wrong/due とも互換。
 import { clamp, dayStart, DAY, ivLabel } from './util.js';
 const MIN = 6e4;
-export const LV = [
-  { id: 0, name: '未学習', short: '新', color: 'var(--mut)' },
-  { id: 1, name: '学習中', short: '学', color: 'var(--warn)' },
-  { id: 2, name: '復習中', short: '復', color: 'var(--ac)' },
-  { id: 3, name: '習得', short: '済', color: 'var(--ok)' },
-];
 export const levelOf = r => !r ? 0 : (r.iv >= 21 && r.rp >= 3) ? 3 : r.iv >= 6 ? 2 : 1;
 const boxOf = r => r.iv <= 0 ? 0 : r.iv < 2 ? 1 : r.iv < 5 ? 2 : r.iv < 10 ? 3 : r.iv < 21 ? 4 : 5;
 // grade: 0=もう一度 1=難しい 2=良い 3=簡単

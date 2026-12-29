@@ -1,5 +1,5 @@
 // 保存層: localStorage を名前空間つきで扱い、旧バージョンのデータを移行する
-export const VERSION = '2.1.5';
+export const VERSION = '2.2.3';
 const NS = 'vh2:';
 const cache = new Map(), bus = {};
 export const on = (e, f) => (bus[e] ||= []).push(f);
@@ -24,7 +24,7 @@ export const DEF = {
   theme: 'auto', accent: 'blue', fs: 1, deck: 'eng',
   sfx: .5, tts: 1, rate: .9, voice: '', accentEn: 'us', autoSpeak: true, confirm: false,
   autoNext: true, nextDelay: 1, dir: 'mix', len: 10, newPerDay: 10, goal: 30,
-  retry: true, typing: true, listening: true, haptic: true, order: 'no', exam: 20, hints: true, flashSide: 'front',
+  retry: true, typing: true, listening: true, haptic: true, order: 'no', exam: 20, hints: true, flashSide: 'front', ckDay: 6,
 };
 export const cfg = { ...DEF, ...load('cfg', {}) };
 export function set(k, v) { cfg[k] = v; save('cfg', { ...cfg }); emit('cfg', k, v); }
@@ -112,6 +112,7 @@ export function importAll(obj, mode = 'merge', o = {}) {
     else if (k === 'act') { const m = cur || {}; for (const d in v) { const a = m[d], b = v[d]; if (!a) { m[d] = b; continue; } for (const f of ['q', 'c', 'ms', 'xp', 'nw']) a[f] = Math.max(a[f] || 0, b[f] || 0); a.d = a.d || {}; for (const dk in (b.d || {})) { const x = a.d[dk] || [0, 0, 0], y = b.d[dk]; a.d[dk] = [Math.max(x[0], y[0]), Math.max(x[1], y[1]), Math.max(x[2], y[2])]; } } save(k, m); }
     else if (k === 'mst') { const m = cur || {}; for (const d in v) for (const md in v[d]) { m[d] = m[d] || {}; const x = m[d][md] || [0, 0], y = v[d][md]; m[d][md] = [Math.max(x[0], y[0]), Math.max(x[1], y[1])]; } save(k, m); }
     else if (k === 'meta') { const m = cur || {}; m.ach = { ...(v.ach || {}), ...(m.ach || {}) }; m.cnt = m.cnt || {}; for (const c in (v.cnt || {})) m.cnt[c] = Math.max(m.cnt[c] || 0, v.cnt[c] || 0); save(k, m); }
+    else if (/:g$/.test(k)) { const m = cur || {}; for (const id in v) if (!m[id] || (v[id].t || 0) > (m[id].t || 0)) m[id] = v[id]; save(k, m); }
     else if (/:scope$/.test(k)) { if (!cur) save(k, v); }
     else if (!cur) save(k, v);
   }

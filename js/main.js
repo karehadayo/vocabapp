@@ -6,7 +6,10 @@ import * as lib from './lib.js';
 import * as session from './session.js';
 import * as cloud from './cloud.js';
 import { speak, stopSpeak } from './audio.js';
-import { icon, acts, gact, bindDelegation, toast, confirmDlg } from './ui.js';
+import { icon, acts, gact, bindDelegation, toast, confirmDlg, dialog } from './ui.js';
+import * as grade from './grade.js';
+import * as check from './check.js';
+import * as checkScreen from './screens/check.js';
 import eng from './decks/eng.js';
 import kobun from './decks/kobun.js';
 import { homeHTML } from './screens/home.js';
@@ -54,6 +57,7 @@ const ROUTES = [
   [/^\/words$/, () => { setNav('words'); wordsScreen.mount(mountCtx()); }],
   [/^\/word\/(.+)$/, m => { setNav('words'); detail.mount({ ...mountCtx(), id: deck.id === 'kobun' ? +m[1] : decodeURIComponent(m[1]) }); }],
   [/^\/stats$/, () => { setNav('stats'); statsScreen.mount(mountCtx()); }],
+  [/^\/check$/, () => { setNav('study'); checkScreen.mount(mountCtx()); }],
   [/^\/settings$/, () => { setNav('settings'); settings.mount(mountCtx()); }],
   [/^\/notebook$/, () => { setNav('study'); notebook.mount(mountCtx()); }],
   [/^\/grammar$/, () => { setNav('study'); mountGrammar(mountCtx()); }],
@@ -71,6 +75,7 @@ async function route() {
   if (!deck) return;
   memo[curHash] = scrollY; curHash = path;
   document.body.classList.remove('sess-mode');
+  try { grade.initGrades(deck); check.maybeExtend(deck); } catch (e) { console.error(e); }
   for (const [re, fn] of ROUTES) { const m = path.match(re); if (m) { stopSpeak(); try { fn(m); } catch (e) { console.error(e); view.innerHTML = `<div class="empty"><p>画面を表示できませんでした</p><a class="btn sec" href="#/home">ホームへ</a></div>`; } afterRender(path); return; } }
   location.replace('#/home');
 }
@@ -130,6 +135,26 @@ function startWord(d, w) {
   begin({ deck: d, title: d.title(w), kind: 'word', entries, again: () => startWord(d, w) });
 }
 
+// ---------- 習熟度チェック・定着テスト ----------
+async function startPlacement() {
+  const d = deck, n = grade.units(d).length;
+  const per = await dialog({
+    title: '習熟度チェック',
+    body: `<p>各${d.id === 'eng' ? 'セクション' : '範囲'}から数語ずつ出題して、今の実力をはかります。結果に合わせて、学習の開始位置・出題範囲・単語の評価(C・B・A)を自動で決めます。</p><p class="muted s">答えは最後にまとめて確認できます。わからない問題は「わからない」で飛ばしてOKです。</p>`,
+    actions: [{ label: 'キャンセル', value: 0 }, { label: `さくっと(約${n}問)`, value: 1 }, { label: `ふつう(約${n * 2}問)`, kind: 'pri', value: 2 }, { label: `じっくり(約${n * 3}問)`, value: 3 }], dismiss: 0,
+  });
+  if (!per) return;
+  const entries = check.planPlacement(d, per), res = new Map();
+  begin({ deck: d, title: '習熟度チェック', kind: 'check', exam: true, check: true, sumTitle: 'チェック完了!', entries, emptyMsg: '出題できる単語がありません',
+    onAnswer: ({ q, ok }) => { if (q.wid != null) res.set(q.wid, { ok, key: q.key }); }, onFinish: () => check.finishPlacement(d, res, per) });
+}
+function startTest() {
+  const d = deck, entries = check.planTest(d), res = new Map();
+  if (!entries.length) return toast('定着テストの対象になる単語がまだありません', { kind: 'ng' });
+  begin({ deck: d, title: '定着テスト', kind: 'check', exam: true, check: true, sumTitle: '定着テスト完了!', entries,
+    onAnswer: ({ q, e, ok, info }) => { if (q.wid != null) res.set(q.wid, { ok: ok && !info.hinted, from: e.from }); }, onFinish: () => check.finishTest(d, res) });
+}
+
 // ---------- 共通アクション ----------
 gact('spk', t => speak(t.dataset.t, { lang: deck.lang, slow: t.dataset.slow === '1' }));
 gact('deck', async t => { const id = t.dataset.id; if (id === deck.id) return; try { deck = await ensure(id); store.set('deck', id); route(); } catch (e) { toast('データを読み込めませんでした', { kind: 'ng' }); } });
@@ -140,6 +165,11 @@ gact('go-fav', () => startFav());
 gact('go-exam', () => startExam());
 gact('go-ta', () => startTA());
 gact('go-notebook', () => go('/notebook'));
+gact('go-check', () => go('/check'));
+gact('ck-placement', () => startPlacement());
+gact('ck-test', () => startTest());
+gact('ck-range', () => { grade.autoRange(deck); toast('出題範囲を更新しました', { kind: 'ok' }); route(); });
+gact('ck-auto', t => { const p = grade.plcOf(deck); if (p) { p.auto = t.checked; grade.savePlc(deck, p); if (p.auto) grade.autoRange(deck); } route(); });
 gact('go-grammar', () => go('/grammar'));
 gact('go-extra', t => go('/extra/' + t.dataset.id));
 gact('open-scope', () => openScope(deck, () => route()));

@@ -3,6 +3,7 @@ import { esc } from '../util.js';
 import { scopeOf, setScope, sels } from '../store.js';
 import * as lib from '../lib.js';
 import { sheet, icon } from '../ui.js';
+import { plcOf, savePlc } from '../grade.js';
 
 export function openScope(d, onClose) {
   let sc = scopeOf(d.id);
@@ -23,7 +24,7 @@ export function openScope(d, onClose) {
     title: '出題範囲', onClose,
     onMount: sh => {
       const draw = () => { sh.body.innerHTML = body(); };
-      const save = () => setScope(d.id, sc);
+      const save = () => { setScope(d.id, sc); const p = plcOf(d); if (p && p.auto) { p.auto = false; savePlc(d, p); } };
       sh.body.addEventListener('click', e => {
         const b = e.target.closest('[data-k]'); if (!b || b.tagName === 'INPUT') return; const k = b.dataset.k;
         if (k === 'sec') { const v = b.dataset.v; sc.secs = sc.secs.includes(v) ? sc.secs.filter(x => x !== v) : [...sc.secs, v]; save(); draw(); }

@@ -1,19 +1,20 @@
 // 単語タブ: 検索・絞り込み・並べ替えのできる一覧(遅延描画)
 import { esc, debounce } from '../util.js';
 import { cfg, favs, sels, igns, notes, srsMap, scopeOf, setScope } from '../store.js';
-import { levelOf, LV, isWeak } from '../srs.js';
+import { isWeak } from '../srs.js';
+import { LV } from '../grade.js';
 import * as lib from '../lib.js';
 import { icon, acts, toast, pagerHTML } from '../ui.js';
 
 export const libState = { q: '', status: 'all', sec: '', sort: 'no', page: 0, select: false, picked: new Set(), deck: '' };
 const PAGE = 100;
-const STATUS = [['all', 'すべて'], ['new', '未学習'], ['learn', '学習中'], ['review', '復習中'], ['done', '習得'], ['weak', '苦手'], ['fav', '★'], ['note', 'メモ'], ['ign', '除外']];
+const STATUS = [['all', 'すべて'], ['c', 'C 未定着'], ['b', 'B 定着中'], ['a', 'A 定着'], ['weak', '苦手'], ['fav', '★'], ['note', 'メモ'], ['ign', '除外']];
 const SORTS = [['no', '番号順'], ['abc', 'ABC順'], ['weak', '苦手順'], ['recent', '最近学習した順'], ['due', '復習が近い順']];
 
 function matches(d, w, st, ctx) {
-  const lv = lib.wordLevel(d, w, ctx.P, ctx.I);
+  const lv = lib.wordLevel(d, w);
   switch (st.status) {
-    case 'new': return lv === 0 && !ctx.I.has(d.wid(w)); case 'learn': return lv === 1; case 'review': return lv === 2; case 'done': return lv === 3;
+    case 'c': return lv === 0; case 'b': return lv === 1; case 'a': return lv === 2;
     case 'weak': return w._items.some(it => isWeak(ctx.P[it.key])); case 'fav': return ctx.F.has(d.wid(w)); case 'note': return !!ctx.N[d.wid(w)]; case 'ign': return ctx.I.has(d.wid(w));
   }
   return true;
@@ -46,8 +47,8 @@ export function mount({ d, view, setTop, go }) {
     cur = sorted(d, cur, st, ctx);
   };
   const row = w => {
-    const id = d.wid(w), lv = lib.wordLevel(d, w, P, I), picked = st.picked.has(id);
-    return `<a class="wrow${picked ? ' picked' : ''}" href="#/word/${esc(id)}" data-act="wrow" data-id="${esc(id)}">${st.select ? `<span class="chk${picked ? ' on' : ''}">${picked ? icon('check', 16) : ''}</span>` : `<span class="lvdot" style="background:${LV[lv].color}" title="${LV[lv].name}"></span>`}<span class="grow"><span class="wt"><b>${esc(d.title(w))}</b> <small class="muted">${esc(d.sub(w))}</small></span><span class="wg">${esc(d.gloss(w))}</span></span>${F.has(id) ? `<span class="fav">${icon('star', 16, 'fill')}</span>` : ''}${d.numberOf(w) ? `<span class="no">${d.numberOf(w)}</span>` : ''}</a>`;
+    const id = d.wid(w), lv = lib.wordLevel(d, w), picked = st.picked.has(id);
+    return `<a class="wrow${picked ? ' picked' : ''}" href="#/word/${esc(id)}" data-act="wrow" data-id="${esc(id)}">${st.select ? `<span class="chk${picked ? ' on' : ''}">${picked ? icon('check', 16) : ''}</span>` : `<span class="gb" style="--c:${LV[lv].color}" title="${LV[lv].label}">${LV[lv].key}</span>`}<span class="grow"><span class="wt"><b>${esc(d.title(w))}</b> <small class="muted">${esc(d.sub(w))}</small></span><span class="wg">${esc(d.gloss(w))}</span></span>${F.has(id) ? `<span class="fav">${icon('star', 16, 'fill')}</span>` : ''}${d.numberOf(w) ? `<span class="no">${d.numberOf(w)}</span>` : ''}</a>`;
   };
   const draw = keep => {
     if (!keep) compute();

@@ -17,6 +17,7 @@ export function studyHTML(d) {
   <h3 class="h3">おすすめ</h3>
   <div class="mlist">
     <button class="mrow hi" data-act="go-smart"><span class="mi">${icon('zap', 22)}</span><span class="grow"><b>今日の学習</b><small>復習 ${pl.due.length} + 新規 ${pl.newAvail}・習熟度に合わせて出題</small></span>${icon('right', 18)}</button>
+    <button class="mrow" data-act="go-check"><span class="mi">${icon('target', 22)}</span><span class="grow"><b>習熟度チェック・定着テスト</b><small>実力判定 / 評価(C・B・A)の確認 / 毎週の定着テスト</small></span>${icon('right', 18)}</button>
     <button class="mrow" data-act="go-weak" ${sm.weak ? '' : 'disabled'}><span class="mi">${icon('target', 22)}</span><span class="grow"><b>苦手を克服</b><small>間違えた単語 ${sm.weak}問</small></span>${icon('right', 18)}</button>
     <button class="mrow" data-act="go-notebook"><span class="mi">${icon('note', 22)}</span><span class="grow"><b>間違いノート</b><small>間違えた語の一覧と復習</small></span>${icon('right', 18)}</button>
     <button class="mrow" data-act="go-fav"><span class="mi">${icon('star', 22)}</span><span class="grow"><b>お気に入りを復習</b><small>★をつけた単語だけ</small></span>${icon('right', 18)}</button>
