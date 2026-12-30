@@ -83,6 +83,17 @@ for w in words:
             elif sent_by_id[sid]["target"]["wordId"] != w["id"] or sent_by_id[sid]["target"]["senseIndex"] != i:
                 err(f"{w['id']} sense{i}: 例文 {sid} のtargetと一致しません")
 
+# 形式の統一チェック
+for w in words:
+    if any(len(d) != 3 for d in w.get("der", [])):
+        err(f"{w['id']}: der は [単語, 品詞, 訳] の3要素")
+    if any("~" in m or "～" in m for sn in w["senses"] for m in sn["meaning"]):
+        err(f"{w['id']}: 意味の波ダッシュは「〜」")
+for s in sents:
+    for t in s["tokens"]:
+        if t["pos"] in ("v", "aux") and "tense" not in t and "form" not in t:
+            err(f"{s['id']}: {t['t']} に tense か form がありません")
+
 if errors:
     print(f"NG: {len(errors)} 件")
     print("\n".join(errors))

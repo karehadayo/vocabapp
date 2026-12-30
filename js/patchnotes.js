@@ -5,6 +5,13 @@ import { dialog, sheet } from './ui.js';
 
 // tag: new=新機能 / add=追加 / fix=修正 / chg=変更
 export const PATCHES = [
+  { v: '2.2.5', date: '2026.12.30', items: [
+    { tag: 'add', text: '英単語に Section 4 の62語(339〜400番 extend 〜 nevertheless)を追加しました。' },
+    { tag: 'fix', text: '一部の派生語の表示崩れを直し、「〜」や読点などの表記を統一しました。' },
+  ] },
+  { v: '2.2.4', date: '2026.12.30', items: [
+    { tag: 'add', text: '英単語に Section 3・4 の78語(261〜338番 conflict 〜 combine)を追加しました。' },
+  ] },
   { v: '2.2.3', date: '2026.12.29', items: [
     { tag: 'add', text: '英単語に Section 10 の9語(942〜950番 formation 〜 workforce)を追加しました。' },
   ] },
