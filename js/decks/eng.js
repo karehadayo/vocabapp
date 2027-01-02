@@ -217,9 +217,20 @@ function flashFace(it, side) {
   if (cfg.flashSide === 'back') return side === 'front' ? `<div class="qmean">${esc(mean(it))}</div>${posTag(it.sn.pos)}` : `${en}${spk(w.word)}${ss.map(x => `<div class="exs">${sentHTML(x, true)}</div>`).join('')}`;
   return side === 'front' ? `${en}${spk(w.word)}` : back;
 }
+let CORE = {};
+const coreBody = c => `<p>${esc(c.desc)}</p><div class="kvl">${c.uses.map(([ja, why, en, tr]) => `<span><b>${esc(ja)}</b></span><div>${esc(why)}<br><em>${esc(en)}</em> ${esc(tr)}</div>`).join('')}</div>`;
+// 訳し方のイメージ: その語のコアと、語法に出てくる前置詞のコア
+function coreHTML(w) {
+  const own = CORE[w.word], used = new Set(w.senses.flatMap(n => n.collocations || []).join(' ').replace(/「[^」]*」/g, ' ').toLowerCase().match(/[a-z]+/g) || []);
+  const preps = Object.keys(CORE).filter(k => k !== w.word && PREPS.includes(k) && used.has(k));
+  if (!own && !preps.length) return '';
+  return `<section class="dsec"><h4>訳し方のイメージ</h4>${own ? `<div class="sense-h"><b class="big">${esc(own.core)}</b></div>${coreBody(own)}` : ''}${preps.map(k => `<details class="exd"><summary>${esc(k)} 「${esc(CORE[k].core)}」</summary>${coreBody(CORE[k])}</details>`).join('')}</section>`;
+}
+const PREPS = ['about', 'around', 'on', 'at', 'in', 'to', 'for', 'of', 'from', 'with', 'by', 'over'];
 function detailHTML(w) {
   const f = w.forms || {}, hv = w.senses.some(n => n.pos === 'v'), hn = w.senses.some(n => n.pos === 'n'), out = [];
   out.push(`<section class="dsec"><h4>意味・例文</h4>${w.senses.map(sn => `<div class="sense"><div class="sense-h">${posTag(sn.pos)} <b>${esc(sn.meaning.join('、'))}</b></div>${sn.note ? `<div class="note">${esc(sn.note)}</div>` : ''}${sn.collocations && sn.collocations.length ? `<ul class="colls">${sn.collocations.map(c => `<li>${esc(c)}</li>`).join('')}</ul>` : ''}${sn.sentences.length ? `<details class="exd"><summary>例文を見る(${sn.sentences.length})</summary>${sn.sentences.map(id => S[id] ? sentHTML(S[id], true) : '').join('')}</details>` : ''}</div>`).join('')}</section>`);
+  out.push(coreHTML(w));
   const kv = [];
   if (hv) { kv.push(['原形', w.word], ['3単現', f['3sg']], ['過去', f.past], ['過去分詞', f.pp + (f.pp2 ? ' / ' + f.pp2 : '')], ['-ing', f.ing]); }
   if (hn && f.plural) kv.push(['複数形', f.plural]);
@@ -252,8 +263,8 @@ function sentRows() {
 export default {
   id: 'eng', name: '英単語', icon: '🇬🇧', lang: 'en-US', hue: 'blue', color: '#4a63f5',
   async load() {
-    const [m, w, s, e, g] = await Promise.all(['meta', 'words', 'sentences', 'etymology', 'grammar'].map(n => fetchJSON(`eng/data/${n}.json`)));
-    M = m; words = w; GR = g.sections; E = e; S = {}; s.forEach(x => S[x.id] = x);
+    const [m, w, s, e, g, c] = await Promise.all(['meta', 'words', 'sentences', 'etymology', 'grammar', 'core'].map(n => fetchJSON(`eng/data/${n}.json`)));
+    CORE = c; M = m; words = w; GR = g.sections; E = e; S = {}; s.forEach(x => S[x.id] = x);
     items = []; byId = new Map(); byWord = new Map();
     words.forEach(wd => {
       byId.set(wd.id, wd); byWord.set(wd.word.toLowerCase(), wd); (wd.alt || []).forEach(a => byWord.set(a.toLowerCase(), wd));

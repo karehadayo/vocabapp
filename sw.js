@@ -1,12 +1,12 @@
 // 単語アプリ Service Worker: オフライン対応。ネットワーク優先(短いタイムアウト) + キャッシュ代替。
-const VERSION = '2026.12.30-2';
+const VERSION = '2027.01.03-3';
 const CACHE = 'vh-' + VERSION;
 const SHELL = [
   './', 'index.html', 'manifest.json', 'css/app.css',
   'js/main.js', 'js/util.js', 'js/store.js', 'js/srs.js', 'js/stats.js', 'js/audio.js', 'js/ui.js', 'js/lib.js', 'js/session.js', 'js/cloud.js', 'js/cloud-config.js',
   'js/decks/eng.js', 'js/decks/kobun.js',
   'js/screens/home.js', 'js/screens/study.js', 'js/screens/words.js', 'js/screens/detail.js', 'js/screens/stats.js', 'js/screens/settings.js', 'js/screens/scope.js', 'js/screens/notebook.js', 'js/screens/grammar.js', 'js/patchnotes.js', 'js/grade.js', 'js/check.js', 'js/screens/check.js',
-  'eng/data/meta.json', 'eng/data/words.json', 'eng/data/sentences.json', 'eng/data/etymology.json', 'eng/data/grammar.json',
+  'eng/data/meta.json', 'eng/data/core.json', 'eng/data/words.json', 'eng/data/sentences.json', 'eng/data/etymology.json', 'eng/data/grammar.json',
   'kobun/data/words.json', 'kobun/data/grammar.json',
   'icons/favicon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png',
 ];
